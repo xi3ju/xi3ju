@@ -139,7 +139,7 @@ AI meeting assistant that turns recordings and transcripts into grounded summari
 ![Viju's GitHub Stats](https://github-readme-stats.vercel.app/api?username=viju03-tech&show_icons=true&bg_color=0D1B2E&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA&border_color=1E3A5F&hide_border=false)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=viju03-tech&layout=compact&bg_color=0D1B2E&title_color=60A5FA&text_color=C9D1D9&border_color=1E3A5F&hide_border=false)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=viju03-tech&background=0D1B2E&border=1E3A5F&stroke=60A5FA&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA)
+![GitHub Streak](https://streak-stats.demolab.com?user=viju03-tech&background=0D1B2E&border=1E3A5F&stroke=60A5FA&ring=60A5FA&fire=60A5FA&currStreakNum=60A5FA&sideNums=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=C9D1D9)
 
 [![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=viju03-tech&bg_color=0d1b2e&color=60a5fa&line=60a5fa&point=60a5fa&area=true&hide_border=true)](https://github.com/viju03-tech)
 
