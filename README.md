@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="VIJU B — Computer Science Graduate • Data Science & Machine Learning • AI Builder"/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=viju03-tech&style=for-the-badge&color=2563eb)
+![Profile Views](https://komarev.com/ghpvc/?username=xi3ju&style=for-the-badge&color=2563eb)
 
 </div>
 
@@ -13,7 +13,7 @@
 ![Mindset](https://img.shields.io/badge/Mindset-Code_%E2%80%A2_Build_%E2%80%A2_Learn-2563EB?style=for-the-badge)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viju-b-4499823b4)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/viju03-tech?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xi3ju?tab=repositories)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vijuaswin03@gmail.com)
 
 </div>
@@ -26,7 +26,7 @@ I'm **Viju B**, a Computer Science & Engineering graduate from Sathyabama Instit
 
 I enjoy turning ideas into working software — understanding how systems fit together and improving one project at a time. My interests include data science, machine learning, deep learning, and cybersecurity.
 
-I build **AI-powered tools people can actually use** — resume analyzers, meeting assistants, Discord bots. Currently building [**HireSense**](https://viju03-tech.github.io/hiresense/) & [**MeetScribe**](https://viju03-tech.github.io/meetscribe/) — AI tools that actually ship 🚀
+I build **AI-powered tools people can actually use** — resume analyzers, meeting assistants, Discord bots. Currently building [**HireSense**](https://xi3ju.github.io/hiresense/) & [**MeetScribe**](https://xi3ju.github.io/meetscribe/) — AI tools that actually ship 🚀
 
 ---
 
@@ -75,8 +75,8 @@ AI-powered resume analyzer that scores resumes against real job descriptions, fi
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TF-IDF](https://img.shields.io/badge/TF--IDF-2563EB?style=flat-square)
 
-[![View repository](https://img.shields.io/badge/View_repository-2563EB?style=for-the-badge)](https://github.com/viju03-tech/hiresense)
-[![Try it live](https://img.shields.io/badge/Try_it_live-1E40AF?style=for-the-badge)](https://viju03-tech.github.io/hiresense/)
+[![View repository](https://img.shields.io/badge/View_repository-2563EB?style=for-the-badge)](https://github.com/xi3ju/hiresense)
+[![Try it live](https://img.shields.io/badge/Try_it_live-1E40AF?style=for-the-badge)](https://xi3ju.github.io/hiresense/)
 
 <details>
 <summary><b>Features & technical highlights</b></summary>
@@ -103,8 +103,8 @@ AI meeting assistant that turns recordings and transcripts into grounded summari
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Whisper](https://img.shields.io/badge/Whisper-2563EB?style=flat-square)
 
-[![View repository](https://img.shields.io/badge/View_repository-2563EB?style=for-the-badge)](https://github.com/viju03-tech/meetscribe)
-[![Try it live](https://img.shields.io/badge/Try_it_live-1E40AF?style=for-the-badge)](https://viju03-tech.github.io/meetscribe/)
+[![View repository](https://img.shields.io/badge/View_repository-2563EB?style=for-the-badge)](https://github.com/xi3ju/meetscribe)
+[![Try it live](https://img.shields.io/badge/Try_it_live-1E40AF?style=for-the-badge)](https://xi3ju.github.io/meetscribe/)
 
 <details>
 <summary><b>Features & technical highlights</b></summary>
@@ -120,7 +120,7 @@ AI meeting assistant that turns recordings and transcripts into grounded summari
 </tr>
 </table>
 
-**More on my profile:** [SecureNet AI](https://github.com/viju03-tech/SecureNet-AI) — CNN-LSTM network intrusion detection (research paper accepted at ICSADL 2026) · [Cognifyz ML Internship](https://github.com/viju03-tech/Cognifyz-ML-Internship)
+**More on my profile:** [SecureNet AI](https://github.com/xi3ju/SecureNet-AI) — CNN-LSTM network intrusion detection (research paper accepted at ICSADL 2026) · [Cognifyz ML Internship](https://github.com/xi3ju/Cognifyz-ML-Internship)
 
 ---
 
@@ -136,12 +136,12 @@ AI meeting assistant that turns recordings and transcripts into grounded summari
 
 <div align="center">
 
-![Viju's GitHub Stats](https://github-readme-stats.vercel.app/api?username=viju03-tech&show_icons=true&bg_color=0D1B2E&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA&border_color=1E3A5F&hide_border=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=viju03-tech&layout=compact&bg_color=0D1B2E&title_color=60A5FA&text_color=C9D1D9&border_color=1E3A5F&hide_border=false)
+![Viju's GitHub Stats](https://github-readme-stats.vercel.app/api?username=xi3ju&show_icons=true&bg_color=0D1B2E&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA&border_color=1E3A5F&hide_border=false)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xi3ju&layout=compact&bg_color=0D1B2E&title_color=60A5FA&text_color=C9D1D9&border_color=1E3A5F&hide_border=false)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=viju03-tech&background=0D1B2E&border=1E3A5F&stroke=60A5FA&ring=60A5FA&fire=60A5FA&currStreakNum=60A5FA&sideNums=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=C9D1D9)
+![GitHub Streak](https://streak-stats.demolab.com?user=xi3ju&background=0D1B2E&border=1E3A5F&stroke=60A5FA&ring=60A5FA&fire=60A5FA&currStreakNum=60A5FA&sideNums=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=C9D1D9)
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=viju03-tech&bg_color=0d1b2e&color=60a5fa&line=60a5fa&point=60a5fa&area=true&hide_border=true)](https://github.com/viju03-tech)
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=xi3ju&bg_color=0d1b2e&color=60a5fa&line=60a5fa&point=60a5fa&area=true&hide_border=true)](https://github.com/xi3ju)
 
 </div>
 
@@ -151,7 +151,7 @@ AI meeting assistant that turns recordings and transcripts into grounded summari
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/viju03-tech/viju03-tech/output/github-contribution-grid-snake-dark.svg)
+![Snake animation](https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
@@ -161,7 +161,7 @@ AI meeting assistant that turns recordings and transcripts into grounded summari
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/viju03-tech)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xi3ju)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viju-b-4499823b4)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/wi.juu/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vijuaswin03@gmail.com)
