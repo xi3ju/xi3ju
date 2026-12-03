@@ -34,6 +34,8 @@ import os
 import random
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
@@ -164,10 +166,51 @@ def esc(s: object) -> str:
     return html.escape(str(s), quote=True)
 
 
+# ---------------------------------------------------------------- resilient HTTP
+# TRACEN topics 11-13: strict timeouts + retries with exponential backoff and
+# jitter, max 3 attempts, transient failures only (timeouts, connection errors,
+# HTTP 429 and 5xx). Other 4xx errors fail fast — retrying a bad request
+# never fixes it.
+MAX_ATTEMPTS = 3
+
+
+def _is_transient(exc: BaseException) -> bool:
+    """True when a failed request is worth retrying."""
+    if isinstance(exc, urllib.error.HTTPError):
+        return exc.code == 429 or exc.code >= 500
+    # URLError covers timeouts and connection resets/refusals.
+    return isinstance(exc, urllib.error.URLError)
+
+
+def _backoff_sleep(attempt: int) -> None:
+    """Exponential backoff with jitter: ~1s, ~2s, ~4s + up to 0.5s jitter."""
+    delay = min(2 ** attempt, 8) + random.uniform(0, 0.5)
+    print(f"  retrying in {delay:.1f}s (attempt {attempt + 2}/{MAX_ATTEMPTS}) ...")
+    time.sleep(delay)
+
+
+def fetch_bytes(req: urllib.request.Request, timeout: int = 30) -> bytes:
+    """Open a request with retries; return the response body bytes."""
+    for attempt in range(MAX_ATTEMPTS):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except Exception as exc:  # noqa: BLE001 - retried below, else re-raised
+            if attempt == MAX_ATTEMPTS - 1 or not _is_transient(exc):
+                raise
+            print(f"  request failed ({exc}); ", end="")
+            _backoff_sleep(attempt)
+    raise AssertionError("unreachable")  # pragma: no cover
+
+
+def fetch_json(req: urllib.request.Request, timeout: int = 30):
+    """Open a request with retries; return the parsed JSON body."""
+    return json.loads(fetch_bytes(req, timeout=timeout).decode("utf-8"))
+
+
 def http_get(url: str, timeout: int = 30) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "xi3ju-profile-cards/1.0"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    return fetch_bytes(req, timeout=timeout)
 
 
 def luminance(hexcolor: str) -> float:
@@ -416,25 +459,21 @@ def check_svg(path: Path) -> list[str]:
 
 # ---------------------------------------------------------------- data layer
 def _rest(path: str):
-    import json as _json
     req = urllib.request.Request(
         f"https://api.github.com{path}",
         headers={"User-Agent": "xi3ju-profile-cards/1.0",
                  **({"Authorization": f"Bearer {GITHUB_TOKEN}"} if GITHUB_TOKEN else {})})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return _json.load(r)
+    return fetch_json(req, timeout=30)
 
 
 def _graphql(query: str):
-    import json as _json
     req = urllib.request.Request(
         "https://api.github.com/graphql",
-        data=_json.dumps({"query": query}).encode(),
+        data=json.dumps({"query": query}).encode(),
         headers={"Authorization": f"Bearer {GITHUB_TOKEN}",
                  "Content-Type": "application/json",
                  "User-Agent": "xi3ju-profile-cards/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return _json.load(r)
+    return fetch_json(req, timeout=30)
 
 
 def _scrape_contributions() -> tuple[dict, int | None]:
