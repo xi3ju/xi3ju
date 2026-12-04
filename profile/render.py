@@ -627,6 +627,7 @@ def load_avatar() -> str:
 def avatar_tiles(n: int = 21) -> list[tuple[float, float, str]]:
     """Sample an n x n grid of colours from the avatar photo."""
     from PIL import Image
+    load_avatar()  # downloads profile/avatar.jpg if missing (fresh checkout)
     im = Image.open(AVATAR_JPG).convert("RGB").resize((n, n))
     tiles = []
     for gy in range(n):
