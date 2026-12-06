@@ -100,9 +100,9 @@
     <rect x="341" y="504" width="69" height="22" rx="11" fill="none" stroke="#3B82F6" stroke-width="1" opacity="0.55"/>
     <text x="375" y="520" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#3B82F6" text-anchor="middle">Active</text>
     <text x="60" y="556" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#EAF2FB">Vyre Core</text>
-    <text x="60" y="584" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B9BB4">All-in-one Discord bot for</text>
-    <text x="60" y="606" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B9BB4">my Void server — moderation,</text>
-    <text x="60" y="628" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B9BB4">music, XP and utilities.</text>
+    <text x="60" y="584" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B9BB4">All-in-one Discord bot —</text>
+    <text x="60" y="606" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B9BB4">moderation, music, XP</text>
+    <text x="60" y="628" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B9BB4">and utilities.</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" dur="0.7s" begin="1.20s" fill="freeze"/>
