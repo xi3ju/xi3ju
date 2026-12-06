@@ -35,6 +35,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=xi3ju&background=0D1B2E&border=1E3A5F&stroke=1E3A5F&ring=60A5FA&fire=60A5FA&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=8B9BB4&sideLabels=8B9BB4&dates=8B9BB4" alt="GitHub streak" />
+
+</div>
+
 <img src="assets/divider.svg" width="100%" alt="" />
 <br />
 
