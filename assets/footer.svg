@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="140" viewBox="0 0 854 140">
+  <defs>
+    <linearGradient id="bgf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A1626"/>
+      <stop offset="1" stop-color="#122A44"/>
+    </linearGradient>
+    <linearGradient id="accentf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="854" height="140" rx="16" fill="url(#bgf)"/>
+  <rect x="0" y="0" width="854" height="3" fill="url(#accentf)"/>
+  <text x="427" y="62" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#EAF2FB" text-anchor="middle" letter-spacing="2">TAMIL NADU, INDIA</text>
+  <text x="427" y="90" font-family="Arial, sans-serif" font-size="13" fill="#8B9BB4" text-anchor="middle">Building AI that actually ships.</text>
+</svg>

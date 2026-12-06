@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="64" viewBox="0 0 420 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1626"/>
+      <stop offset="0.55" stop-color="#0D1B2E"/>
+      <stop offset="1" stop-color="#122A44"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="2" y="2" width="416" height="60" rx="14"/></clipPath>
+  </defs>
+  <rect width="420" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="2" y="2" width="416" height="60" rx="14" fill="url(#shine)" clip-path="url(#clip)">
+    <animate attributeName="x" values="-416;416;-416" dur="6s" begin="0.0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="416" height="3" fill="url(#ac)" opacity="0.9">
+    <animate attributeName="width" values="0;416" dur="1s" begin="0.2s" fill="freeze"/>
+  </rect>
+  <rect x="14" y="14" width="36" height="36" rx="10" fill="#10233A" stroke="#1E3A5F" stroke-width="1"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+<g fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round"><circle cx="32" cy="32" r="4.5"/><path d="M38.5 32 H41.5"/><path d="M36.6 36.6 L38.8 38.8"/><path d="M32 38.5 V41.5"/><path d="M27.4 36.6 L25.2 38.8"/><path d="M25.5 32 H22.5"/><path d="M27.4 27.4 L25.2 25.2"/><path d="M32 25.5 V22.5"/><path d="M36.6 27.4 L38.8 25.2"/></g>  </g>
+  <text x="62" y="40" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="20" font-weight="900" fill="#EAF2FB" letter-spacing="0.5">Tools &amp; Platforms
+    <animate attributeName="opacity" values="0;1" dur="0.7s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="-12 0; 0 0" dur="0.7s" fill="freeze"/>
+  </text>
+  <rect x="388" y="28" width="8" height="8" rx="2" fill="url(#ac)" opacity="0.85" transform="rotate(45 392 32)"/>
+</svg>
