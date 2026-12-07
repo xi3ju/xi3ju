@@ -1,47 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="854" height="424" viewBox="0 0 854 424">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A1626"/>
-      <stop offset="0.55" stop-color="#0D1B2E"/>
-      <stop offset="1" stop-color="#122A44"/>
-    </linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#60A5FA"/>
-      <stop offset="0.5" stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#1E40AF"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="clip"><rect x="2" y="2" width="850" height="420" rx="16"/></clipPath>
-  </defs>
-  <rect width="854" height="424" rx="16" fill="url(#bg)"/>
-  <rect x="2" y="2" width="850" height="420" rx="16" fill="url(#shine)" clip-path="url(#clip)">
-    <animate attributeName="x" values="-850;850;-850" dur="7s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="2" y="2" width="850" height="3" fill="url(#ac)" opacity="0.9"/>
-  <circle cx="770" cy="330" r="150" fill="#1E40AF" opacity="0.16"/>
-  <circle cx="770" cy="330" r="150" fill="none" stroke="#1E3A5F" stroke-width="1" opacity="0.5"/>
-  <circle cx="84" cy="90" r="110" fill="none" stroke="#1E3A5F" stroke-width="1" opacity="0.35"/>
-  <g fill="#60A5FA" opacity="0.5">
-    <circle cx="120" cy="330" r="3"/><circle cx="150" cy="352" r="3"/><circle cx="180" cy="330" r="3"/><circle cx="700" cy="80" r="3"/><circle cx="730" cy="102" r="3"/><circle cx="670" cy="102" r="3"/>
-  </g>
-  <text x="427" y="76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" fill="#60A5FA" text-anchor="middle" letter-spacing="4">B.E. CSE GRADUATE &#8226; SATHYABAMA 2022&#8211;2026</text>
-  <text x="427" y="172" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="76" font-weight="900" fill="#EAF2FB" text-anchor="middle" letter-spacing="4">VIJU B
-    <animate attributeName="opacity" values="0;1" dur="0.9s" fill="freeze"/>
-  </text>
-  <rect x="367" y="192" width="120" height="4" rx="2" fill="url(#ac)">
-    <animate attributeName="width" values="0;120" dur="1s" begin="0.4s" fill="freeze"/>
-  </rect>
-  <text x="427" y="238" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#EAF2FB" text-anchor="middle" letter-spacing="6">BUILD &#8226; LEARN &#8226; SHIP</text>
-  <text x="427" y="278" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#C9D1D9" text-anchor="middle">Data Science &amp; ML &#8226; AI Builder &#8212; building HireSense &amp; MeetScribe.</text>
-  <rect x="241" y="312" width="110" height="30" rx="15" fill="#10233A" stroke="#1E3A5F" stroke-width="1"/>
-  <text x="296" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#93C5FD" text-anchor="middle" letter-spacing="2">PYTHON</text>
-  <rect x="367" y="312" width="100" height="30" rx="15" fill="#10233A" stroke="#1E3A5F" stroke-width="1"/>
-  <text x="417" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#93C5FD" text-anchor="middle" letter-spacing="2">AI / ML</text>
-  <rect x="483" y="312" width="130" height="30" rx="15" fill="#10233A" stroke="#1E3A5F" stroke-width="1"/>
-  <text x="548" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#93C5FD" text-anchor="middle" letter-spacing="2">DATA SCIENCE</text>
-  <text x="427" y="380" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B9BB4" text-anchor="middle">Tamil Nadu, India  &#8226;  github.com/xi3ju</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="420" viewBox="0 0 854 420">
+<rect width="854" height="420" fill="#0A0A0B"/>
+<rect x="1" y="1" width="852" height="418" fill="none" stroke="#26262B" stroke-width="1"/>
+<circle cx="427" cy="86" r="118" fill="none" stroke="#26262B" stroke-width="1" opacity="0.5"/>
+<circle cx="427" cy="86" r="96" fill="none" stroke="#26262B" stroke-width="1" opacity="0.25"/>
+<g opacity="0.07"><circle cx="60" cy="300" r="1.2" fill="#C9C9CE" opacity="0.35"/><circle cx="790" cy="60" r="1.4" fill="#C9C9CE" opacity="0.35"/><circle cx="700" cy="330" r="1.0" fill="#C9C9CE" opacity="0.35"/><circle cx="150" cy="40" r="1.1" fill="#C9C9CE" opacity="0.35"/><circle cx="830" cy="200" r="1.2" fill="#C9C9CE" opacity="0.35"/><circle cx="30" cy="150" r="1.0" fill="#C9C9CE" opacity="0.35"/><circle cx="420" cy="20" r="1.0" fill="#C9C9CE" opacity="0.35"/><circle cx="620" cy="340" r="1.2" fill="#C9C9CE" opacity="0.35"/></g>
+<g transform="translate(427,86)"><rect x="-26" y="-26" width="52" height="52" fill="none" stroke="#C9C9CE" stroke-width="1.5" transform="rotate(45)"/>
+<polygon points="0,-13 13,0 0,13 -13,0" fill="#D61F2C"/>
+<circle cx="0" cy="0" r="3" fill="#0A0A0B"/>
+</g>
+<text x="427" y="182" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9C9CA3" text-anchor="middle" letter-spacing="5">B.E. CSE GRADUATE &#183; SATHYABAMA 2022&#8211;2026</text>
+<text x="427" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="80" fill="#F2EFE9" text-anchor="middle" letter-spacing="12">VIJU B</text>
+<line x1="367" y1="272" x2="487" y2="272" stroke="#D61F2C" stroke-width="2"/>
+<polygon points="427,266 433,272 427,278 421,272" fill="#D61F2C"/>
+<text x="427" y="306" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#C9C9CE" text-anchor="middle">Where shadows unite.</text>
+<text x="427" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#9C9CA3" text-anchor="middle">Data Science &amp; ML &#183; AI Builder &#8212; building HireSense &amp; MeetScribe</text>
+<rect x="252" y="352" width="104" height="28" rx="14" fill="none" stroke="#2A2A2E" stroke-width="1"/>
+<text x="304" y="371" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#C9C9CE" text-anchor="middle" letter-spacing="2">PYTHON</text>
+<rect x="370" y="352" width="132" height="28" rx="14" fill="#8E0F1A"/>
+<text x="436" y="371" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#F2EFE9" text-anchor="middle" letter-spacing="2">DATA SCIENCE</text>
+<rect x="516" y="352" width="96" height="28" rx="14" fill="none" stroke="#2A2A2E" stroke-width="1"/>
+<text x="564" y="371" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#C9C9CE" text-anchor="middle" letter-spacing="2">AI / ML</text>
+<text x="427" y="406" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#6E6E75" text-anchor="middle" letter-spacing="4">BUILD &#183; LEARN &#183; SHIP &#8212; TAMIL NADU, INDIA</text>
 </svg>

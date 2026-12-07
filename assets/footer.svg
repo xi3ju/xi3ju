@@ -1,17 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="854" height="140" viewBox="0 0 854 140">
-  <defs>
-    <linearGradient id="bgf" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0A1626"/>
-      <stop offset="1" stop-color="#122A44"/>
-    </linearGradient>
-    <linearGradient id="accentf" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#60A5FA"/>
-      <stop offset="0.5" stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#1E40AF"/>
-    </linearGradient>
-  </defs>
-  <rect width="854" height="140" rx="16" fill="url(#bgf)"/>
-  <rect x="0" y="0" width="854" height="3" fill="url(#accentf)"/>
-  <text x="427" y="62" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#EAF2FB" text-anchor="middle" letter-spacing="2">TAMIL NADU, INDIA</text>
-  <text x="427" y="90" font-family="Arial, sans-serif" font-size="13" fill="#8B9BB4" text-anchor="middle">Building AI that actually ships.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="132" viewBox="0 0 854 132">
+<rect width="854" height="132" fill="#0A0A0B"/>
+<rect x="1" y="1" width="852" height="130" fill="none" stroke="#26262B" stroke-width="1"/>
+<line x1="327" y1="1" x2="527" y2="1" stroke="#D61F2C" stroke-width="2"/>
+<g transform="translate(427,34)"><rect x="-9" y="-9" width="18" height="18" fill="none" stroke="#C9C9CE" stroke-width="1.2" transform="rotate(45)"/><polygon points="0,-5 5,0 0,5 -5,0" fill="#D61F2C"/></g>
+<text x="427" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#F2EFE9" text-anchor="middle" letter-spacing="4">TAMIL NADU, INDIA</text>
+<text x="427" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" fill="#9C9CA3" text-anchor="middle">Building AI that actually ships.</text>
 </svg>

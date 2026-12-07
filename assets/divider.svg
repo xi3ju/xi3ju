@@ -1,32 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="854" height="44" viewBox="0 0 854 44">
-  <defs>
-    <linearGradient id="dg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#60A5FA"/>
-      <stop offset="0.5" stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#1E40AF"/>
-    </linearGradient>
-  </defs>
-  <rect x="28" y="25" width="798" height="5" rx="2.5" fill="#0A1626"/>
-  <rect x="28" y="21" width="798" height="3" rx="1.5" fill="url(#dg)" opacity="0.45"/>
-  <rect x="28" y="18" width="798" height="2.5" rx="1.25" fill="url(#dg)">
-    <animate attributeName="opacity" values="0.7;1;0.7" dur="2.6s" repeatCount="indefinite"/>
-  </rect>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="-140 0; 860 0" dur="4s" repeatCount="indefinite"/>
-    <circle cx="0" cy="19.5" r="10" fill="#60A5FA" opacity="0.25"/>
-    <rect x="-70" y="18" width="140" height="2.5" rx="1.25" fill="#FFFFFF" opacity="0.55"/>
-    <circle cx="0" cy="19.5" r="5" fill="#FFFFFF" opacity="0.95"/>
-  </g>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="2.6s" repeatCount="indefinite"/>
-    <polygon points="96,6 110,13 96,20 82,13" fill="#93C5FD"/>
-    <polygon points="82,13 96,20 96,34 82,27" fill="#3B82F6"/>
-    <polygon points="110,13 96,20 96,34 110,27" fill="#60A5FA"/>
-  </g>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="2.6s" begin="0.9s" repeatCount="indefinite"/>
-    <polygon points="758,6 772,13 758,20 744,13" fill="#93C5FD"/>
-    <polygon points="744,13 758,20 758,34 744,27" fill="#3B82F6"/>
-    <polygon points="772,13 758,20 758,34 772,27" fill="#60A5FA"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="28" viewBox="0 0 854 28">
+<line x1="48" y1="14" x2="398" y2="14" stroke="#26262B" stroke-width="1"/>
+<line x1="456" y1="14" x2="806" y2="14" stroke="#26262B" stroke-width="1"/>
+<polygon points="427,7 434,14 427,21 420,14" fill="#D61F2C"/>
+<circle cx="404" cy="14" r="1.5" fill="#C9C9CE"/>
+<circle cx="450" cy="14" r="1.5" fill="#C9C9CE"/>
 </svg>

@@ -1,36 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="64" viewBox="0 0 420 64">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A1626"/>
-      <stop offset="0.55" stop-color="#0D1B2E"/>
-      <stop offset="1" stop-color="#122A44"/>
-    </linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#60A5FA"/>
-      <stop offset="0.5" stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#1E40AF"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="clip"><rect x="2" y="2" width="416" height="60" rx="14"/></clipPath>
-  </defs>
-  <rect width="420" height="64" rx="14" fill="url(#bg)"/>
-  <rect x="2" y="2" width="416" height="60" rx="14" fill="url(#shine)" clip-path="url(#clip)">
-    <animate attributeName="x" values="-416;416;-416" dur="6s" begin="0.0s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="2" y="2" width="416" height="3" fill="url(#ac)" opacity="0.9">
-    <animate attributeName="width" values="0;416" dur="1s" begin="0.2s" fill="freeze"/>
-  </rect>
-  <rect x="14" y="14" width="36" height="36" rx="10" fill="#10233A" stroke="#1E3A5F" stroke-width="1"/>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
-<g fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="22" width="16" height="6" rx="2"/><rect x="24" y="29" width="16" height="6" rx="2"/><rect x="24" y="36" width="16" height="6" rx="2"/></g><circle cx="28" cy="25" r="1" fill="#60A5FA"/><circle cx="28" cy="32" r="1" fill="#60A5FA"/><circle cx="28" cy="39" r="1" fill="#60A5FA"/>  </g>
-  <text x="62" y="40" font-family="'Arial Black', 'Segoe UI Black', 'Segoe UI', sans-serif" font-size="20" font-weight="900" fill="#EAF2FB" letter-spacing="0.5">Backend &amp; Web
-    <animate attributeName="opacity" values="0;1" dur="0.7s" fill="freeze"/>
-    <animateTransform attributeName="transform" type="translate" values="-12 0; 0 0" dur="0.7s" fill="freeze"/>
-  </text>
-  <rect x="388" y="28" width="8" height="8" rx="2" fill="url(#ac)" opacity="0.85" transform="rotate(45 392 32)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="52" viewBox="0 0 240 52">
+<polygon points="8,22 13,27 8,32 3,27" fill="#D61F2C"/>
+<text x="24" y="32" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#C9C9CE" letter-spacing="3">BACKEND &amp; WEB</text>
+<line x1="24" y1="42" x2="220" y2="42" stroke="#26262B" stroke-width="1"/>
 </svg>
