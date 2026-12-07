@@ -8,9 +8,9 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=xi3ju&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/xi3ju?style=for-the-badge" alt="Followers" />
-<img src="https://img.shields.io/github/stars/xi3ju?style=for-the-badge" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=xi3ju&style=for-the-badge&color=8B7BC7" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/xi3ju?style=for-the-badge&color=5B3E96" alt="Followers" />
+<img src="https://img.shields.io/github/stars/xi3ju?style=for-the-badge&color=8B7BC7" alt="Stars" />
 
 </div>
 
@@ -22,7 +22,7 @@
 <img src="assets/divider.svg" width="100%" alt="" />
 <br />
 
-<img src="assets/section-projects.svg" width="100%" alt="Selected Work" />
+<img src="assets/section-work.svg" width="100%" alt="Selected Work" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 <br />
@@ -37,14 +37,14 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=xi3ju&show_icons=true&bg_color=0A0A0B&title_color=FF5A66&text_color=C9C9CE&icon_color=D61F2C&border_color=2A2A2E" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xi3ju&layout=compact&langs_count=8&bg_color=0A0A0B&title_color=FF5A66&text_color=C9C9CE&border_color=2A2A2E" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=xi3ju&show_icons=true&bg_color=F7F3FC&title_color=5B3E96&text_color=2E1F4D&icon_color=8B7BC7&border_color=DCCFF0" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xi3ju&layout=compact&langs_count=8&bg_color=F7F3FC&title_color=5B3E96&text_color=2E1F4D&border_color=DCCFF0" alt="Top languages" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=xi3ju&background=0A0A0B&border=2A2A2E&stroke=2A2A2E&ring=D61F2C&fire=D61F2C&currStreakNum=F2EFE9&sideNums=C9C9CE&currStreakLabel=9C9CA3&sideLabels=9C9CA3&dates=9C9CA3" alt="GitHub streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=xi3ju&background=F7F3FC&border=DCCFF0&stroke=DCCFF0&ring=8B7BC7&fire=5B3E96&currStreakNum=2E1F4D&sideNums=6B5B8A&currStreakLabel=6B5B8A&sideLabels=6B5B8A&dates=9A8BB8" alt="GitHub streak" />
 
 </div>
 

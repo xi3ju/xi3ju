@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="52" viewBox="0 0 240 52">
-<polygon points="8,22 13,27 8,32 3,27" fill="#D61F2C"/>
-<text x="24" y="32" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#C9C9CE" letter-spacing="3">BACKEND &amp; WEB</text>
-<line x1="24" y1="42" x2="220" y2="42" stroke="#26262B" stroke-width="1"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="52" viewBox="0 0 240 52"><rect width="240" height="52" fill="#FFFFFF"/><rect x="1" y="1" width="238" height="50" rx="14" fill="#EFE7F9" stroke="#C9B6E8" stroke-width="1"/><text x="120" y="33" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#3D2566">Backend &amp; Web</text></svg>

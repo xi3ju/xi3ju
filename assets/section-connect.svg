@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="854" height="96" viewBox="0 0 854 96">
-<rect width="854" height="96" fill="#0A0A0B"/>
-<rect x="1" y="1" width="852" height="94" fill="none" stroke="#26262B" stroke-width="1"/>
-<circle cx="800" cy="10" r="120" fill="none" stroke="#26262B" stroke-width="1" opacity="0.35"/>
-<g opacity="0.06"><circle cx="60" cy="300" r="1.2" fill="#C9C9CE" opacity="0.35"/><circle cx="790" cy="60" r="1.4" fill="#C9C9CE" opacity="0.35"/><circle cx="700" cy="330" r="1.0" fill="#C9C9CE" opacity="0.35"/><circle cx="150" cy="40" r="1.1" fill="#C9C9CE" opacity="0.35"/><circle cx="830" cy="200" r="1.2" fill="#C9C9CE" opacity="0.35"/><circle cx="30" cy="150" r="1.0" fill="#C9C9CE" opacity="0.35"/><circle cx="420" cy="20" r="1.0" fill="#C9C9CE" opacity="0.35"/><circle cx="620" cy="340" r="1.2" fill="#C9C9CE" opacity="0.35"/></g>
-<text x="48" y="58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#FF5A66" letter-spacing="3">05</text>
-<text x="104" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#F2EFE9">Connect</text>
-<line x1="250" y1="50" x2="806" y2="50" stroke="#26262B" stroke-width="1"/>
-<polygon points="242,50 248,44 254,50 248,56" fill="#D61F2C"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150"><rect width="1200" height="150" fill="#F7F3FC"/><text x="60" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-style="italic" fill="#3D2566">say hello</text><text x="60" y="88" font-family="'Segoe UI', Arial, sans-serif" font-size="19" fill="#6B5B8A">find me here</text><line x1="60" y1="112" x2="1140" y2="112" stroke="#E2D5F3" stroke-width="1.5"/><ellipse cx="1108.0" cy="40.3" rx="5.5" ry="8.8" fill="#C9B6E8" opacity="0.95" transform="rotate(0 1108.0 40.3)"/><ellipse cx="1115.3" cy="45.6" rx="5.5" ry="8.8" fill="#C9B6E8" opacity="0.95" transform="rotate(72 1115.3 45.6)"/><ellipse cx="1112.5" cy="54.2" rx="5.5" ry="8.8" fill="#C9B6E8" opacity="0.95" transform="rotate(144 1112.5 54.2)"/><ellipse cx="1103.5" cy="54.2" rx="5.5" ry="8.8" fill="#C9B6E8" opacity="0.95" transform="rotate(216 1103.5 54.2)"/><ellipse cx="1100.7" cy="45.6" rx="5.5" ry="8.8" fill="#C9B6E8" opacity="0.95" transform="rotate(288 1100.7 45.6)"/><circle cx="1108" cy="48" r="3.5200000000000005" fill="#5B3E96"/></svg>
