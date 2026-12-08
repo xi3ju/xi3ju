@@ -1,0 +1,55 @@
+# Daily auto-update for the Data Story profile README.
+#
+# Live in xi3ju/xi3ju since 8 Dec 2026, pushed at Pooja's go-ahead.
+# Check the repo head first (safe_shared_repo_push) before any manual
+# push, so it never overwrites anyone else's work.
+#
+# What it does, daily at 00:00 UTC (and on demand):
+#   * runs render_datastory.py with GITHUB_TOKEN (the repo's built-in token)
+#     - GraphQL gives the verified total-contributions count + grid
+#     - REST gives repos / followers / stars / PRs / language bytes
+#     - without a token the script falls back to scraping the public
+#       contributions page, then to the cached snapshot — it never invents
+#       a number
+#   * regenerates the README.md summary line, language bar, contribution
+#     graph + status block and game-of-life.svg (still generated from the
+#     real contribution grid, but no longer embedded — the Game of Life
+#     section was removed in the spacious-and-compact pass)
+#   * commits ONLY when one of those files actually changed
+#
+# No payment, no GitSkins sign-in, no third-party service writes anything
+# to the repo — the only writer is github-actions[bot] committing the
+# generator's own output.
+
+name: Regenerate Data Story profile
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # daily at 00:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate Data Story README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 render_datastory.py --check
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md game-of-life.svg contribution-graph.svg status.svg languages-bar.svg banner.svg pixel-bear.svg profile-card.svg datastory_data.json preview.html
+          git diff --cached --quiet || git commit -m "chore: daily Data Story refresh"
+          git push
