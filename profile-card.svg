@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>Viju B — @xi3ju — GitHub profile card</title>
+  <defs>
+    <clipPath id="avatarClip">
+      <circle cx="130" cy="130" r="80"/>
+    </clipPath>
+    <linearGradient id="pillGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#6D5BD0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="798" height="398" rx="20" fill="#0A0A12" stroke="#1E2A44" stroke-width="2"/>
+  <rect x="1" y="1" width="798" height="6" rx="3" fill="#3B82F6" opacity="0.55"/>
+
+  <!-- Avatar: original pixel polar-bear head, after her own avatar -->
+  <g clip-path="url(#avatarClip)">
+    <rect x="50" y="50" width="160" height="160" fill="#16263F"/>
+    <!-- stars -->
+    <circle cx="70" cy="70" r="2" fill="#EAF0FF"/>
+    <circle cx="190" cy="65" r="2" fill="#60A5FA"/>
+    <circle cx="200" cy="100" r="1.5" fill="#EAF0FF"/>
+    <circle cx="62" cy="105" r="1.5" fill="#8B7BC7"/>
+    <!-- ears -->
+    <circle cx="88" cy="92" r="16" fill="#F5F5F7"/>
+    <circle cx="172" cy="92" r="16" fill="#F5F5F7"/>
+    <circle cx="88" cy="92" r="8" fill="#9AB0D0"/>
+    <circle cx="172" cy="92" r="8" fill="#9AB0D0"/>
+    <!-- head -->
+    <rect x="72" y="78" width="116" height="96" rx="28" fill="#F5F5F7"/>
+    <!-- headphones band -->
+    <path d="M 62 118 A 68 68 0 0 1 198 118" fill="none" stroke="#1A1A1E" stroke-width="10"/>
+    <!-- headphone cups -->
+    <rect x="50" y="108" width="22" height="38" rx="10" fill="#1A1A1E"/>
+    <rect x="188" y="108" width="22" height="38" rx="10" fill="#1A1A1E"/>
+    <!-- eyes -->
+    <circle cx="108" cy="128" r="5" fill="#1A1A1E"/>
+    <circle cx="152" cy="128" r="5" fill="#1A1A1E"/>
+    <!-- nose + mouth -->
+    <ellipse cx="130" cy="150" rx="10" ry="7" fill="#1A1A1E"/>
+    <path d="M 130 157 L 130 164 M 130 164 Q 122 170 114 166 M 130 164 Q 138 170 146 166" fill="none" stroke="#1A1A1E" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <circle cx="130" cy="130" r="80" fill="none" stroke="#3B82F6" stroke-width="3"/>
+  <text x="130" y="245" text-anchor="middle" font-size="13" fill="#9AB0D0" letter-spacing="2">DATA SCIENCE</text>
+
+  <!-- Right: identity -->
+  <text x="255" y="78" font-size="38" font-weight="700" fill="#EAF0FF">Viju B</text>
+  <text x="255" y="108" font-size="18" fill="#60A5FA">@xi3ju</text>
+
+  <rect x="255" y="122" width="132" height="26" rx="13" fill="url(#pillGrad)"/>
+  <text x="321" y="140" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">DATA SCIENCE</text>
+  <rect x="397" y="122" width="118" height="26" rx="13" fill="none" stroke="#6D5BD0" stroke-width="1.5"/>
+  <text x="456" y="140" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1" fill="#A78BFA">OPEN TO WORK</text>
+
+  <text x="255" y="182" font-size="16" fill="#EAF0FF">Data Science &amp; ML • AI Builder • B.E. CSE, Sathyabama</text>
+  <text x="255" y="204" font-size="16" fill="#9AB0D0">Building HireSense &amp; MeetScribe.</text>
+
+  <text x="255" y="240" font-size="15" fill="#EAF0FF"><tspan font-weight="700">2</tspan><tspan fill="#9AB0D0"> followers · </tspan><tspan font-weight="700">4</tspan><tspan fill="#9AB0D0"> following · </tspan><tspan font-weight="700">10</tspan><tspan fill="#9AB0D0"> repos · </tspan><tspan font-weight="700">1</tspan><tspan fill="#9AB0D0"> star</tspan></text>
+  <text x="255" y="266" font-size="14" fill="#9AB0D0">Tamil Nadu, India · Sathyabama Institute of</text>
+  <text x="255" y="286" font-size="14" fill="#9AB0D0">Science and Technology</text>
+  <text x="255" y="312" font-size="14" fill="#60A5FA">xi3ju.github.io/hiresense</text>
+
+  <!-- Divider -->
+  <line x1="40" y1="330" x2="760" y2="330" stroke="#1E2A44" stroke-width="1.5"/>
+
+  <!-- Achievements -->
+  <text x="40" y="358" font-size="12" font-weight="700" letter-spacing="2" fill="#9AB0D0">ACHIEVEMENTS</text>
+  <g font-size="13" font-weight="600">
+    <rect x="40" y="368" width="118" height="26" rx="13" fill="#16263F" stroke="#3B82F6" stroke-width="1"/>
+    <circle cx="58" cy="381" r="4" fill="#60A5FA"/>
+    <text x="70" y="386" fill="#EAF0FF">Pull Shark</text>
+    <rect x="170" y="368" width="86" height="26" rx="13" fill="#16263F" stroke="#6D5BD0" stroke-width="1"/>
+    <circle cx="188" cy="381" r="4" fill="#8B7BC7"/>
+    <text x="200" y="386" fill="#EAF0FF">YOLO</text>
+    <rect x="268" y="368" width="118" height="26" rx="13" fill="#16263F" stroke="#60A5FA" stroke-width="1"/>
+    <circle cx="286" cy="381" r="4" fill="#3B82F6"/>
+    <text x="298" y="386" fill="#EAF0FF">Quickdraw</text>
+  </g>
+  <text x="760" y="386" text-anchor="end" font-size="13" fill="#9AB0D0">github.com/xi3ju</text>
+</svg>
