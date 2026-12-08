@@ -13,7 +13,7 @@ What it does:
     set (also gives the verified total-contributions count); otherwise the
     public contributions page is scraped for per-day levels 0-4 (no token
     needed); otherwise the cached grid in datastory_data.json.
-  * Regenerates the README.md summary line, language bar, contribution
+  * Regenerates the language bar, contribution
     graph + status block and game-of-life.svg from verified numbers only,
     and the preview.html Game of Life from the REAL contribution grid —
     never random, never GitSkins' unverified 605 contributions / 17-day
@@ -71,6 +71,76 @@ PROJECT_REPOS = [
     "hiresense", "meetscribe", "SecureNet-AI", "fraud-detector",
     "Cognifyz-ML-Internship", "winslim", "tidy", "voice-assistant",
 ]
+
+# Selected Work table (12 Dec 2026): plain list replaced by a table with a
+# Status column. Status means only this: "Live" = has a live GitHub Pages
+# site (only HireSense and MeetScribe), "Repo" = repo only, no live site.
+# Never claim a live site for the other 6, never invent "Active"/"Completed".
+# Selected Work table — full 8-project version restored 8 Dec 2026 at
+# Pooja's request ("looking too simple, i dont want simpler" — the
+# shortened 4-row version was too plain). All 8 projects, with descriptions.
+# (name, title, description, status, links) — links are (label, url) pairs.
+WORK_ROWS = [
+    ("HireSense", "AI Resume Analyzer",
+     "Skill match, ATS score, salary estimate, resume builder. Runs in the browser.",
+     "🟢 Live", [("Live site", "https://xi3ju.github.io/hiresense/"),
+                  ("Repo", "https://github.com/xi3ju/hiresense")]),
+    ("MeetScribe", "AI Meeting Assistant",
+     "Transcript, summary, action items, Q&A. Runs in the browser.",
+     "🟢 Live", [("Live site", "https://xi3ju.github.io/meetscribe/"),
+                  ("Repo", "https://github.com/xi3ju/meetscribe")]),
+    ("SecureNet-AI", "Network Intrusion Detection",
+     "CNN-LSTM, 97.41% test accuracy on CIC-IDS2017.",
+     "📦 Repo", [("Repo", "https://github.com/xi3ju/SecureNet-AI")]),
+    ("fraud-detector", "Credit Card Fraud Detection",
+     "Real Kaggle data, 284,807 rows, 492 fraud. Random forest, F1 0.87.",
+     "📦 Repo", [("Repo", "https://github.com/xi3ju/fraud-detector")]),
+    ("Cognifyz-ML-Internship", "ML Internship Tasks",
+     "Restaurant rating prediction (R² 0.63), cuisine classification, location analysis.",
+     "📦 Repo", [("Repo", "https://github.com/xi3ju/Cognifyz-ML-Internship")]),
+    ("WinSlim", "Windows Debloat & Tweaks",
+     "Windows 10/11 debloat & tweaks in PowerShell.",
+     "📦 Repo", [("Repo", "https://github.com/xi3ju/winslim")]),
+    ("tidy", "File Organizer CLI (Rust)",
+     "Sorts a folder's files by extension. Dry-run mode, never overwrites.",
+     "📦 Repo", [("Repo", "https://github.com/xi3ju/tidy")]),
+    ("voice-assistant", "Free Local Voice Assistant",
+     "Faster-Whisper listens, Ollama thinks, Piper speaks. No accounts, no keys.",
+     "📦 Repo", [("Repo", "https://github.com/xi3ju/voice-assistant")]),
+]
+WORK_STATUS_NOTE = "🟢 Live = live GitHub Pages site · 📦 Repo = repo only, no live site."
+
+
+def work_table_md():
+    """Selected Work as a Markdown table (README.md) — full version with
+    'What it does' column (restored 8 Dec 2026; the short version looked
+    too simple)."""
+    lines = ["| Project | What it does | Status | Links |",
+             "| --- | --- | --- | --- |"]
+    for name, title, desc, status, links in WORK_ROWS:
+        link_md = " · ".join("[%s](%s)" % (label, url) for label, url in links)
+        lines.append("| **%s — %s** | %s | %s | %s |"
+                     % (name, title, desc, status, link_md))
+    lines.append("")
+    lines.append(WORK_STATUS_NOTE)
+    return "\n".join(lines)
+
+
+def work_table_html():
+    """Selected Work as an HTML table (preview.html) — full version."""
+    rows = []
+    for name, title, desc, status, links in WORK_ROWS:
+        link_html = " · ".join('<a href="%s">%s</a>' % (url, label)
+                               for label, url in links)
+        rows.append(
+            '        <tr><td><b>%s — %s</b></td><td>%s</td>'
+            '<td class="status">%s</td><td>%s</td></tr>'
+            % (esc(name), esc(title), esc(desc), status, link_html))
+    return ('<table class="worktable">\n'
+            '      <thead><tr><th>Project</th><th>What it does</th>'
+            '<th>Status</th><th>Links</th></tr></thead>\n'
+            '      <tbody>\n' + "\n".join(rows) + '\n      </tbody>\n    </table>\n'
+            '    <p class="note center">%s</p>' % esc(WORK_STATUS_NOTE))
 
 # Midnight layout (midnight.shady style) on the Analogous palette
 # (blue + blue-violet, from colour theory + the pfp blue): near-black
@@ -882,29 +952,6 @@ def fetch_data(cached):
 
 
 # ------------------------------------------------------------------ rendering
-def summary_line(data):
-    """One-line summary under the header (replaces the old Chapter 02 stats
-    table). Contributions total appears only when GraphQL-verified; the
-    streak comes from the (scraped or GraphQL) grid, with its end date.
-    GitSkins' unverified 605 is never stated here — the graph note below
-    the status block is the only place it is mentioned, as unverified."""
-    parts = [
-        "%s public repos" % data["public_repos"],
-        "%s followers" % data["followers"],
-    ]
-    # Stars / PRs / streak are NOT repeated here — they live in the status
-    # block under the graph, so the header stays short and unduplicated.
-    if data["total_contributions"] is not None:
-        parts.append("%s contributions (last year)"
-                     % data["total_contributions"])
-    return " · ".join(parts)
-
-
-def summary_html(data):
-    """Same summary line, as the muted line under the preview header."""
-    return '<p class="muted">%s</p>' % summary_line(data)
-
-
 def replace_between(text, start_marker, end_marker, new_block):
     pattern = re.compile(re.escape(start_marker) + r".*?" + re.escape(end_marker),
                          re.DOTALL)
@@ -915,10 +962,6 @@ def replace_between(text, start_marker, end_marker, new_block):
 
 def update_readme(data, gol_info):
     text = README.read_text(encoding="utf-8")
-    # Header summary line (one line, replaces the old stats table)
-    text = replace_between(text, "<!-- DATASTORY-SUMMARY-START -->",
-                           "<!-- DATASTORY-SUMMARY-END -->",
-                           '<p align="center">%s</p>' % summary_line(data))
     # Language split: stacked bar SVG (Nikitha layout,
     # Analogous tints) directly under the graph + status block.
     intro = ("Verified live from the GitHub API, %s — bytes across all %d original "
@@ -929,12 +972,12 @@ def update_readme(data, gol_info):
                   "alt=\"Language split bar\" width=\"100%\" />\n</p>")
     text = replace_between(text, "<!-- DATASTORY-LANG-START -->",
                            "<!-- DATASTORY-LANG-END -->", lang_block)
-    # Contribution graph + status block (Nikitha layout, Analogous colours).
+    # Contribution graph + status block (Sairaj layout, Analogous colours).
     ordered = sorted(data["contrib_days"])[-365:]
-    graph_block = ('## \U0001f4ca GitHub Stats\n\n'
+    graph_block = ('## \U0001f4ca GitHub Analytics\n\n'
                    '<p align="center">\n  <img src="status.svg" '
                    'alt="Total stars earned, total PRs, current and longest streak" width="100%%" />\n</p>\n\n'
-                   '## \U0001f4c8 Activity Graph\n\n'
+                   '## Viju\'s Contribution Graph\n\n'
                    '<p align="center">\n  <img src="contribution-graph.svg" '
                    'alt="xi3ju\'s contribution graph — daily contribution levels over the last 12 months" width="100%%" />\n</p>\n\n'
                    'Contribution graph plots daily contribution levels (0–4) from %s to %s — levels only, no counts. '
@@ -942,6 +985,9 @@ def update_readme(data, gol_info):
                    % (ordered[0], ordered[-1]))
     text = replace_between(text, "<!-- DATASTORY-GRAPH-START -->",
                            "<!-- DATASTORY-GRAPH-END -->", graph_block)
+    # Selected Work table (replaces the old plain list).
+    text = replace_between(text, "<!-- DATASTORY-WORK-START -->",
+                           "<!-- DATASTORY-WORK-END -->", work_table_md())
     README.write_text(text, encoding="utf-8")
     return text
 
@@ -977,7 +1023,7 @@ def graph_status_html(data):
     if st["longest_start"] and st["longest_end"]:
         long_dates = "%s – %s" % (fmt_day(st["longest_start"]),
                                   fmt_day_year(st["longest_end"]))
-    return ('<h2>\U0001f4ca GitHub Stats</h2>\n'
+    return ('<h2>\U0001f4ca GitHub Analytics</h2>\n'
             '    <div class="statusrow">\n'
             '      <div class="statuscard"><div class="srow"><span>Total Stars Earned</span><b>%s</b></div>'
             '<div class="srow"><span>Total PRs</span><b>%s <small>(%s merged)</small></b></div></div>\n'
@@ -987,7 +1033,7 @@ def graph_status_html(data):
             '<div class="slabel">Longest Streak</div><div class="note">%s</div></div>\n'
             '    </div>\n'
             '    <p class="note center">Levels only (0–4). Total contributions unverified — not shown as a number.</p>\n'
-            '    <h2>\U0001f4c8 Activity Graph</h2>\n'
+            '    <h2>\U0001f4c8 Viju\'s Contribution Graph</h2>\n'
             '    <div class="center" style="margin-top:12px"><img src="contribution-graph.svg" '
             'alt="xi3ju\'s contribution graph" style="max-width:100%%;border-radius:10px"></div>\n'
             '    <p class="note center">Levels only (0–4), no counts.</p>'
@@ -997,9 +1043,6 @@ def graph_status_html(data):
 
 def update_preview(data, gol_info, seed_board):
     text = PREVIEW.read_text(encoding="utf-8")
-    # Header summary line (one line, replaces the old stats tiles + warning)
-    text = replace_between(text, "<!-- DATASTORY-SUMMARYHTML-START -->",
-                           "<!-- DATASTORY-SUMMARYHTML-END -->", summary_html(data))
     # Language bar: rebuild the stacked bar + legend (Nikitha layout,
     # Analogous tints) between markers.
     langbar_html = languages_bar_html(data)
@@ -1009,6 +1052,9 @@ def update_preview(data, gol_info, seed_board):
     graph_html = graph_status_html(data)
     text = replace_between(text, "<!-- DATASTORY-GRAPHHTML-START -->",
                            "<!-- DATASTORY-GRAPHHTML-END -->", graph_html)
+    # Selected Work table (replaces the old plain list).
+    text = replace_between(text, "<!-- DATASTORY-WORKHTML-START -->",
+                           "<!-- DATASTORY-WORKHTML-END -->", work_table_html())
     PREVIEW.write_text(text, encoding="utf-8")
     return text
 
@@ -1092,50 +1138,65 @@ def main():
             problems.append("missing static art: " + art)
         elif "midnight.shady" in (ROOT / art).read_text(encoding="utf-8", errors="ignore").lower():
             problems.append(art + " copies the reference profile's art")
-    # Profile card (Ashwin-style) must be used in the profile: the embed
-    # sits in the static header area, outside the generator's markers, so
-    # daily runs never remove it — validate it is still referenced here.
-    if 'src="profile-card.svg"' not in (ROOT / "README.md").read_text(encoding="utf-8"):
-        problems.append("README.md does not embed profile-card.svg")
-    if 'src="profile-card.svg"' not in (ROOT / "preview.html").read_text(encoding="utf-8"):
-        problems.append("preview.html does not embed profile-card.svg")
-    svg_err = svg_tag_check((ROOT / "profile-card.svg").read_text(encoding="utf-8"))
+    # Sairaj-style banner must be used in the profile: the embed sits in
+    # the static header area, outside the generator's markers, so daily
+    # runs never remove it — validate it is still referenced here.
+    # (The old Data Story profile-card check was replaced with this when
+    # the profile was rebuilt in Sairaj's style, 8 Dec 2026.)
+    if 'src="banner-sairaj.svg"' not in (ROOT / "README.md").read_text(encoding="utf-8"):
+        problems.append("README.md does not embed banner-sairaj.svg")
+    if 'src="banner-sairaj.svg"' not in (ROOT / "preview.html").read_text(encoding="utf-8"):
+        problems.append("preview.html does not embed banner-sairaj.svg")
+    svg_err = svg_tag_check((ROOT / "banner-sairaj.svg").read_text(encoding="utf-8"))
     if svg_err:
-        problems.append("profile-card.svg: " + svg_err)
+        problems.append("banner-sairaj.svg: " + svg_err)
     if "605" in (ROOT / "status.svg").read_text(encoding="utf-8"):
         problems.append("status.svg states unverified 605 as fact")
     if USERNAME not in (ROOT / "contribution-graph.svg").read_text(encoding="utf-8"):
         problems.append("contribution-graph.svg is missing the username label")
     readme = README.read_text(encoding="utf-8")
-    for marker in ("DATASTORY-SUMMARY-START", "DATASTORY-LANG-START",
-                   "DATASTORY-GRAPH-START"):
+    for marker in ("DATASTORY-LANG-START",
+                   "DATASTORY-GRAPH-START", "DATASTORY-WORK-START"):
         if marker not in readme:
             problems.append("README.md missing marker " + marker)
+    # Selected Work must be a table with a Status column, all 8 rows.
+    if "| Project | What it does | Status | Links |" not in readme:
+        problems.append("README.md Selected Work is not the status table")
+    for name, _title, _desc, _status, _links in WORK_ROWS:
+        if name not in readme:
+            problems.append("README.md Selected Work table missing row: " + name)
+    if readme.count("🟢 Live") < 2 or readme.count("📦 Repo") < 6:
+        problems.append("README.md Selected Work table has wrong statuses")
+    if '<ul class="worklist"' in readme or "worklist" in readme:
+        problems.append("README.md still uses the old Selected Work list")
     if "Chapter" in readme:
         problems.append("README.md still uses the old Chapter layout")
-    for heading in ("About Me", "Connect", "Tech Stack", "GitHub Stats",
-                    "Activity Graph", "Selected Work"):
+    for heading in ("About Me", "Connect", "Tech Stack", "GitHub Analytics",
+                    "Viju's Contribution Graph", "Selected Work"):
         if heading not in readme:
-            problems.append("README.md missing midnight section: " + heading)
+            problems.append("README.md missing Sairaj section: " + heading)
     for bad in ("Just Code", "Backend Developer", "midnight.shady", "Shady"):
         if bad in readme:
             problems.append("README.md copies the reference profile: %r" % bad)
     for bad in ("full-stack", "Frontend or full-stack", "discord.gg", "Void"):
         if bad in readme:
             problems.append("README.md contains forbidden text: %r" % bad)
-    if "605 contributions" in readme and data["total_contributions"] is None:
-        # The graph note mentions 605 only to say it is unverified — allowed,
-        # but it must never appear as a stated fact in the summary line.
-        if "605" in readme.split("<!-- DATASTORY-SUMMARY-START -->")[1].split(
-                "<!-- DATASTORY-SUMMARY-END -->")[0]:
-            problems.append("README.md states unverified 605 as fact in summary line")
     preview = PREVIEW.read_text(encoding="utf-8")
     if "Chapter" in preview:
         problems.append("preview.html still uses the old Chapter layout")
     for marker in ("DATASTORY-GRAPHHTML-START", "DATASTORY-LANGBAR-START",
-                   "DATASTORY-SUMMARYHTML-START"):
+                   "DATASTORY-WORKHTML-START"):
         if marker not in preview:
             problems.append("preview.html missing marker " + marker)
+    if '<table class="worktable">' not in preview:
+        problems.append("preview.html Selected Work is not the status table")
+    if "<th>Project</th><th>What it does</th><th>Status</th><th>Links</th>" not in preview:
+        problems.append("preview.html Selected Work table headers missing")
+    for name, _title, _desc, _status, _links in WORK_ROWS:
+        if name not in preview:
+            problems.append("preview.html Selected Work table missing row: " + name)
+    if '<ul class="worklist"' in preview:
+        problems.append("preview.html still uses the old Selected Work list")
     graph_block = preview.split("<!-- DATASTORY-GRAPHHTML-START -->")[1].split(
             "<!-- DATASTORY-GRAPHHTML-END -->")[0]
     # "605" may appear ONLY in the caveat sentence saying it is unverified —

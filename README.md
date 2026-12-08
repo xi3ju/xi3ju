@@ -2,19 +2,6 @@
   <img src="banner-sairaj.svg" alt="VIJU B — Data Science · Machine Learning · AI Builder" width="100%" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Viju</h1>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/DATA%20SCIENCE-3B82F6?style=for-the-badge" alt="DATA SCIENCE" />
-  <img src="https://img.shields.io/badge/Open%20to%20Work-6D5BD0?style=for-the-badge" alt="Open to Work" />
-</p>
-
-<p align="center"><b>AI Builder</b> — Tamil Nadu, India</p>
-
-<!-- DATASTORY-SUMMARY-START -->
-<p align="center">10 public repos · 2 followers</p>
-<!-- DATASTORY-SUMMARY-END -->
-
 ---
 
 ## About Me
