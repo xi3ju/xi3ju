@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img">
+  <title>VIJU B — Data Science · Machine Learning · AI Builder</title>
+  <rect width="1200" height="400" fill="#0A0A0A"/>
+  <rect x="24" y="24" width="1152" height="352" fill="none" stroke="#C9A227" stroke-width="1.5" opacity="0.9"/>
+  <rect x="32" y="32" width="1136" height="336" fill="none" stroke="#2A2A35" stroke-width="1"/>
+  <text x="600" y="90" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="6" fill="#C9A227" text-anchor="middle">HELLO, I'M</text>
+  <text x="600" y="200" font-family="Inter, system-ui, sans-serif" font-size="96" font-weight="300" letter-spacing="14" fill="#F2F2F0" text-anchor="middle">VIJU B</text>
+  <rect x="520" y="232" width="160" height="1.5" fill="#C9A227"/>
+  <text x="600" y="276" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="500" letter-spacing="3" fill="#9A9AA5" text-anchor="middle">Data Science · Machine Learning · AI Builder</text>
+  <text x="600" y="320" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="2" fill="#6D6D78" text-anchor="middle">TAMIL NADU, INDIA</text>
+</svg>

@@ -3,198 +3,236 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Viju B — Data Story · Local Preview</title>
+<title>Viju B — Sairaj Style · Local Preview</title>
 <style>
-  :root{--bg:#0A0A12;--card:#12121F;--card2:#0F1B2E;--line:#1E2A44;--text:#EAF0FF;--muted:#9AB0D0;
-    --blue:#60A5FA;--blue2:#3B82F6;--violet:#6D5BD0;--violet2:#8B7BC7}
+  :root{--bg:#0A0A12;--card:#12121F;--line:#1E2A44;--text:#EAF0FF;--muted:#9AB0D0;
+    --blue:#3B82F6;--blue-light:#60A5FA;--violet:#6D5BD0;--violet-light:#A78BFA}
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--text);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-  .banner{background:#6D5BD0;color:#FFFFFF;text-align:center;padding:10px 16px;font-weight:700;letter-spacing:.04em}
-  .wrap{max-width:880px;margin:0 auto;padding:36px 32px 80px}
-  body{line-height:1.65}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.8}
+  .banner{background:var(--blue);color:#0A0A12;text-align:center;padding:8px 16px;font-weight:600;letter-spacing:.05em;font-size:13px}
+  .wrap{max-width:860px;margin:0 auto;padding:56px 32px 96px}
   .center{text-align:center}
-  .bannerimg{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
-  .profilecard{width:100%;border-radius:14px;border:1px solid var(--line);display:block;margin:16px 0 0}
-  h1{font-size:36px;margin:20px 0 10px;font-weight:700}
-  .pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0}
-  .pill{background:var(--blue2);color:#fff;padding:6px 14px;border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.08em}
+  .bannerimg{width:100%;border-radius:6px;display:block}
+  .socialrow{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:36px 0 8px}
+  .socialrow img{height:28px}
+  h1{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:44px;font-weight:700;margin:28px 0 8px;letter-spacing:.01em}
+  .pill{display:inline-block;background:var(--blue);color:#fff;padding:6px 18px;border-radius:999px;font-weight:700;font-size:12px;letter-spacing:.14em;margin:10px 0 4px}
   .pill.violet{background:var(--violet)}
+  .sub{color:var(--muted);font-size:15px}
   .muted{color:var(--muted)}
-  .links a{color:var(--blue);text-decoration:none;margin:0 6px}
-  .links a:hover{text-decoration:underline}
-  h2{margin:0 0 8px;font-size:24px;font-weight:700;text-align:center}
-  .divider{height:1px;background:var(--line);border:0;margin:48px 0}
-  .section{margin:48px 0}
-  .about{display:grid;grid-template-columns:1.5fr 1fr;gap:32px;align-items:start}
-  .about p{margin:0 0 18px;line-height:1.7;color:var(--text)}
-  .about img{width:100%;max-width:240px;border-radius:12px;border:1px solid var(--line);image-rendering:pixelated}
-  .connectrow{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .connectrow img{height:28px}
-  .techrow{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+  h2{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:28px;font-weight:700;text-align:center;margin:0 0 6px;letter-spacing:.02em}
+  h3{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:20px;font-weight:700;text-align:center;margin:40px 0 6px}
+  .rule{width:48px;height:1px;background:var(--blue);border:0;margin:18px auto 28px}
+  .divider{height:1px;background:var(--line);border:0;margin:72px 0}
+  .section{margin:72px 0}
+  .card{background:#0B1220;border-radius:16px;padding:22px;border-top:4px solid #38BDF8}
+  .card h2{margin-top:0}
+  .card h2::after{content:"";display:block;width:80px;height:3px;background:#C9A227;margin:12px auto 20px;border-radius:2px}
+  .about p{max-width:640px;margin:0 auto;text-align:center;color:var(--text)}
+  .codeblock{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin:20px auto;max-width:640px;text-align:left;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:14px;line-height:1.7;overflow-x:auto}
+  .codeblock .kw{color:var(--blue-light)}
+  .codeblock .str{color:var(--violet-light)}
+  .codeblock .key{color:var(--text)}
+  .codeblock .pun{color:var(--muted)}
+  .quote{color:var(--muted);font-style:italic;text-align:center}
+  .techrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
   .techrow img{height:28px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 28px;margin:16px 0}
-  .statusrow{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;margin:16px 0}
-  .statuscard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
-  .statuscard .srow{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 0}
-  .statuscard .srow span{color:var(--muted);font-size:14px}
-  .statuscard .srow b{font-size:26px;color:var(--blue)}
-  .statuscard .srow b small{font-size:13px;color:var(--muted);font-weight:400}
-  .ring{width:72px;height:72px;border:6px solid var(--violet);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 8px}
-  .ring b{font-size:26px;color:var(--text)}
-  .bignum{font-size:40px;color:var(--blue);display:block;line-height:1.1}
-  .slabel{color:var(--muted);font-size:13px;font-weight:700}
-  .stackbar{display:flex;height:22px;border-radius:999px;overflow:hidden;background:var(--card2);margin:12px 0}
+  .statusimg{width:100%;border-radius:8px;display:block;margin:20px 0 12px}
+  .graphimg{width:100%;border-radius:8px;display:block;margin:20px 0 12px}
+  .donutimg{width:100%;border-radius:8px;display:block;margin:20px 0 12px}
+  .trophyimg{width:100%;border-radius:8px;display:block;margin:20px 0 12px}
+  .note{font-size:13px;color:var(--muted);text-align:center}
+  .stackbar{display:flex;height:22px;border-radius:11px;overflow:hidden;margin:16px 0 10px}
   .stackbar div{height:100%}
-  .stacklegend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px}
-  .stacklegend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
-  .worktable{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14px;line-height:1.6}
-  .worktable th,.worktable td{padding:12px 14px;border:1px solid var(--line);text-align:left;vertical-align:top}
-  .worktable th{background:var(--card);color:var(--text);font-size:13px;letter-spacing:.04em;white-space:nowrap}
-  .worktable td b{color:var(--blue)}
-  .worktable td.status{white-space:nowrap;font-weight:700}
-  .worktable a{color:var(--blue);text-decoration:none}
-  .worktable a:hover{text-decoration:underline}
-  @media (max-width:640px){.worktable{font-size:13px}.worktable th,.worktable td{padding:8px}}
-  .note{font-size:13px;color:var(--muted)}
-  .welcome{color:var(--blue);font-weight:700;margin:4px 0 0}
-  .about ul{margin:0 0 18px;padding-left:20px;line-height:1.7}
-  .about ul li{margin:0 0 6px}
-  .statstext{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:16px 0;text-align:center;line-height:1.9}
-  .statstext b{color:var(--blue)}
-  .donutimg{width:100%;border-radius:12px;border:1px solid var(--line);display:block;margin:16px 0 0}
-  .trophyimg{max-width:100%;display:block;margin:16px auto 0}
-  .achrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+  .stacklegend{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;font-size:13px;color:var(--text)}
+  .stacklegend span{display:inline-flex;align-items:center;gap:6px}
+  .stacklegend i{display:inline-block;width:10px;height:10px;border-radius:50%}
+  .statusrow{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0 12px}
+  .statuscard{flex:1;min-width:200px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+  .statuscard.center{text-align:center}
+  .srow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:6px 0}
+  .srow span{color:var(--muted);font-size:13px}
+  .srow b{font-size:26px;color:var(--blue-light)}
+  .srow b small{font-size:13px;color:var(--muted);font-weight:400}
+  .ring{width:68px;height:68px;border:9px solid var(--violet);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 8px}
+  .ring b{font-size:26px}
+  .slabel{font-weight:700;font-size:15px}
+  .bignum{font-size:40px;font-weight:700;color:var(--blue-light)}
+  .achrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
   .achrow img{height:28px}
-  @media (max-width:640px){.about{grid-template-columns:1fr}.statusrow{grid-template-columns:1fr}}
+  .worktable{width:100%;border-collapse:collapse;margin:24px 0 8px;font-size:14px;line-height:1.7}
+  .worktable th,.worktable td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  .worktable th{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .worktable td b{color:var(--text);font-weight:600}
+  .worktable td.status{white-space:nowrap}
+  .worktable a{color:var(--blue-light);text-decoration:none}
+  .worktable a:hover{text-decoration:underline}
+  .snakeimg,.boardimg{width:100%;border-radius:8px;display:block;margin:20px 0 12px}
+  .repopgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 12px}
+  .repocard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+  .repocard b{font-size:16px}
+  .repocard b a{color:var(--blue-light);text-decoration:none}
+  .repocard b a:hover{text-decoration:underline}
+  .repocard p{margin:8px 0;color:var(--text);font-size:14px;line-height:1.6}
+  .repocard .meta{color:var(--muted);font-size:13px}
+  @media (max-width:640px){.wrap{padding:40px 20px 72px}.worktable{font-size:13px}.worktable th,.worktable td{padding:10px}.repopgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="banner">LOCAL PREVIEW ONLY — not live on GitHub · Free local rebuild, inspired by GitSkins “Data Story” — no GitSkins files copied, nothing pushed</div>
+<div class="banner">LOCAL PREVIEW ONLY — Sairaj style · not live on GitHub</div>
 <div class="wrap">
 
   <div class="center">
-    <img class="bannerimg" src="banner.svg" alt="Pixel hands reaching toward a window">
-    <img class="profilecard" src="profile-card.svg" alt="Viju B profile card">
+    <img class="bannerimg" src="banner-sairaj.svg" alt="VIJU B — Data Science · Machine Learning · AI Builder">
     <h1>Hi 👋, I'm Viju</h1>
-    <p class="welcome">🌌 Welcome to My GitHub Universe!</p>
-    <div class="pills"><span class="pill">DATA SCIENCE</span><span class="pill violet">OPEN TO WORK</span></div>
-    <p><b>Python &amp; AI Apps</b> — Tamil Nadu, India</p>
-    <p class="muted">Building Python &amp; AI tools that turn messy real-world data into things people can use.</p>
+    <div><span class="pill">DATA SCIENCE</span> <span class="pill violet">Open to Work</span></div>
+    <p class="sub"><b>AI Builder</b> — Tamil Nadu, India</p>
     <!-- DATASTORY-SUMMARYHTML-START -->
 <p class="muted">10 public repos · 2 followers</p>
 <!-- DATASTORY-SUMMARYHTML-END -->
   </div>
 
   <hr class="divider">
-  <div class="section">
-    <h2>🚀 About Me</h2>
-    <div class="about" style="margin-top:16px">
-      <div>
-        <p><b>Viju B</b> — B.E. CSE graduate, Sathyabama (2022–2026). Data Science &amp; Machine Learning, Python &amp; AI Apps.</p>
-        <p>I build HireSense, MeetScribe, fraud detection, network security and more — shipped live, not just in notebooks. Open to Data Analyst / Junior Data Scientist / ML Intern roles in Chennai.</p>
-        <ul>
-          <li>🔭 Building Python &amp; AI tools that turn messy real-world data into things people can use</li>
-          <li>🌱 Focused on Data Science &amp; Machine Learning</li>
-          <li>💻 Working on HireSense, MeetScribe and more — shipped live, not just in notebooks</li>
-          <li>🤝 Open to collaboration — and to Data Analyst / Junior Data Scientist / ML Intern roles in Chennai</li>
-          <li>📫 Reach me on LinkedIn or by email (see Connect below)</li>
-        </ul>
-      </div>
-      <div class="center">
-        <img src="pixel-bear.svg" alt="Pixel polar bear with headphones">
-        <p class="note">Less talk, more do.</p>
-      </div>
+  <div class="section about">
+    <div class="card">
+    <h2>About Me</h2>
+    <div class="center"><img src="about-me.svg" alt="About Me — Viju B, AI builder" style="max-width:100%;border-radius:12px"></div>
+    <p class="center">Open to Data Analyst, Junior Data Scientist and ML Intern roles in Chennai.</p>
     </div>
   </div>
 
   <hr class="divider">
   <div class="section">
-    <h2>🤝 Connect</h2>
-    <div class="connectrow" style="margin-top:16px">
+    <div class="card">
+    <h2>🤝 Connect With Me</h2>
+    <div class="socialrow" style="justify-content:center">
       <a href="https://github.com/xi3ju"><img src="https://img.shields.io/badge/GitHub-xi3ju-181717?style=for-the-badge&amp;logo=github" alt="GitHub xi3ju"></a>
       <a href="https://www.linkedin.com/in/viju-b-4499823b4"><img src="https://img.shields.io/badge/LinkedIn-Viju%20B-0A66C2?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn Viju B"></a>
       <a href="mailto:vijuaswin03@gmail.com"><img src="https://img.shields.io/badge/Email-vijuaswin03%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail" alt="Email"></a>
+      <a href="https://discord.com/users/796356535357931530"><img src="https://img.shields.io/badge/Discord-xi3ju-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord xi3ju"></a>
     </div>
-    <p class="center links" style="margin-top:12px"><a href="https://xi3ju.github.io/hiresense/">HireSense — live</a> · <a href="https://xi3ju.github.io/meetscribe/">MeetScribe — live</a></p>
+    <p class="center" style="color:#9AB0D0">GitHub · LinkedIn · Email · Discord</p>
+    <p class="center"><a href="https://xi3ju.github.io/hiresense/">HireSense — live</a> · <a href="https://xi3ju.github.io/meetscribe/">MeetScribe — live</a></p>
+  </div>
   </div>
 
   <hr class="divider">
   <div class="section">
-    <h2>💻 Tech Stack</h2>
-    <div class="techrow" style="margin-top:16px">
+    <div class="card">
+    <h2>🛠️ Tech Stack — Tech Arsenal</h2>
+    <h3>Languages</h3>
+    <div class="techrow">
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+      <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQL">
+      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&amp;logo=powershell&amp;logoColor=white" alt="PowerShell">
+      <img src="https://img.shields.io/badge/Rust-1F2937?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust">
+      </div>
+    <h3>AI / ML &amp; Data</h3>
+    <div class="techrow">
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter">
       <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas">
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=white" alt="scikit-learn">
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow">
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+    </div>
+    <h3>Web &amp; Backend</h3>
+    <div class="techrow">
       <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
       <img src="https://img.shields.io/badge/Flask-1F2937?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask">
-      <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQL">
-    </div>
-    <div class="techrow">
-      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&amp;logo=powershell&amp;logoColor=white" alt="PowerShell">
-      <img src="https://img.shields.io/badge/Rust-1F2937?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
       <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code">
       <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&amp;logo=googlecolab&amp;logoColor=white" alt="Google Colab">
       <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
     </div>
+    </div>
   </div>
 
   <hr class="divider">
-  <!-- DATASTORY-GRAPHHTML-START -->
-<h2>📊 GitHub Stats</h2>
+  <div class="section">
+    <div class="card">
+    <!-- DATASTORY-GRAPHHTML-START -->
+<h2>📊 GitHub Analytics</h2>
     <div class="statusrow">
       <div class="statuscard"><div class="srow"><span>Total Stars Earned</span><b>1</b></div><div class="srow"><span>Total PRs</span><b>83 <small>(82 merged)</small></b></div></div>
       <div class="statuscard center"><div class="ring"><b>14</b></div><div class="slabel">Current Streak</div><div class="note">24 Nov – 7 Dec 2026</div></div>
       <div class="statuscard center"><b class="bignum">14</b><div class="slabel">Longest Streak</div><div class="note">24 Nov – 7 Dec 2026</div></div>
     </div>
     <p class="note center">Levels only (0–4). Total contributions unverified — not shown as a number.</p>
-    <h2>📈 Activity Graph</h2>
+    <h2>📈 Viju's Contribution Graph</h2>
     <div class="center" style="margin-top:12px"><img src="contribution-graph.svg" alt="xi3ju's contribution graph" style="max-width:100%;border-radius:10px"></div>
     <p class="note center">Levels only (0–4), no counts.</p>
 <!-- DATASTORY-GRAPHHTML-END -->
-
-  <div class="statstext"><b>Stats (verified, 2026-12-07):</b> ⭐ Total Stars Earned: <b>1</b> · 🔀 Total PRs: <b>83</b> (82 merged) · 📦 Public repos: <b>10</b> · 👥 Followers: <b>2</b> · Following: <b>4</b> · 🔥 Current Streak: <b>14 days</b> (24 Nov – 7 Dec 2026) · 🏆 Longest Streak: <b>14 days</b> (24 Nov – 7 Dec 2026). Total contributions is unverified and is not shown as a number.</div>
-
-  <hr class="divider">
-  <div class="section">
-    <div class="card">
-      <!-- DATASTORY-LANGBAR-START -->
+    <p class="note">⭐ 1 star · 🔀 83 PRs (82 merged) · 🔥 Current streak 14 days (24 Nov – 7 Dec 2026) · Longest streak 14 days. Total contributions is unverified and is not shown as a number.</p>
+    <h3>Top Languages by Repo</h3>
+    <!-- DATASTORY-LANGBAR-START -->
 <p class="note">Verified live, 2026-12-07 — bytes across all 9 original public repos.</p>
     <div class="stackbar"><div style="width:42.9%;background:#3B82F6"></div><div style="width:20.0%;background:#60A5FA"></div><div style="width:15.6%;background:#6D5BD0"></div><div style="width:13.6%;background:#5B4BC0"></div><div style="width:4.1%;background:#A78BFA"></div><div style="width:3.3%;background:#4F6FD8"></div><div style="width:0.2%;background:#9AB0D0"></div></div>
     <div class="stacklegend"><span><i style="background:#3B82F6"></i>Jupyter Notebook 42.9%</span><span><i style="background:#60A5FA"></i>Python 20.0%</span><span><i style="background:#6D5BD0"></i>HTML 15.6%</span><span><i style="background:#5B4BC0"></i>PowerShell 13.6%</span><span><i style="background:#A78BFA"></i>JavaScript 4.1%</span><span><i style="background:#4F6FD8"></i>TypeScript 3.3%</span><span><i style="background:#9AB0D0"></i>Rust 0.2%</span><span><i style="background:#1E2A44"></i>CSS / Dockerfile &lt;0.3%</span></div>
 <!-- DATASTORY-LANGBAR-END -->
-      <h2 style="margin-top:20px">🍩 Top Languages by Repo</h2>
-      <img class="donutimg" src="top-languages-donut.svg" alt="Top languages by repo donut chart: Jupyter Notebook 42.9%, Python 20.0%, HTML 15.6%, PowerShell 13.6%, JavaScript 4.1%, TypeScript 3.3%, Rust 0.2%">
-      <p class="note center">Top languages by repo, from the same verified 2026-12-07 byte snapshot as the bar above (CSS / Dockerfile under 0.3% combined). This donut is static — it updates only when the snapshot is refreshed, not daily.</p>
+    <div class="center" style="margin-top:12px"><img class="donutimg" src="top-languages-donut.svg" alt="Top Languages by Repo donut"></div>
     </div>
   </div>
 
   <hr class="divider">
   <div class="section">
-    <h2>🏆 GitHub Trophies</h2>
-    <img class="trophyimg" src="https://github-profile-trophy.vercel.app/?username=xi3ju&amp;theme=darkhub&amp;row=1&amp;column=6&amp;margin-w=8&amp;margin-h=8" alt="GitHub trophies for xi3ju">
-    <p class="note center">Trophies render live from the github-profile-trophy service for xi3ju — no counts are hardcoded here.</p>
+    <div class="card">
+    <h2>Contribution Board</h2>
+    <div class="center"><img class="boardimg" src="contribution-board.svg" alt="Contribution Board — xi3ju's contribution grid, daily levels 8 Dec 2025 to 7 Dec 2026"></div>
+    <div class="center"><img class="boardimg" src="https://pacman.abozanona.me?username=xi3ju" alt="Pac-Man eating xi3ju's contribution dots"></div>
+    <p class="note">Pac-Man eats the dots on my contribution board. Levels only, no counts. The Pac-Man image renders live on GitHub from pacman.abozanona.me and may show blank in this local preview.</p>
+    </div>
   </div>
 
   <hr class="divider">
   <div class="section">
+    <div class="card">
+    <h2>🐍 Contribution Snake</h2>
+    <div class="center"><img class="snakeimg" src="contribution-snake.svg" alt="Contribution Snake — a snake winding through xi3ju's contribution grid"></div>
+    <p class="note">The snake winds through my contribution grid, passing through the days with contributions, in date order. Levels only, no counts.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="card">
+    <h2>📌 Popular repositories</h2>
+    <div class="repopgrid">
+      <div class="repocard"><b><a href="https://github.com/xi3ju/hiresense">hiresense</a></b><p>AI Resume Analyzer — skill match, ATS score, salary estimate, resume builder.</p><span class="meta">HTML · ☆ 0</span></div>
+      <div class="repocard"><b><a href="https://github.com/xi3ju/meetscribe">meetscribe</a></b><p>AI Meeting Assistant — transcript, summary, action items, Q&amp;A.</p><span class="meta">Python · ☆ 0</span></div>
+      <div class="repocard"><b><a href="https://github.com/xi3ju/SecureNet-AI">SecureNet-AI</a></b><p>Network intrusion detection — CNN-LSTM, 97.41% test accuracy on CIC-IDS2017.</p><span class="meta">Jupyter Notebook · ☆ 0</span></div>
+      <div class="repocard"><b><a href="https://github.com/xi3ju/winslim">winslim</a></b><p>Windows 10/11 debloat &amp; tweaks in PowerShell.</p><span class="meta">PowerShell · ☆ 0</span></div>
+      <div class="repocard"><b><a href="https://github.com/xi3ju/fraud-detector">fraud-detector</a></b><p>Credit card fraud detection on real Kaggle data, 284,807 rows, 492 fraud.</p><span class="meta">Jupyter Notebook · ☆ 0</span></div>
+      <div class="repocard"><b><a href="https://github.com/xi3ju/voice-assistant">voice-assistant</a></b><p>Free local voice assistant — faster-whisper listens, Ollama thinks, Piper speaks.</p><span class="meta">Python · ☆ 0</span></div>
+    </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="card">
+    <h2>🏆 GitHub Trophies</h2>
+    <div class="center"><img class="trophyimg" src="https://github-profile-trophy.vercel.app/?username=xi3ju&amp;theme=darkhub&amp;no-frame=true&amp;column=4" alt="GitHub trophies for xi3ju"></div>
+    </div>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="card">
     <h2>🎖️ Achievements</h2>
     <div class="achrow">
-      <img src="https://img.shields.io/badge/Pull%20Shark-3B82F6?style=for-the-badge" alt="Pull Shark">
-      <img src="https://img.shields.io/badge/YOLO-6D5BD0?style=for-the-badge" alt="YOLO">
-      <img src="https://img.shields.io/badge/Quickdraw-60A5FA?style=for-the-badge" alt="Quickdraw">
+      <img src="https://img.shields.io/badge/Pull_Shark-3B82F6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Pull Shark">
+      <img src="https://img.shields.io/badge/YOLO-6D5BD0?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="YOLO">
+      <img src="https://img.shields.io/badge/Quickdraw-60A5FA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Quickdraw">
     </div>
-    <p class="center">Verified GitHub achievements: <b>Pull Shark</b>, <b>YOLO</b>, <b>Quickdraw</b>.</p>
+    </div>
   </div>
 
   <hr class="divider">
   <div class="section">
+    <div class="card">
     <h2>Selected Work</h2>
     <!-- DATASTORY-WORKHTML-START -->
 <table class="worktable">
@@ -212,6 +250,7 @@
     </table>
     <p class="note center">🟢 Live = live GitHub Pages site · 📦 Repo = repo only, no live site.</p>
 <!-- DATASTORY-WORKHTML-END -->
+    </div>
   </div>
 
 </div>
