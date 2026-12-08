@@ -11,7 +11,7 @@
 #     - without a token the script falls back to scraping the public
 #       contributions page, then to the cached snapshot — it never invents
 #       a number
-#   * regenerates the README.md summary line, language bar, contribution
+#   * regenerates the language bar, contribution
 #     graph + status block and game-of-life.svg (still generated from the
 #     real contribution grid, but no longer embedded — the Game of Life
 #     section was removed in the spacious-and-compact pass)
