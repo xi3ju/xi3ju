@@ -115,18 +115,17 @@ Verified live from the GitHub API, 2026-12-07 — bytes across all 9 original pu
 
 ## Selected Work
 
-**HireSense — AI Resume Analyzer** — Skill match, ATS score, salary estimate, resume builder. Runs in the browser. [Live site](https://xi3ju.github.io/hiresense/) · [Repo](https://github.com/xi3ju/hiresense)
+<!-- DATASTORY-WORK-START -->
+| Project | What it does | Status | Links |
+| --- | --- | --- | --- |
+| **HireSense — AI Resume Analyzer** | Skill match, ATS score, salary estimate, resume builder. Runs in the browser. | 🟢 Live | [Live site](https://xi3ju.github.io/hiresense/) · [Repo](https://github.com/xi3ju/hiresense) |
+| **MeetScribe — AI Meeting Assistant** | Transcript, summary, action items, Q&A. Runs in the browser. | 🟢 Live | [Live site](https://xi3ju.github.io/meetscribe/) · [Repo](https://github.com/xi3ju/meetscribe) |
+| **SecureNet-AI — Network Intrusion Detection** | CNN-LSTM, 97.41% test accuracy on CIC-IDS2017. | 📦 Repo | [Repo](https://github.com/xi3ju/SecureNet-AI) |
+| **fraud-detector — Credit Card Fraud Detection** | Real Kaggle data, 284,807 rows, 492 fraud. Random forest, F1 0.87. | 📦 Repo | [Repo](https://github.com/xi3ju/fraud-detector) |
+| **Cognifyz-ML-Internship — ML Internship Tasks** | Restaurant rating prediction (R² 0.63), cuisine classification, location analysis. | 📦 Repo | [Repo](https://github.com/xi3ju/Cognifyz-ML-Internship) |
+| **WinSlim — Windows Debloat & Tweaks** | Windows 10/11 debloat & tweaks in PowerShell. | 📦 Repo | [Repo](https://github.com/xi3ju/winslim) |
+| **tidy — File Organizer CLI (Rust)** | Sorts a folder's files by extension. Dry-run mode, never overwrites. | 📦 Repo | [Repo](https://github.com/xi3ju/tidy) |
+| **voice-assistant — Free Local Voice Assistant** | Faster-Whisper listens, Ollama thinks, Piper speaks. No accounts, no keys. | 📦 Repo | [Repo](https://github.com/xi3ju/voice-assistant) |
 
-**MeetScribe — AI Meeting Assistant** — Transcript, summary, action items, Q&A. Runs in the browser. [Live site](https://xi3ju.github.io/meetscribe/) · [Repo](https://github.com/xi3ju/meetscribe)
-
-**SecureNet-AI — Network Intrusion Detection** — CNN-LSTM, 97.41% test accuracy on CIC-IDS2017. [Repo](https://github.com/xi3ju/SecureNet-AI)
-
-**fraud-detector — Credit Card Fraud Detection** — Real Kaggle data, 284,807 rows, 492 fraud. Random forest, F1 0.87. [Repo](https://github.com/xi3ju/fraud-detector)
-
-**Cognifyz-ML-Internship — ML Internship Tasks** — Restaurant rating prediction (R² 0.63), cuisine classification, location analysis. [Repo](https://github.com/xi3ju/Cognifyz-ML-Internship)
-
-**WinSlim — Windows Debloat & Tweaks** — Windows 10/11 debloat & tweaks in PowerShell. [Repo](https://github.com/xi3ju/winslim)
-
-**tidy — File Organizer CLI (Rust)** — Sorts a folder's files by extension. Dry-run mode, never overwrites. [Repo](https://github.com/xi3ju/tidy)
-
-**voice-assistant — Free Local Voice Assistant** — Faster-Whisper listens, Ollama thinks, Piper speaks. No accounts, no keys. [Repo](https://github.com/xi3ju/voice-assistant)
+🟢 Live = live GitHub Pages site · 📦 Repo = repo only, no live site.
+<!-- DATASTORY-WORK-END -->
