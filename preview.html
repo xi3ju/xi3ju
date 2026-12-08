@@ -47,14 +47,24 @@
   .stackbar div{height:100%}
   .stacklegend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px}
   .stacklegend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
-  .worklist{list-style:none;margin:0;padding:0}
-  .worklist li{padding:20px 0;border-bottom:1px solid var(--line)}
-  .worklist li:last-child{border-bottom:0}
-  .worklist b{color:var(--blue);font-size:16px}
-  .worklist p{margin:6px 0 8px;color:var(--muted);font-size:14px;line-height:1.65}
-  .worklist a{color:var(--blue);text-decoration:none;font-size:14px}
-  .worklist a:hover{text-decoration:underline}
+  .worktable{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14px;line-height:1.6}
+  .worktable th,.worktable td{padding:12px 14px;border:1px solid var(--line);text-align:left;vertical-align:top}
+  .worktable th{background:var(--card);color:var(--text);font-size:13px;letter-spacing:.04em;white-space:nowrap}
+  .worktable td b{color:var(--blue)}
+  .worktable td.status{white-space:nowrap;font-weight:700}
+  .worktable a{color:var(--blue);text-decoration:none}
+  .worktable a:hover{text-decoration:underline}
+  @media (max-width:640px){.worktable{font-size:13px}.worktable th,.worktable td{padding:8px}}
   .note{font-size:13px;color:var(--muted)}
+  .welcome{color:var(--blue);font-weight:700;margin:4px 0 0}
+  .about ul{margin:0 0 18px;padding-left:20px;line-height:1.7}
+  .about ul li{margin:0 0 6px}
+  .statstext{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:16px 0;text-align:center;line-height:1.9}
+  .statstext b{color:var(--blue)}
+  .donutimg{width:100%;border-radius:12px;border:1px solid var(--line);display:block;margin:16px 0 0}
+  .trophyimg{max-width:100%;display:block;margin:16px auto 0}
+  .achrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+  .achrow img{height:28px}
   @media (max-width:640px){.about{grid-template-columns:1fr}.statusrow{grid-template-columns:1fr}}
 </style>
 </head>
@@ -66,6 +76,7 @@
     <img class="bannerimg" src="banner.svg" alt="Pixel hands reaching toward a window">
     <img class="profilecard" src="profile-card.svg" alt="Viju B profile card">
     <h1>Hi 👋, I'm Viju</h1>
+    <p class="welcome">🌌 Welcome to My GitHub Universe!</p>
     <div class="pills"><span class="pill">DATA SCIENCE</span><span class="pill violet">OPEN TO WORK</span></div>
     <p><b>Python &amp; AI Apps</b> — Tamil Nadu, India</p>
     <p class="muted">Building Python &amp; AI tools that turn messy real-world data into things people can use.</p>
@@ -81,6 +92,13 @@
       <div>
         <p><b>Viju B</b> — B.E. CSE graduate, Sathyabama (2022–2026). Data Science &amp; Machine Learning, Python &amp; AI Apps.</p>
         <p>I build HireSense, MeetScribe, fraud detection, network security and more — shipped live, not just in notebooks. Open to Data Analyst / Junior Data Scientist / ML Intern roles in Chennai.</p>
+        <ul>
+          <li>🔭 Building Python &amp; AI tools that turn messy real-world data into things people can use</li>
+          <li>🌱 Focused on Data Science &amp; Machine Learning</li>
+          <li>💻 Working on HireSense, MeetScribe and more — shipped live, not just in notebooks</li>
+          <li>🤝 Open to collaboration — and to Data Analyst / Junior Data Scientist / ML Intern roles in Chennai</li>
+          <li>📫 Reach me on LinkedIn or by email (see Connect below)</li>
+        </ul>
       </div>
       <div class="center">
         <img src="pixel-bear.svg" alt="Pixel polar bear with headphones">
@@ -141,6 +159,8 @@
     <p class="note center">Levels only (0–4), no counts.</p>
 <!-- DATASTORY-GRAPHHTML-END -->
 
+  <div class="statstext"><b>Stats (verified, 2026-12-07):</b> ⭐ Total Stars Earned: <b>1</b> · 🔀 Total PRs: <b>83</b> (82 merged) · 📦 Public repos: <b>10</b> · 👥 Followers: <b>2</b> · Following: <b>4</b> · 🔥 Current Streak: <b>14 days</b> (24 Nov – 7 Dec 2026) · 🏆 Longest Streak: <b>14 days</b> (24 Nov – 7 Dec 2026). Total contributions is unverified and is not shown as a number.</div>
+
   <hr class="divider">
   <div class="section">
     <div class="card">
@@ -149,22 +169,49 @@
     <div class="stackbar"><div style="width:42.9%;background:#3B82F6"></div><div style="width:20.0%;background:#60A5FA"></div><div style="width:15.6%;background:#6D5BD0"></div><div style="width:13.6%;background:#5B4BC0"></div><div style="width:4.1%;background:#A78BFA"></div><div style="width:3.3%;background:#4F6FD8"></div><div style="width:0.2%;background:#9AB0D0"></div></div>
     <div class="stacklegend"><span><i style="background:#3B82F6"></i>Jupyter Notebook 42.9%</span><span><i style="background:#60A5FA"></i>Python 20.0%</span><span><i style="background:#6D5BD0"></i>HTML 15.6%</span><span><i style="background:#5B4BC0"></i>PowerShell 13.6%</span><span><i style="background:#A78BFA"></i>JavaScript 4.1%</span><span><i style="background:#4F6FD8"></i>TypeScript 3.3%</span><span><i style="background:#9AB0D0"></i>Rust 0.2%</span><span><i style="background:#1E2A44"></i>CSS / Dockerfile &lt;0.3%</span></div>
 <!-- DATASTORY-LANGBAR-END -->
+      <h2 style="margin-top:20px">🍩 Top Languages by Repo</h2>
+      <img class="donutimg" src="top-languages-donut.svg" alt="Top languages by repo donut chart: Jupyter Notebook 42.9%, Python 20.0%, HTML 15.6%, PowerShell 13.6%, JavaScript 4.1%, TypeScript 3.3%, Rust 0.2%">
+      <p class="note center">Top languages by repo, from the same verified 2026-12-07 byte snapshot as the bar above (CSS / Dockerfile under 0.3% combined). This donut is static — it updates only when the snapshot is refreshed, not daily.</p>
     </div>
   </div>
 
   <hr class="divider">
   <div class="section">
+    <h2>🏆 GitHub Trophies</h2>
+    <img class="trophyimg" src="https://github-profile-trophy.vercel.app/?username=xi3ju&amp;theme=darkhub&amp;row=1&amp;column=6&amp;margin-w=8&amp;margin-h=8" alt="GitHub trophies for xi3ju">
+    <p class="note center">Trophies render live from the github-profile-trophy service for xi3ju — no counts are hardcoded here.</p>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <h2>🎖️ Achievements</h2>
+    <div class="achrow">
+      <img src="https://img.shields.io/badge/Pull%20Shark-3B82F6?style=for-the-badge" alt="Pull Shark">
+      <img src="https://img.shields.io/badge/YOLO-6D5BD0?style=for-the-badge" alt="YOLO">
+      <img src="https://img.shields.io/badge/Quickdraw-60A5FA?style=for-the-badge" alt="Quickdraw">
+    </div>
+    <p class="center">Verified GitHub achievements: <b>Pull Shark</b>, <b>YOLO</b>, <b>Quickdraw</b>.</p>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
     <h2>Selected Work</h2>
-    <ul class="worklist" style="margin-top:12px">
-      <li><b>HireSense — AI Resume Analyzer</b><p>Skill match, ATS score, salary estimate, resume builder. Runs in the browser.</p><a href="https://xi3ju.github.io/hiresense/">Live site</a> · <a href="https://github.com/xi3ju/hiresense">Repo</a></li>
-      <li><b>MeetScribe — AI Meeting Assistant</b><p>Transcript, summary, action items, Q&amp;A. Runs in the browser.</p><a href="https://xi3ju.github.io/meetscribe/">Live site</a> · <a href="https://github.com/xi3ju/meetscribe">Repo</a></li>
-      <li><b>SecureNet-AI — Network Intrusion Detection</b><p>CNN-LSTM, 97.41% test accuracy on CIC-IDS2017.</p><a href="https://github.com/xi3ju/SecureNet-AI">Repo</a></li>
-      <li><b>fraud-detector — Credit Card Fraud Detection</b><p>Real Kaggle data, 284,807 rows, 492 fraud. Random forest, F1 0.87.</p><a href="https://github.com/xi3ju/fraud-detector">Repo</a></li>
-      <li><b>Cognifyz-ML-Internship — ML Internship Tasks</b><p>Restaurant rating prediction (R² 0.63), cuisine classification, location analysis.</p><a href="https://github.com/xi3ju/Cognifyz-ML-Internship">Repo</a></li>
-      <li><b>WinSlim — Windows Debloat &amp; Tweaks</b><p>Windows 10/11 debloat &amp; tweaks in PowerShell.</p><a href="https://github.com/xi3ju/winslim">Repo</a></li>
-      <li><b>tidy — File Organizer CLI (Rust)</b><p>Sorts a folder's files by extension. Dry-run, never overwrites.</p><a href="https://github.com/xi3ju/tidy">Repo</a></li>
-      <li><b>voice-assistant — Free Local Voice Assistant</b><p>Whisper listens, Ollama thinks, Piper speaks. No accounts, no keys.</p><a href="https://github.com/xi3ju/voice-assistant">Repo</a></li>
-    </ul>
+    <!-- DATASTORY-WORKHTML-START -->
+<table class="worktable">
+      <thead><tr><th>Project</th><th>What it does</th><th>Status</th><th>Links</th></tr></thead>
+      <tbody>
+        <tr><td><b>HireSense — AI Resume Analyzer</b></td><td>Skill match, ATS score, salary estimate, resume builder. Runs in the browser.</td><td class="status">🟢 Live</td><td><a href="https://xi3ju.github.io/hiresense/">Live site</a> · <a href="https://github.com/xi3ju/hiresense">Repo</a></td></tr>
+        <tr><td><b>MeetScribe — AI Meeting Assistant</b></td><td>Transcript, summary, action items, Q&amp;A. Runs in the browser.</td><td class="status">🟢 Live</td><td><a href="https://xi3ju.github.io/meetscribe/">Live site</a> · <a href="https://github.com/xi3ju/meetscribe">Repo</a></td></tr>
+        <tr><td><b>SecureNet-AI — Network Intrusion Detection</b></td><td>CNN-LSTM, 97.41% test accuracy on CIC-IDS2017.</td><td class="status">📦 Repo</td><td><a href="https://github.com/xi3ju/SecureNet-AI">Repo</a></td></tr>
+        <tr><td><b>fraud-detector — Credit Card Fraud Detection</b></td><td>Real Kaggle data, 284,807 rows, 492 fraud. Random forest, F1 0.87.</td><td class="status">📦 Repo</td><td><a href="https://github.com/xi3ju/fraud-detector">Repo</a></td></tr>
+        <tr><td><b>Cognifyz-ML-Internship — ML Internship Tasks</b></td><td>Restaurant rating prediction (R² 0.63), cuisine classification, location analysis.</td><td class="status">📦 Repo</td><td><a href="https://github.com/xi3ju/Cognifyz-ML-Internship">Repo</a></td></tr>
+        <tr><td><b>WinSlim — Windows Debloat &amp; Tweaks</b></td><td>Windows 10/11 debloat &amp; tweaks in PowerShell.</td><td class="status">📦 Repo</td><td><a href="https://github.com/xi3ju/winslim">Repo</a></td></tr>
+        <tr><td><b>tidy — File Organizer CLI (Rust)</b></td><td>Sorts a folder's files by extension. Dry-run mode, never overwrites.</td><td class="status">📦 Repo</td><td><a href="https://github.com/xi3ju/tidy">Repo</a></td></tr>
+        <tr><td><b>voice-assistant — Free Local Voice Assistant</b></td><td>Faster-Whisper listens, Ollama thinks, Piper speaks. No accounts, no keys.</td><td class="status">📦 Repo</td><td><a href="https://github.com/xi3ju/voice-assistant">Repo</a></td></tr>
+      </tbody>
+    </table>
+    <p class="note center">🟢 Live = live GitHub Pages site · 📦 Repo = repo only, no live site.</p>
+<!-- DATASTORY-WORKHTML-END -->
   </div>
 
 </div>

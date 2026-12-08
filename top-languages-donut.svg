@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img">
+<title>Top Languages by Repo</title>
+<desc>Share of code by language (bytes, 2026-12-07 snapshot): Jupyter Notebook 42.9%, Python 20.0%, HTML 15.6%, PowerShell 13.6%, JavaScript 4.1%, TypeScript 3.3%, Rust 0.2%; CSS / Dockerfile under 0.3% combined.</desc>
+<rect x="1" y="1" width="878" height="258" rx="12" fill="#0A0A12" stroke="#1E2A44" stroke-width="2"/>
+<text x="32" y="34" font-family="sans-serif" font-size="16" font-weight="bold" fill="#EAF0FF">Top Languages by Repo</text>
+<g transform="rotate(-90 180 130)">
+<circle cx="180" cy="130" r="80" fill="none" stroke="#1E2A44" stroke-width="34"/>
+<circle cx="180" cy="130" r="80" fill="none" stroke="#3B82F6" stroke-width="34" stroke-dasharray="215.64 287.02" stroke-dashoffset="-0.00"/>
+<circle cx="180" cy="130" r="80" fill="none" stroke="#60A5FA" stroke-width="34" stroke-dasharray="100.53 402.12" stroke-dashoffset="-215.64"/>
+<circle cx="180" cy="130" r="80" fill="none" stroke="#6D5BD0" stroke-width="34" stroke-dasharray="78.41 424.24" stroke-dashoffset="-316.17"/>
+<circle cx="180" cy="130" r="80" fill="none" stroke="#5B4BC0" stroke-width="34" stroke-dasharray="68.36 434.29" stroke-dashoffset="-394.58"/>
+<circle cx="180" cy="130" r="80" fill="none" stroke="#A78BFA" stroke-width="34" stroke-dasharray="20.61 482.05" stroke-dashoffset="-462.95"/>
+<circle cx="180" cy="130" r="80" fill="none" stroke="#4F6FD8" stroke-width="34" stroke-dasharray="16.59 486.07" stroke-dashoffset="-483.55"/>
+<circle cx="180" cy="130" r="80" fill="none" stroke="#9AB0D0" stroke-width="34" stroke-dasharray="1.01 501.65" stroke-dashoffset="-500.14"/>
+</g>
+<text x="180" y="124" font-family="sans-serif" font-size="13" fill="#9AB0D0" text-anchor="middle">Top language</text>
+<text x="180" y="146" font-family="sans-serif" font-size="16" font-weight="bold" fill="#EAF0FF" text-anchor="middle">Jupyter</text>
+<text x="180" y="166" font-family="sans-serif" font-size="16" font-weight="bold" fill="#EAF0FF" text-anchor="middle">42.9%</text>
+<circle cx="336" cy="38" r="6" fill="#3B82F6"/>
+<text x="352" y="42" font-family="sans-serif" font-size="14" fill="#EAF0FF">Jupyter Notebook 42.9%</text>
+<circle cx="336" cy="68" r="6" fill="#60A5FA"/>
+<text x="352" y="72" font-family="sans-serif" font-size="14" fill="#EAF0FF">Python 20.0%</text>
+<circle cx="336" cy="98" r="6" fill="#6D5BD0"/>
+<text x="352" y="102" font-family="sans-serif" font-size="14" fill="#EAF0FF">HTML 15.6%</text>
+<circle cx="336" cy="128" r="6" fill="#5B4BC0"/>
+<text x="352" y="132" font-family="sans-serif" font-size="14" fill="#EAF0FF">PowerShell 13.6%</text>
+<circle cx="336" cy="158" r="6" fill="#A78BFA"/>
+<text x="352" y="162" font-family="sans-serif" font-size="14" fill="#EAF0FF">JavaScript 4.1%</text>
+<circle cx="336" cy="188" r="6" fill="#4F6FD8"/>
+<text x="352" y="192" font-family="sans-serif" font-size="14" fill="#EAF0FF">TypeScript 3.3%</text>
+<circle cx="336" cy="218" r="6" fill="#9AB0D0"/>
+<text x="352" y="222" font-family="sans-serif" font-size="14" fill="#EAF0FF">Rust 0.2%</text>
+<circle cx="336" cy="248" r="6" fill="#1E2A44"/>
+<text x="352" y="252" font-family="sans-serif" font-size="14" fill="#9AB0D0">CSS / Dockerfile &lt;0.3%</text>
+</svg>
