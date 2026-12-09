@@ -365,17 +365,19 @@
     "2026-12-04": 2,
     "2026-12-05": 3,
     "2026-12-06": 3,
-    "2026-12-07": 4
+    "2026-12-07": 4,
+    "2026-12-08": 3,
+    "2026-12-09": 1
   },
   "created_at": "2026-02-27T14:20:38Z",
-  "fetched_at": "2026-12-07T19:03:45Z",
+  "fetched_at": "2026-12-09T09:52:36Z",
   "followers": 2,
   "following": 4,
   "game_of_life": {
-    "final_alive": 20,
+    "final_alive": 22,
     "generation": 0,
-    "seed_alive": 20,
-    "seed_end": "2026-12-07",
+    "seed_alive": 22,
+    "seed_end": "2026-12-09",
     "seed_rule": "alive where contribution level > 0",
     "seed_start": "2026-09-13",
     "weeks": 13
@@ -383,24 +385,24 @@
   "languages_bytes": {
     "CSS": 2135,
     "Dockerfile": 2416,
-    "HTML": 294585,
+    "HTML": 313564,
     "JavaScript": 76594,
     "Jupyter Notebook": 807990,
     "PowerShell": 256091,
-    "Python": 377105,
+    "Python": 434510,
     "Rust": 3711,
     "TypeScript": 62589
   },
   "languages_pct": {
     "CSS": 0.1,
     "Dockerfile": 0.1,
-    "HTML": 15.6,
-    "JavaScript": 4.1,
-    "Jupyter Notebook": 42.9,
-    "PowerShell": 13.6,
-    "Python": 20.0,
+    "HTML": 16.0,
+    "JavaScript": 3.9,
+    "Jupyter Notebook": 41.2,
+    "PowerShell": 13.1,
+    "Python": 22.2,
     "Rust": 0.2,
-    "TypeScript": 3.3
+    "TypeScript": 3.2
   },
   "name": "Viju B",
   "projects_found": [
@@ -415,7 +417,7 @@
   ],
   "provenance": {
     "contrib_grid": "live (github.com contributions page scrape)",
-    "contributions": "scrape gives levels only, not counts — total contributions unverified",
+    "contributions": "scrape gives levels only, not counts \u2014 total contributions unverified",
     "languages": "live (REST api.github.com)",
     "prs": "live (REST search API)",
     "repos": "live (REST api.github.com)",
@@ -428,14 +430,14 @@
   "public_repos": 10,
   "repos": [
     {
-      "description": "ML internship tasks: restaurant rating prediction (Random Forest R² 0.63), cuisine classification (49.2% accuracy), and location analysis.",
+      "description": "ML internship tasks: restaurant rating prediction (Random Forest R\u00b2 0.63), cuisine classification (49.2% accuracy), and location analysis.",
       "fork": false,
       "language": "Jupyter Notebook",
       "name": "Cognifyz-ML-Internship",
       "stars": 0
     },
     {
-      "description": "Credit card fraud detection on the real Kaggle dataset — 284,807 transactions, 492 fraud. Logistic regression, random forest, SMOTE. Accuracy lies; precision and recall don't.",
+      "description": "Credit card fraud detection on the real Kaggle dataset \u2014 284,807 transactions, 492 fraud. Logistic regression, random forest, SMOTE. Accuracy lies; precision and recall don't.",
       "fork": false,
       "language": "Jupyter Notebook",
       "name": "fraud-detector",
@@ -449,21 +451,21 @@
       "stars": 0
     },
     {
-      "description": "HireSense — AI Resume Analyzer: upload a resume, get a skill match score, job suggestions with match %, ATS score, salary estimate, and resume builder. Runs entirely in the browser.",
+      "description": "HireSense \u2014 AI Resume Analyzer: upload a resume, get a skill match score, job suggestions with match %, ATS score, salary estimate, and resume builder. Runs entirely in the browser.",
       "fork": false,
       "language": "HTML",
       "name": "hiresense",
       "stars": 0
     },
     {
-      "description": "MeetScribe — AI Meeting Assistant: record or upload meeting audio, get a transcript, grounded summary, action items, and Ask Your Meeting Q&A. Runs in the browser.",
+      "description": "MeetScribe \u2014 AI Meeting Assistant: record or upload meeting audio, get a transcript, grounded summary, action items, and Ask Your Meeting Q&A. Runs in the browser.",
       "fork": false,
       "language": "Python",
       "name": "meetscribe",
       "stars": 0
     },
     {
-      "description": "Network intrusion detection with a CNN-LSTM deep learning model (97.41% test accuracy on CIC-IDS2017) — Flask web app with login + dashboard.",
+      "description": "Network intrusion detection with a CNN-LSTM deep learning model (97.41% test accuracy on CIC-IDS2017) \u2014 Flask web app with login + dashboard.",
       "fork": false,
       "language": "Jupyter Notebook",
       "name": "SecureNet-AI",
@@ -477,14 +479,14 @@
       "stars": 0
     },
     {
-      "description": "A free local voice assistant — faster-whisper listens, Ollama thinks, Piper speaks. No accounts, no API keys, no credits.",
+      "description": "A free local voice assistant \u2014 faster-whisper listens, Ollama thinks, Piper speaks. No accounts, no API keys, no credits.",
       "fork": false,
       "language": "Python",
       "name": "voice-assistant",
       "stars": 0
     },
     {
-      "description": "WinSlim — Windows 10/11 debloat & tweaks utility (PowerShell)",
+      "description": "WinSlim \u2014 Windows 10/11 debloat & tweaks utility (PowerShell)",
       "fork": false,
       "language": "PowerShell",
       "name": "winslim",
@@ -500,11 +502,11 @@
   ],
   "stars_received": 1,
   "streaks": {
-    "current": 14,
-    "current_end": "2026-12-07",
+    "current": 16,
+    "current_end": "2026-12-09",
     "current_start": "2026-11-24",
-    "longest": 14,
-    "longest_end": "2026-12-07",
+    "longest": 16,
+    "longest_end": "2026-12-09",
     "longest_start": "2026-11-24"
   },
   "total_contributions": null,
