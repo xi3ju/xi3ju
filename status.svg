@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img">
 <title>Status — stars, PRs and streaks</title>
-<desc>Total Stars Earned 1, Total PRs 83 (82 merged), Current Streak 16 days, Longest Streak 16 days.</desc>
+<desc>Total Stars Earned 1, Total PRs 83 (82 merged), Current Streak 0 days, Longest Streak 16 days.</desc>
 <rect x="1" y="1" width="878" height="166" rx="12" fill="#0A0A12" stroke="#1E2A44" stroke-width="2"/>
 <rect x="16" y="16" width="300" height="136" rx="10" fill="#12121F" stroke="#1E2A44" stroke-width="1"/>
 <text x="36" y="54" font-family="sans-serif" font-size="13" fill="#9AB0D0">Total Stars Earned</text>
@@ -11,9 +11,9 @@
 <rect x="328" y="16" width="272" height="136" rx="10" fill="#12121F" stroke="#1E2A44" stroke-width="1"/>
 <circle cx="380" cy="84" r="34" fill="none" stroke="#1E2A44" stroke-width="9"/>
 <circle cx="380" cy="84" r="34" fill="none" stroke="#6D5BD0" stroke-width="9"/>
-<text x="380" y="84" font-family="sans-serif" font-size="26" font-weight="bold" fill="#EAF0FF" text-anchor="middle" dominant-baseline="middle">16</text>
+<text x="380" y="84" font-family="sans-serif" font-size="26" font-weight="bold" fill="#EAF0FF" text-anchor="middle" dominant-baseline="middle">0</text>
 <text x="428" y="78" font-family="sans-serif" font-size="15" font-weight="bold" fill="#EAF0FF">Current Streak</text>
-<text x="428" y="100" font-family="sans-serif" font-size="12" fill="#9AB0D0">24 Nov – 9 Dec 2026</text>
+<text x="428" y="100" font-family="sans-serif" font-size="12" fill="#9AB0D0"></text>
 <rect x="612" y="16" width="252" height="136" rx="10" fill="#12121F" stroke="#1E2A44" stroke-width="1"/>
 <text x="632" y="98" font-family="sans-serif" font-size="40" font-weight="bold" fill="#60A5FA">16</text>
 <text x="692" y="78" font-family="sans-serif" font-size="15" font-weight="bold" fill="#EAF0FF">Longest Streak</text>
