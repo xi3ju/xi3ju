@@ -78,7 +78,7 @@
   <img src="contribution-graph.svg" alt="xi3ju's contribution graph — daily contribution levels over the last 12 months" width="100%" />
 </p>
 
-Contribution graph plots daily contribution levels (0–4) from 2025-12-11 to 2026-12-10 — levels only, no counts. GitSkins' 605 is unverified and is not shown as a number.
+Contribution graph plots daily contribution levels (0–4) from 2025-12-12 to 2026-12-11 — levels only, no counts. GitSkins' 605 is unverified and is not shown as a number.
 <!-- DATASTORY-GRAPH-END -->
 
 <p align="center">⭐ 1 star · 🔀 83 PRs (82 merged) · 🔥 Current streak 14 days (24 Nov – 7 Dec 2026) · Longest streak 14 days</p>
@@ -88,7 +88,7 @@ Contribution graph plots daily contribution levels (0–4) from 2025-12-11 to 20
 ### Top Languages by Repo
 
 <!-- DATASTORY-LANG-START -->
-Verified live from the GitHub API, 2026-12-10 — bytes across all 10 original public repos (forks excluded).
+Verified live from the GitHub API, 2026-12-11 — bytes across all 10 original public repos (forks excluded).
 
 <p align="center">
   <img src="languages-bar.svg" alt="Language split bar" width="100%" />
