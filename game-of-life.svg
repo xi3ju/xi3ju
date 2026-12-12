@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="346" height="196" viewBox="0 0 346 196" role="img">
 <title>Game of Life from xi3ju contribution grid</title>
-<desc>Seeded from contribution levels 2026-09-13 to 2026-12-11; shown at Game of Life generation 0 (the liveliest of the first 12).</desc>
+<desc>Seeded from contribution levels 2026-09-13 to 2026-12-12; shown at Game of Life generation 0 (the liveliest of the first 12).</desc>
 <rect x="1" y="1" width="344" height="194" rx="12" fill="#0A0A12" stroke="#1E2A44" stroke-width="2"/>
 <rect x="12" y="12" width="22" height="22" rx="4" fill="#1E2A44"/>
 <rect x="37" y="12" width="22" height="22" rx="4" fill="#1E2A44"/>
@@ -92,5 +92,5 @@
 <rect x="237" y="162" width="22" height="22" rx="4" fill="#60A5FA"/>
 <rect x="262" y="162" width="22" height="22" rx="4" fill="#60A5FA"/>
 <rect x="287" y="162" width="22" height="22" rx="4" fill="#60A5FA"/>
-<rect x="312" y="162" width="22" height="22" rx="4" fill="#1E2A44"/>
+<rect x="312" y="162" width="22" height="22" rx="4" fill="#60A5FA"/>
 </svg>
