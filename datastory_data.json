@@ -364,17 +364,18 @@
     "2026-12-10": 0,
     "2026-12-11": 2,
     "2026-12-12": 1,
-    "2026-12-13": 2
+    "2026-12-13": 2,
+    "2026-12-14": 2
   },
   "created_at": "2026-02-27T14:20:38Z",
-  "fetched_at": "2026-12-13T11:51:08Z",
+  "fetched_at": "2026-12-14T12:38:12Z",
   "followers": 2,
   "following": 5,
   "game_of_life": {
-    "final_alive": 25,
+    "final_alive": 26,
     "generation": 0,
-    "seed_alive": 25,
-    "seed_end": "2026-12-13",
+    "seed_alive": 26,
+    "seed_end": "2026-12-14",
     "seed_rule": "alive where contribution level > 0",
     "seed_start": "2026-09-20",
     "weeks": 13
@@ -506,8 +507,8 @@
   ],
   "stars_received": 1,
   "streaks": {
-    "current": 3,
-    "current_end": "2026-12-13",
+    "current": 4,
+    "current_end": "2026-12-14",
     "current_start": "2026-12-11",
     "longest": 16,
     "longest_end": "2026-12-09",
