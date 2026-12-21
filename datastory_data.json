@@ -1,6 +1,5 @@
 {
   "contrib_days": {
-    "2025-12-21": 0,
     "2025-12-22": 0,
     "2025-12-23": 0,
     "2025-12-24": 0,
@@ -368,7 +367,7 @@
     "2026-12-21": 2
   },
   "created_at": "2026-02-27T14:20:38Z",
-  "fetched_at": "2026-12-21T05:58:10Z",
+  "fetched_at": "2026-12-21T06:06:58Z",
   "followers": 2,
   "following": 5,
   "game_of_life": {
@@ -414,13 +413,13 @@
     "voice-assistant"
   ],
   "provenance": {
-    "contrib_grid": "live (github.com contributions page scrape)",
-    "contributions": "scrape gives levels only, not counts \u2014 total contributions unverified",
+    "contrib_grid": "live (GraphQL contributionsCollection)",
+    "contributions": "live (GraphQL contributionsCollection)",
     "languages": "live (REST api.github.com)",
     "prs": "live (REST search API)",
     "repos": "live (REST api.github.com)",
     "stars_received": "live (REST api.github.com)",
-    "streaks": "live (github.com contributions page scrape)",
+    "streaks": "live (GraphQL contributionsCollection)",
     "user": "live (REST api.github.com)"
   },
   "prs_merged": 82,
@@ -514,6 +513,6 @@
     "longest_end": "2026-12-09",
     "longest_start": "2026-11-24"
   },
-  "total_contributions": null,
+  "total_contributions": 896,
   "username": "xi3ju"
 }
