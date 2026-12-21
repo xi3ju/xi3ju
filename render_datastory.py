@@ -114,10 +114,10 @@ WORK_STATUS_NOTE = "Demo = published GitHub Pages link; Repository = source and 
 # Display titles and short descriptions for the GitHub profile. The original
 # project metadata is shared with the separate HTML preview.
 PROFILE_PROJECTS = [
-    ("HireSense", "HireSense", "Compares a résumé with a job description and highlights missing skills."),
-    ("MeetScribe", "MeetScribe", "Summarizes meetings, extracts action items and answers questions about the transcript."),
-    ("fraud-detector", "Credit card fraud detection", "Compares precision and recall across fraud detection models on highly imbalanced data."),
-    ("SecureNet-AI", "SecureNet AI", "Uses a CNN-LSTM model to classify network traffic in the CIC-IDS2017 dataset."),
+    ("HireSense", "HireSense", "See which skills your résumé covers and what’s missing for a specific role."),
+    ("MeetScribe", "MeetScribe", "Summarize meetings, extract action items and ask questions about a transcript."),
+    ("fraud-detector", "Credit card fraud detection", "Compare precision and recall on a credit card dataset where fraud is rare."),
+    ("SecureNet-AI", "SecureNet AI", "See how a CNN-LSTM model classifies network traffic in CIC-IDS2017."),
     ("Cognifyz-ML-Internship", "Restaurant analytics", "Predicts restaurant ratings, classifies cuisines and maps restaurants by city."),
     ("voice-assistant", "Local voice assistant", "Combines speech recognition, Ollama and Piper for spoken conversations on a PC."),
     ("tidy", "tidy", "A Rust command-line tool that previews file moves before sorting files by extension."),
@@ -125,18 +125,46 @@ PROFILE_PROJECTS = [
 ]
 
 
+# Four illustrated covers. The other projects remain accessible in the disclosure.
+COVERS = {
+    "HireSense": "hire",
+    "MeetScribe": "meet",
+    "fraud-detector": "fraud",
+    "SecureNet-AI": "secure",
+}
+NOTEBOOKS = {
+    "fraud-detector": "fraud_detector.ipynb",
+    "SecureNet-AI": "network-intrusion-detection-cic-ids-dataset.ipynb",
+}
+
+
 def profile_projects_md():
-    """Keep the project list readable on narrow screens and link each title to its source."""
+    """Render the gallery and the remaining projects for the GitHub README."""
     links_by_name = {name: dict(links) for name, _, _, _, links in WORK_ROWS}
-    lines = []
-    for index, (name, title, summary) in enumerate(PROFILE_PROJECTS):
-        if index == 4:
-            lines.extend(["<details>", "<summary>More projects</summary>", ""])
+    entries = {name: (title, summary) for name, title, summary in PROFILE_PROJECTS}
+    lines = ["<table>"]
+    for index, (name, cover) in enumerate(COVERS.items()):
+        if index % 2 == 0:
+            lines.append("<tr>")
+        title, summary = entries[name]
         links = links_by_name[name]
-        heading = "**[%s](%s)**" % (title, links["Repo"])
+        repo = links["Repo"]
         if "Live site" in links:
-            heading += " · [Live demo](%s)" % links["Live site"]
-        lines.extend([heading + "<br>", summary, ""])
+            action = "[Live demo](%s)" % links["Live site"]
+        else:
+            action = "[Notebook](%s/blob/main/%s)" % (repo, NOTEBOOKS[name])
+        lines.extend([
+            '<td width="50%" valign="top">',
+            '<a href="%s"><img src="assets/garden/%s.svg" alt="%s" width="100%%" /></a>'
+            % (repo, cover, esc(title)),
+            "", summary, "", "[Code](%s) · %s" % (repo, action), "", "</td>",
+        ])
+        if index % 2 == 1 or index == len(COVERS) - 1:
+            lines.append("</tr>")
+    lines.extend(["</table>", "", "<details>", "<summary>More projects</summary>", ""])
+    for name, title, summary in PROFILE_PROJECTS:
+        if name not in COVERS:
+            lines.extend(["**[%s](%s)**<br>" % (title, links_by_name[name]["Repo"]), summary, ""])
     lines.append("</details>")
     return "\n".join(lines)
 
@@ -1111,9 +1139,12 @@ def main():
         elif "midnight.shady" in (ROOT / art).read_text(encoding="utf-8", errors="ignore").lower():
             problems.append(art + " copies the reference profile's art")
     # The profile header and the separate HTML preview use different artwork.
-    if 'src="profile-minimal-header.svg"' not in (ROOT / "README.md").read_text(encoding="utf-8"):
-        problems.append("README.md does not embed minimal header")
-    for profile_asset in ("profile-minimal-header.svg", "profile-typing.svg", "profile-minimal-footer.svg"):
+    profile_assets = ["assets/garden/header.svg", "profile-minimal-footer.svg"]
+    profile_assets.extend("assets/garden/%s.svg" % key for key in COVERS.values())
+    profile_text = README.read_text(encoding="utf-8")
+    for profile_asset in profile_assets:
+        if 'src="%s"' % profile_asset not in profile_text:
+            problems.append("Missing profile artwork: " + profile_asset)
         err = svg_tag_check((ROOT / profile_asset).read_text(encoding="utf-8"))
         if err:
             problems.append(profile_asset + ": " + err)

@@ -1,6 +1,6 @@
-<img src="profile-minimal-header.svg" width="100%" alt="Viju B — Data science, machine learning and AI" />
+<img src="assets/garden/header.svg" width="100%" alt="Viju B — Data science, machine learning and AI" />
 
-I’m a computer science and engineering student at Sathyabama Institute of Science and Technology. I build tools for analyzing résumés and meeting transcripts, and I evaluate models for detecting fraud and network intrusions.
+I study computer science and engineering at Sathyabama Institute of Science and Technology. I build tools for working with text and speech, and I explore how well machine learning models detect fraud and network intrusions.
 
 **Open to roles in Chennai** · Data Analyst, Junior Data Scientist, ML Intern
 
@@ -9,17 +9,44 @@ I’m a computer science and engineering student at Sathyabama Institute of Scie
 ## Selected projects
 
 <!-- DATASTORY-WORK-START -->
-**[HireSense](https://github.com/xi3ju/hiresense)** · [Live demo](https://xi3ju.github.io/hiresense/)<br>
-Compares a résumé with a job description and highlights missing skills.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/xi3ju/hiresense"><img src="assets/garden/hire.svg" alt="HireSense" width="100%" /></a>
 
-**[MeetScribe](https://github.com/xi3ju/meetscribe)** · [Live demo](https://xi3ju.github.io/meetscribe/)<br>
-Summarizes meetings, extracts action items and answers questions about the transcript.
+See which skills your résumé covers and what’s missing for a specific role.
 
-**[Credit card fraud detection](https://github.com/xi3ju/fraud-detector)**<br>
-Compares precision and recall across fraud detection models on highly imbalanced data.
+[Code](https://github.com/xi3ju/hiresense) · [Live demo](https://xi3ju.github.io/hiresense/)
 
-**[SecureNet AI](https://github.com/xi3ju/SecureNet-AI)**<br>
-Uses a CNN-LSTM model to classify network traffic in the CIC-IDS2017 dataset.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/xi3ju/meetscribe"><img src="assets/garden/meet.svg" alt="MeetScribe" width="100%" /></a>
+
+Summarize meetings, extract action items and ask questions about a transcript.
+
+[Code](https://github.com/xi3ju/meetscribe) · [Live demo](https://xi3ju.github.io/meetscribe/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/xi3ju/fraud-detector"><img src="assets/garden/fraud.svg" alt="Credit card fraud detection" width="100%" /></a>
+
+Compare precision and recall on a credit card dataset where fraud is rare.
+
+[Code](https://github.com/xi3ju/fraud-detector) · [Notebook](https://github.com/xi3ju/fraud-detector/blob/main/fraud_detector.ipynb)
+
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/xi3ju/SecureNet-AI"><img src="assets/garden/secure.svg" alt="SecureNet AI" width="100%" /></a>
+
+See how a CNN-LSTM model classifies network traffic in CIC-IDS2017.
+
+[Code](https://github.com/xi3ju/SecureNet-AI) · [Notebook](https://github.com/xi3ju/SecureNet-AI/blob/main/network-intrusion-detection-cic-ids-dataset.ipynb)
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary>More projects</summary>
