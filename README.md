@@ -1,41 +1,50 @@
-<p align="center"><img src="profile-minimal-header.svg" alt="Viju B — Data Science, Machine Learning and Applied AI" width="100%" /></p>
-<p align="center"><img src="profile-typing.svg" alt="Building practical AI and data solutions" width="720" /></p>
+<img src="profile-minimal-header.svg" width="100%" alt="Viju B — Data science, machine learning and AI" />
 
-## About Me
+I’m a computer science and engineering student at Sathyabama Institute of Science and Technology. I build tools for analyzing résumés and meeting transcripts, and I evaluate models for detecting fraud and network intrusions.
 
-B.E. Computer Science and Engineering student at Sathyabama Institute of Science and Technology, focused on data science, machine learning and applied AI. My projects explore model evaluation, practical automation and end-to-end AI applications.
+**Open to roles in Chennai** · Data Analyst, Junior Data Scientist, ML Intern
 
-Open to Data Analyst, Junior Data Scientist and ML Intern roles in Chennai.
+[Email](mailto:vijuaswin03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/viju-b-4499823b4) · [Discord](https://discord.com/users/796356535357931530)
 
-[LinkedIn](https://www.linkedin.com/in/viju-b-4499823b4) · [Email](mailto:vijuaswin03@gmail.com) · [GitHub](https://github.com/xi3ju) · [Discord](https://discord.com/users/796356535357931530)
-
-## Tech Stack
-
-Technologies used in the public projects below.
-
-| Area | Tools |
-| --- | --- |
-| Data and ML | Python, pandas, NumPy, scikit-learn, TensorFlow/Keras, Jupyter, matplotlib |
-| Applications | FastAPI, Flask, Next.js, JavaScript, TypeScript, SQLite, PostgreSQL |
-| Local AI | Ollama, faster-whisper, Piper |
-| Developer tools | Git, GitHub Actions, Docker, PowerShell, Rust |
-
-## Selected Work
+## Selected projects
 
 <!-- DATASTORY-WORK-START -->
-| Project | What it does | Status | Links |
-| --- | --- | --- | --- |
-| **HireSense — AI Resume Analyzer** | Browser-based resume analysis; skill and ATS scores are heuristics. | Demo | [Live site](https://xi3ju.github.io/hiresense/) · [Repo](https://github.com/xi3ju/hiresense) |
-| **MeetScribe — AI Meeting Assistant** | Meeting transcript workflows, summaries, action items and Q&A. | Demo | [Live site](https://xi3ju.github.io/meetscribe/) · [Repo](https://github.com/xi3ju/meetscribe) |
-| **SecureNet-AI — Network Intrusion Detection** | CNN-LSTM network-flow classification on CIC-IDS2017; evaluation in the notebook. | Repository | [Repo](https://github.com/xi3ju/SecureNet-AI) |
-| **fraud-detector — Credit Card Fraud Detection** | Imbalanced classification with precision, recall and F1 comparison. | Repository | [Repo](https://github.com/xi3ju/fraud-detector) |
-| **Cognifyz-ML-Internship — ML Internship Tasks** | Restaurant rating regression, cuisine classification and location analysis. | Repository | [Repo](https://github.com/xi3ju/Cognifyz-ML-Internship) |
-| **WinSlim — Windows Debloat & Tweaks** | Windows 10/11 debloat & tweaks in PowerShell. | Repository | [Repo](https://github.com/xi3ju/winslim) |
-| **tidy — File Organizer CLI (Rust)** | Sorts a folder's files by extension. Dry-run mode, never overwrites. | Repository | [Repo](https://github.com/xi3ju/tidy) |
-| **voice-assistant — Free Local Voice Assistant** | Local speech recognition, Ollama inference and Piper voice synthesis. | Repository | [Repo](https://github.com/xi3ju/voice-assistant) |
+**[HireSense](https://github.com/xi3ju/hiresense)** · [Live demo](https://xi3ju.github.io/hiresense/)<br>
+Compares a résumé with a job description and highlights missing skills.
 
-Demo = published GitHub Pages link; Repository = source and documentation.
+**[MeetScribe](https://github.com/xi3ju/meetscribe)** · [Live demo](https://xi3ju.github.io/meetscribe/)<br>
+Summarizes meetings, extracts action items and answers questions about the transcript.
+
+**[Credit card fraud detection](https://github.com/xi3ju/fraud-detector)**<br>
+Compares precision and recall across fraud detection models on highly imbalanced data.
+
+**[SecureNet AI](https://github.com/xi3ju/SecureNet-AI)**<br>
+Uses a CNN-LSTM model to classify network traffic in the CIC-IDS2017 dataset.
+
+<details>
+<summary>More projects</summary>
+
+**[Restaurant analytics](https://github.com/xi3ju/Cognifyz-ML-Internship)**<br>
+Predicts restaurant ratings, classifies cuisines and maps restaurants by city.
+
+**[Local voice assistant](https://github.com/xi3ju/voice-assistant)**<br>
+Combines speech recognition, Ollama and Piper for spoken conversations on a PC.
+
+**[tidy](https://github.com/xi3ju/tidy)**<br>
+A Rust command-line tool that previews file moves before sorting files by extension.
+
+**[WinSlim](https://github.com/xi3ju/winslim)**<br>
+A PowerShell interface for reviewing and changing Windows settings.
+
+</details>
 <!-- DATASTORY-WORK-END -->
+
+## Technical skills
+
+**Data & ML** · Python, pandas, NumPy, scikit-learn, TensorFlow/Keras, Jupyter, Matplotlib<br>
+**Web & databases** · FastAPI, Flask, Next.js, JavaScript, TypeScript, PostgreSQL, SQLite<br>
+**Local AI** · Ollama, faster-whisper, Piper<br>
+**Development** · Git, GitHub Actions, Docker, PowerShell, Rust
 
 ## GitHub activity
 

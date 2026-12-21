@@ -1,14 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img">
-<title>Viju B — Data Science, Machine Learning and Applied AI</title>
-<style>
-.name{fill:#24292f}.sub{fill:#0969da}.wave{animation:drift 9s ease-in-out infinite alternate;transform-origin:center}
-@keyframes drift{from{transform:translateX(-18px)}to{transform:translateX(18px)}}
-@media(prefers-color-scheme:dark){.name{fill:#e6edf3}.sub{fill:#79c0ff}}
-@media(prefers-reduced-motion:reduce){.wave{animation:none}}
-</style>
-<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9ac7f5"/><stop offset="1" stop-color="#4587c7"/></linearGradient></defs>
-<text class="name" x="450" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="48" font-weight="650">Viju B</text>
-<text class="sub" x="450" y="111" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19">Data Science · Machine Learning · Applied AI</text>
-<path class="wave" d="M-40 147 Q180 179 420 147 T940 147 V190 H-40Z" fill="url(#blue)" opacity=".18"/>
-<path class="wave" d="M-40 170 Q180 137 420 170 T940 170 V190 H-40Z" fill="url(#blue)" opacity=".36"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="126" viewBox="0 0 820 126" role="img" aria-labelledby="name">
+  <title id="name">Viju B — Data science, machine learning and AI</title>
+  <style>
+    .name { fill: #202932; font: 600 51px system-ui, sans-serif; letter-spacing: -1.9px }
+    .focus { fill: #475669; font: 18px ui-monospace, 'SFMono-Regular', Consolas, monospace }
+    .wave { animation: drift 10s ease-in-out infinite alternate }
+    .keys { animation: type 2.15s steps(36, end) both }
+    .cursor { fill: #5687b8; animation: follow 2.15s steps(36, end) both, fade .7s 2.6s forwards }
+    @keyframes type { from { width: 0 } to { width: 378px } }
+    @keyframes follow { from { transform: translateX(-378px) } to { transform: translateX(0) } }
+    @keyframes fade { to { opacity: 0 } }
+    @keyframes drift { from { transform: translateX(-15px) } to { transform: translateX(16px) } }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #e6edf3 }
+      .focus { fill: #bfcada }
+    }
+    @media (max-width: 560px) {
+      .signature { transform: translateY(-4px) scale(1.46) }
+      .subtitle { transform: translateY(-22px) }
+      .art { transform: translate(299px, 0) scale(.64, .90) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .keys, .wave { animation: none }
+      .cursor { display: none }
+    }
+  </style>
+  <defs>
+    <linearGradient id="ink" x1="0%" x2="100%" y1="0%" y2="0%">
+      <stop offset="0" stop-color="#8299b4" stop-opacity="0"/>
+      <stop offset=".26" stop-color="#839bb6" stop-opacity=".36"/>
+      <stop offset=".70" stop-color="#5488bd" stop-opacity=".70"/>
+      <stop offset=".97" stop-color="#6996c1" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="typed"><rect class="keys" x="2" y="72" width="378" height="40"/></clipPath>
+  </defs>
+  <g class="art">
+    <g class="wave" fill="none" stroke="url(#ink)" stroke-width="1.16">
+      <path d="M402 68.00 C463 69.00 492 12.00 551 48.00 S625 124.00 685 61.00 S774 25.00 848 64.00"/>
+      <path d="M402 70.08 C463 71.92 492 16.67 551 50.50 S625 120.83 685 58.25 S774 30.83 848 65.67"/>
+      <path d="M402 72.17 C463 74.83 492 21.33 551 53.00 S625 117.67 685 55.50 S774 36.67 848 67.33"/>
+      <path d="M402 74.25 C463 77.75 492 26.00 551 55.50 S625 114.50 685 52.75 S774 42.50 848 69.00"/>
+      <path d="M402 76.33 C463 80.67 492 30.67 551 58.00 S625 111.33 685 50.00 S774 48.33 848 70.67"/>
+      <path d="M402 78.42 C463 83.58 492 35.33 551 60.50 S625 108.17 685 47.25 S774 54.17 848 72.33"/>
+      <path d="M402 80.50 C463 86.50 492 40.00 551 63.00 S625 105.00 685 44.50 S774 60.00 848 74.00"/>
+      <path d="M402 82.58 C463 89.42 492 44.67 551 65.50 S625 101.83 685 41.75 S774 65.83 848 75.67"/>
+      <path d="M402 84.67 C463 92.33 492 49.33 551 68.00 S625 98.67 685 39.00 S774 71.67 848 77.33"/>
+      <path d="M402 86.75 C463 95.25 492 54.00 551 70.50 S625 95.50 685 36.25 S774 77.50 848 79.00"/>
+      <path d="M402 88.83 C463 98.17 492 58.67 551 73.00 S625 92.33 685 33.50 S774 83.33 848 80.67"/>
+      <path d="M402 90.92 C463 101.08 492 63.33 551 75.50 S625 89.17 685 30.75 S774 89.17 848 82.33"/>
+      <path d="M402 93.00 C463 104.00 492 68.00 551 78.00 S625 86.00 685 28.00 S774 95.00 848 84.00"/>
+    </g>
+  </g>
+  <g class="signature">
+    <text class="name" x="1" y="59">Viju B</text>
+    <g class="subtitle">
+      <text class="focus" x="2" y="97" textLength="378" lengthAdjust="spacingAndGlyphs" clip-path="url(#typed)">Data science · Machine learning · AI</text>
+      <rect class="cursor" x="382" y="80" width="2" height="21"/>
+    </g>
+  </g>
 </svg>

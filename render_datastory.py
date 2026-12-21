@@ -111,18 +111,33 @@ WORK_ROWS = [
 WORK_STATUS_NOTE = "Demo = published GitHub Pages link; Repository = source and documentation."
 
 
-def work_table_md():
-    """Selected Work as a Markdown table (README.md) — full version with
-    'What it does' column (restored 8 Dec 2026; the short version looked
-    too simple)."""
-    lines = ["| Project | What it does | Status | Links |",
-             "| --- | --- | --- | --- |"]
-    for name, title, desc, status, links in WORK_ROWS:
-        link_md = " · ".join("[%s](%s)" % (label, url) for label, url in links)
-        lines.append("| **%s — %s** | %s | %s | %s |"
-                     % (name, title, desc, status, link_md))
-    lines.append("")
-    lines.append(WORK_STATUS_NOTE)
+# Display titles and short descriptions for the GitHub profile. The original
+# project metadata is shared with the separate HTML preview.
+PROFILE_PROJECTS = [
+    ("HireSense", "HireSense", "Compares a résumé with a job description and highlights missing skills."),
+    ("MeetScribe", "MeetScribe", "Summarizes meetings, extracts action items and answers questions about the transcript."),
+    ("fraud-detector", "Credit card fraud detection", "Compares precision and recall across fraud detection models on highly imbalanced data."),
+    ("SecureNet-AI", "SecureNet AI", "Uses a CNN-LSTM model to classify network traffic in the CIC-IDS2017 dataset."),
+    ("Cognifyz-ML-Internship", "Restaurant analytics", "Predicts restaurant ratings, classifies cuisines and maps restaurants by city."),
+    ("voice-assistant", "Local voice assistant", "Combines speech recognition, Ollama and Piper for spoken conversations on a PC."),
+    ("tidy", "tidy", "A Rust command-line tool that previews file moves before sorting files by extension."),
+    ("WinSlim", "WinSlim", "A PowerShell interface for reviewing and changing Windows settings."),
+]
+
+
+def profile_projects_md():
+    """Keep the project list readable on narrow screens and link each title to its source."""
+    links_by_name = {name: dict(links) for name, _, _, _, links in WORK_ROWS}
+    lines = []
+    for index, (name, title, summary) in enumerate(PROFILE_PROJECTS):
+        if index == 4:
+            lines.extend(["<details>", "<summary>More projects</summary>", ""])
+        links = links_by_name[name]
+        heading = "**[%s](%s)**" % (title, links["Repo"])
+        if "Live site" in links:
+            heading += " · [Live demo](%s)" % links["Live site"]
+        lines.extend([heading + "<br>", summary, ""])
+    lines.append("</details>")
     return "\n".join(lines)
 
 
@@ -944,7 +959,7 @@ def update_readme(data, gol_info):
     graph_block = ('<p align="center"><img src="contribution-graph.svg" alt="3D calendar of daily GitHub contribution levels" width="100%%" /></p>\n\n'
                    'Daily contribution levels (0–4), %s to %s. Height shows activity level, not an exact contribution count. The data snapshot may be cached if live retrieval fails.' % (ordered[0], ordered[-1]))
     text = replace_between(text, "<!-- DATASTORY-GRAPH-START -->", "<!-- DATASTORY-GRAPH-END -->", graph_block)
-    text = replace_between(text, "<!-- DATASTORY-WORK-START -->", "<!-- DATASTORY-WORK-END -->", work_table_md())
+    text = replace_between(text, "<!-- DATASTORY-WORK-START -->", "<!-- DATASTORY-WORK-END -->", profile_projects_md())
     README.write_text(text, encoding="utf-8")
     return text
 
@@ -1095,11 +1110,7 @@ def main():
             problems.append("missing static art: " + art)
         elif "midnight.shady" in (ROOT / art).read_text(encoding="utf-8", errors="ignore").lower():
             problems.append(art + " copies the reference profile's art")
-    # Sairaj-style banner must be used in the profile: the embed sits in
-    # the static header area, outside the generator's markers, so daily
-    # runs never remove it — validate it is still referenced here.
-    # (The old Data Story profile-card check was replaced with this when
-    # the profile was rebuilt in Sairaj's style, 8 Dec 2026.)
+    # The profile header and the separate HTML preview use different artwork.
     if 'src="profile-minimal-header.svg"' not in (ROOT / "README.md").read_text(encoding="utf-8"):
         problems.append("README.md does not embed minimal header")
     for profile_asset in ("profile-minimal-header.svg", "profile-typing.svg", "profile-minimal-footer.svg"):
@@ -1120,21 +1131,20 @@ def main():
                    "DATASTORY-GRAPH-START", "DATASTORY-WORK-START"):
         if marker not in readme:
             problems.append("README.md missing marker " + marker)
-    # Selected Work must be a table with a Status column, all 8 rows.
-    if "| Project | What it does | Status | Links |" not in readme:
-        problems.append("README.md Selected Work is not the status table")
-    for name, _title, _desc, _status, _links in WORK_ROWS:
-        if name not in readme:
-            problems.append("README.md Selected Work table missing row: " + name)
-    if readme.count("| Demo |") != 2 or readme.count("| Repository |") != 6:
-        problems.append("README.md Selected Work table has wrong statuses")
-    if '<ul class="worklist"' in readme or "worklist" in readme:
-        problems.append("README.md still uses the old Selected Work list")
+    work = readme.partition("<!-- DATASTORY-WORK-START -->")[2].partition("<!-- DATASTORY-WORK-END -->")[0]
+    if len(PROFILE_PROJECTS) != len(WORK_ROWS):
+        problems.append("Project list and metadata differ in length")
+    for name, _, _, _, links in WORK_ROWS:
+        for label, url in links:
+            if work.count("](%s)" % url) != 1:
+                problems.append("Expected one %s link for %s" % (label, name))
+    if work.count("<details>") != 1 or work.count("</details>") != 1:
+        problems.append("Missing expandable project list")
     if "Chapter" in readme:
         problems.append("README.md still uses the old Chapter layout")
-    for heading in ("About Me", "Tech Stack", "GitHub activity", "Selected Work"):
+    for heading in ("## Selected projects", "## Technical skills", "## GitHub activity"):
         if heading not in readme:
-            problems.append("README.md missing Sairaj section: " + heading)
+            problems.append("README.md missing section: " + heading)
     for bad in ("Just Code", "Backend Developer", "midnight.shady", "Shady"):
         if bad in readme:
             problems.append("README.md copies the reference profile: %r" % bad)
