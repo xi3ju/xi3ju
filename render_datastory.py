@@ -2,7 +2,7 @@
 """Daily auto-update generator for the free Data Story GitHub profile rebuild.
 
 Local only until reviewed — nothing here pushes to GitHub. In GitHub Actions
-(see .github/workflows/datastory-daily.yml) it runs daily at 00:00 UTC with
+(see .github/workflows/datastory-daily.yml) it runs every four hours with
 GITHUB_TOKEN and commits only when README.md / game-of-life.svg /
 datastory_data.json / preview.html actually change.
 
@@ -513,18 +513,18 @@ def scrape_contributions():
     days = {d: int(l) for d, l in
             re.findall(r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*?data-level="(\d)"',
                        html_text)}
-    if len(days) < 300:
-        raise ValueError("scrape found only %d days (expected 300+)" % len(days))
+    if len(days) < 365 or (date.fromisoformat(max(days)) - date.fromisoformat(min(days))).days + 1 != len(days):
+        raise ValueError("Public calendar is incomplete")
     return days
 
 
 def graphql_contributions(today):
     """GraphQL contributionsCollection. Needs GITHUB_TOKEN. Returns
     (total_contributions, {date: level})."""
-    start = (today - timedelta(days=366)).isoformat()
+    start = (today - timedelta(days=364)).isoformat()
     end = today.isoformat()
     query = ('{ user(login: "%s") { contributionsCollection(from: "%sT00:00:00Z", '
-             'to: "%sT23:59:59Z") { totalContributions contributionCalendar { '
+             'to: "%sT23:59:59Z") { contributionCalendar { totalContributions '
              'weeks { contributionDays { date contributionCount '
              'contributionLevel } } } } } }'
              % (USERNAME, start, end))
@@ -534,44 +534,58 @@ def graphql_contributions(today):
     for week in coll["contributionCalendar"]["weeks"]:
         for d in week["contributionDays"]:
             days[d["date"]] = LEVEL_MAP[d["contributionLevel"]]
-    if len(days) < 300:
-        raise ValueError("GraphQL returned only %d days" % len(days))
-    return coll["totalContributions"], days
+    if len(days) != 365 or min(days) != start or max(days) != end:
+        raise ValueError("GraphQL returned an incomplete calendar")
+    return coll["contributionCalendar"]["totalContributions"], days
 
 
-def compute_streaks(days):
-    """days: {date: level}. Streak = consecutive level>0 days ending at the
-    latest grid date; longest = longest such run anywhere."""
+def compute_streaks(days, as_of=None):
+    """Count consecutive dates with a positive public contribution level.
+
+    The current day stays open until the next date. A gap between observed
+    dates breaks a run. Keep the earliest run when the record is tied.
+    """
+    empty = {"current": 0, "current_start": None, "current_end": None,
+             "longest": 0, "longest_start": None, "longest_end": None}
     if not days:
-        return {"current": 0, "current_start": None, "current_end": None,
-                "longest": 0, "longest_start": None, "longest_end": None}
-    ordered = sorted(days)
-    longest = cur = 0
-    lstart = lend = cstart = None
-    prev = None
-    for d in ordered:
-        dt = date.fromisoformat(d)
-        if days[d] > 0:
-            if prev is not None and (dt - prev).days == 1 and cur > 0:
-                cur += 1
-            else:
-                cur = 1
-                cstart = d
-            if cur > longest:
-                longest, lstart, lend = cur, cstart, d
-        else:
-            cur = 0
-        prev = dt
-    # current streak: walk backwards from the latest grid date
-    cur = 0
-    d = date.fromisoformat(ordered[-1])
-    while days.get(d.isoformat(), 0) > 0:
-        cur += 1
-        d -= timedelta(days=1)
-    cstart = (date.fromisoformat(ordered[-1]) - timedelta(days=cur - 1)).isoformat() if cur else None
-    return {"current": cur, "current_start": cstart,
-            "current_end": ordered[-1] if cur else None,
-            "longest": longest, "longest_start": lstart, "longest_end": lend}
+        return empty
+    today = as_of or date.fromisoformat(max(days))
+    active = sorted(date.fromisoformat(day) for day, level in days.items()
+                    if level > 0 and day <= today.isoformat())
+    if not active:
+        return empty
+    result = empty.copy()
+    previous = None
+    for day in active:
+        if previous is None or (day - previous).days != 1:
+            start = day
+        length = (day - start).days + 1
+        if length > result["longest"]:
+            result.update(longest=length, longest_start=start.isoformat(),
+                          longest_end=day.isoformat())
+        previous = day
+    if (today - previous).days <= 1:
+        result.update(current=length, current_start=start.isoformat(),
+                      current_end=previous.isoformat())
+    return result
+
+
+def update_streaks(data, cached, today):
+    """Preserve earlier active dates when GitHub's public grid rolls forward."""
+    days = data["contrib_days"]
+    if not days:
+        raise ValueError("Missing contribution calendar")
+    first = min(days)
+    earlier = {d for d in cached.get("earlier_active_days", []) if d < first}
+    earlier.update(d for d, level in cached.get("contrib_days", {}).items()
+                   if d < first and level > 0)
+    if earlier:
+        data["earlier_active_days"] = sorted(earlier)
+    # If the network failed, retain the last observed streak and its dates.
+    if data["provenance"]["contrib_grid"].startswith("cached") and cached.get("streaks"):
+        data["streaks"] = cached["streaks"]
+    else:
+        data["streaks"] = compute_streaks({**dict.fromkeys(earlier, 1), **days}, today)
 
 
 # ------------------------------------------------------------------ Game of Life
@@ -732,6 +746,68 @@ def graph_svg(days, username=USERNAME):
             parts.append(f'<text x="{x-22}" y="232" text-anchor="middle">{MONTHS_SHORT[d.month-1]}</text>')
     parts.append('</g></svg>')
     return "\n".join(parts) + "\n"
+
+
+def streak_labels(streaks):
+    for key, label in (("current", "Current streak"), ("longest", "Longest streak")):
+        count = streaks[key]
+        start, end = streaks[key + "_start"], streaks[key + "_end"]
+        interval = "No active streak" if key == "current" else "No contributions yet"
+        if count == 1:
+            interval = fmt_day_year(end)
+        elif count > 1:
+            left = fmt_day(start) if start[:4] == end[:4] else fmt_day_year(start)
+            interval = left + " – " + fmt_day_year(end)
+        yield label, f"{count} day" if count == 1 else f"{count} days", interval
+
+
+def streak_alt(streaks):
+    return ". ".join(f"{label} of {duration} ({interval})"
+                     for label, duration, interval in streak_labels(streaks))
+
+
+def streak_svg(streaks):
+    """Matching illustrated cards for the active run and the record."""
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
+        'width="880" height="148" viewBox="0 0 880 148" role="img">',
+        f'<title>{esc(streak_alt(streaks))}</title>',
+        """<defs>
+        <clipPath id="card"><rect width="432" height="148" rx="16"/></clipPath>
+        <g id="leaf">
+          <path d="M0 0Q-20 -24 0 -50Q19 -28 0 0" fill="currentColor"/>
+          <path d="M0 0Q-3 -22 0 -50" stroke="#fff9e9" stroke-width="1" opacity=".55" fill="none"/>
+        </g>
+        <path id="petal" d="M0 0C-17 -14 -6 -29 0 -27C8 -25 13 -15 0 0" fill="#e9a651"/>
+        </defs>""",
+    ]
+    for i, (label, duration, dates) in enumerate(streak_labels(streaks)):
+        paper, ink, haze, accent = (("#edf2e3", INK, "#dce8cd", "#afbf79"),
+                                    ("#fbf1df", "#83412e", "#f6e1b8", "#d98d47"))[i]
+        parts.append(f"""<g transform="translate({440*i} 0)" clip-path="url(#card)">
+        <rect width="432" height="148" fill="{paper}"/>
+        <circle cx="377" cy="110" r="86" fill="{haze}"/>
+        <path d="M309 153Q321 87 373 52M321 155Q363 95 426 97"
+              fill="none" stroke="#41755a" stroke-width="2.4"/>""")
+        leaves = [(312,141,-54,1.09,"#265d4d"), (319,121,60,1.04,"#568968"),
+                  (326,106,-31,1.05,"#39765d"), (339,86,73,.85,"#6a996c"),
+                  (351,72,-18,.78,accent), (344,129,100,1.08,"#37735a"),
+                  (373,110,22,.7,"#558363"), (395,101,119,.98,"#265d4d"),
+                  (410,98,55,.9,"#87a875")]
+        if not i:
+            leaves.append((361,62,37,1.07,"#235f4f"))
+        for x, y, angle, scale, color in leaves:
+            parts.append(f'<use xlink:href="#leaf" color="{color}" transform="translate({x} {y}) rotate({angle}) scale({scale})"/>')
+        if i:
+            parts.append('<g transform="translate(382 46)">')
+            for a in range(0, 360, 45):
+                parts.append(f'<use xlink:href="#petal" transform="rotate({a})"/>')
+            parts.append('<circle r="8" fill="#995032"/><circle r="4" fill="#f7cf74"/></g>')
+        parts.append(f"""<text x="26" y="37" font-family="Georgia,serif" font-size="24" fill="{ink}">{label}</text>
+        <text x="24" y="91" font-family="Georgia,serif" font-size="48" fill="{ink}">{duration}</text>
+        <text x="26" y="124" font-family="Arial,sans-serif" font-size="17" fill="{LABEL}">{dates}</text>
+        </g>""")
+    return "\n".join(parts + ["</svg>", ""])
 
 
 def status_svg(data):
@@ -972,9 +1048,9 @@ def fetch_data(cached):
                 prov["contrib_grid"] = "UNAVAILABLE — no live grid and no cache"
                 prov["contributions"] = "unverified"
     data["contrib_days"] = days
-    data["streaks"] = compute_streaks(days)
     prov["streaks"] = prov["contrib_grid"]
     data["provenance"] = prov
+    update_streaks(data, old, today)
     return data, prov
 
 
@@ -989,6 +1065,9 @@ def replace_between(text, start_marker, end_marker, new_block):
 
 def update_readme(data, gol_info):
     text = README.read_text(encoding="utf-8")
+    streak_block = (f'<p><img src="streaks.svg" width="100%" '
+                    f'alt="{esc(streak_alt(data["streaks"]))}" /></p>')
+    text = replace_between(text, "<!-- STREAKS-START -->", "<!-- STREAKS-END -->", streak_block)
     lang = ", ".join(f"{k} {v:.1f}%" for k, v in language_items(data["languages_pct"]))
     snapshot = fmt_day_year(data["fetched_at"][:10])
     lang_block = (f'<p><img src="languages-bar.svg" alt="Repository languages by bytes — {esc(lang)}" width="100%" /></p>\n\n'
@@ -1111,7 +1190,7 @@ def main():
     if cached:
         for key in ("public_repos", "followers", "following", "stars_received",
                     "prs_total", "prs_merged", "languages_bytes",
-                    "total_contributions", "contrib_days", "streaks"):
+                    "total_contributions", "contrib_days", "earlier_active_days", "streaks"):
             if cached.get(key) != data.get(key):
                 changed.append(key)
     else:
@@ -1126,13 +1205,14 @@ def main():
                        encoding="utf-8")
     (ROOT / "contribution-graph.svg").write_text(
         graph_svg(data["contrib_days"]), encoding="utf-8")
+    (ROOT / "streaks.svg").write_text(streak_svg(data["streaks"]), encoding="utf-8")
     (ROOT / "status.svg").write_text(status_svg(data), encoding="utf-8")
     (ROOT / "languages-bar.svg").write_text(
         languages_bar_svg(data["languages_pct"]), encoding="utf-8")
     DATA_JSON.write_text(json_dumps(data), encoding="utf-8")
     update_readme(data, gol_info)
     update_preview(data, gol_info, board)
-    print("  wrote: %s, %s, contribution-graph.svg, status.svg, "
+    print("  wrote: %s, %s, contribution-graph.svg, streaks.svg, status.svg, "
           "languages-bar.svg, README.md, preview.html"
           % (GOL_SVG.name, DATA_JSON.name))
     # --- validation ---
@@ -1140,7 +1220,7 @@ def main():
     svg_err = svg_tag_check(GOL_SVG.read_text(encoding="utf-8"))
     if svg_err:
         problems.append("game-of-life.svg: " + svg_err)
-    for svg_name in ("contribution-graph.svg", "status.svg", "languages-bar.svg"):
+    for svg_name in ("contribution-graph.svg", "status.svg", "streaks.svg", "languages-bar.svg"):
         svg_err = svg_tag_check((ROOT / svg_name).read_text(encoding="utf-8"))
         if svg_err:
             problems.append(svg_name + ": " + svg_err)
@@ -1152,7 +1232,7 @@ def main():
     # The profile header and the separate HTML preview use different artwork.
     garden = ("header", "email", "linkedin", "discord", "data", "web", "local", "dev", "footer")
     profile_assets = [f"assets/garden/{key}.svg" for key in garden]
-    profile_assets.extend(("contribution-graph.svg", "languages-bar.svg"))
+    profile_assets.extend(("contribution-graph.svg", "languages-bar.svg", "streaks.svg"))
     profile_assets.extend("assets/garden/%s.svg" % key for key in COVERS.values())
     profile_text = README.read_text(encoding="utf-8")
     for profile_asset in profile_assets:
@@ -1171,7 +1251,7 @@ def main():
     if USERNAME not in (ROOT / "contribution-graph.svg").read_text(encoding="utf-8"):
         problems.append("contribution-graph.svg is missing the username label")
     readme = README.read_text(encoding="utf-8")
-    for marker in ("DATASTORY-LANG-START",
+    for marker in ("STREAKS-START", "DATASTORY-LANG-START",
                    "DATASTORY-GRAPH-START", "DATASTORY-WORK-START"):
         if marker not in readme:
             problems.append("README.md missing marker " + marker)

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="148" viewBox="0 0 880 148" role="img">
+<title>Current streak of 11 days (11 Dec – 21 Dec 2026). Longest streak of 16 days (24 Nov – 9 Dec 2026)</title>
+<defs>
+        <clipPath id="card"><rect width="432" height="148" rx="16"/></clipPath>
+        <g id="leaf">
+          <path d="M0 0Q-20 -24 0 -50Q19 -28 0 0" fill="currentColor"/>
+          <path d="M0 0Q-3 -22 0 -50" stroke="#fff9e9" stroke-width="1" opacity=".55" fill="none"/>
+        </g>
+        <path id="petal" d="M0 0C-17 -14 -6 -29 0 -27C8 -25 13 -15 0 0" fill="#e9a651"/>
+        </defs>
+<g transform="translate(0 0)" clip-path="url(#card)">
+        <rect width="432" height="148" fill="#edf2e3"/>
+        <circle cx="377" cy="110" r="86" fill="#dce8cd"/>
+        <path d="M309 153Q321 87 373 52M321 155Q363 95 426 97"
+              fill="none" stroke="#41755a" stroke-width="2.4"/>
+<use xlink:href="#leaf" color="#265d4d" transform="translate(312 141) rotate(-54) scale(1.09)"/>
+<use xlink:href="#leaf" color="#568968" transform="translate(319 121) rotate(60) scale(1.04)"/>
+<use xlink:href="#leaf" color="#39765d" transform="translate(326 106) rotate(-31) scale(1.05)"/>
+<use xlink:href="#leaf" color="#6a996c" transform="translate(339 86) rotate(73) scale(0.85)"/>
+<use xlink:href="#leaf" color="#afbf79" transform="translate(351 72) rotate(-18) scale(0.78)"/>
+<use xlink:href="#leaf" color="#37735a" transform="translate(344 129) rotate(100) scale(1.08)"/>
+<use xlink:href="#leaf" color="#558363" transform="translate(373 110) rotate(22) scale(0.7)"/>
+<use xlink:href="#leaf" color="#265d4d" transform="translate(395 101) rotate(119) scale(0.98)"/>
+<use xlink:href="#leaf" color="#87a875" transform="translate(410 98) rotate(55) scale(0.9)"/>
+<use xlink:href="#leaf" color="#235f4f" transform="translate(361 62) rotate(37) scale(1.07)"/>
+<text x="26" y="37" font-family="Georgia,serif" font-size="24" fill="#153f35">Current streak</text>
+        <text x="24" y="91" font-family="Georgia,serif" font-size="48" fill="#153f35">11 days</text>
+        <text x="26" y="124" font-family="Arial,sans-serif" font-size="17" fill="#425f54">11 Dec – 21 Dec 2026</text>
+        </g>
+<g transform="translate(440 0)" clip-path="url(#card)">
+        <rect width="432" height="148" fill="#fbf1df"/>
+        <circle cx="377" cy="110" r="86" fill="#f6e1b8"/>
+        <path d="M309 153Q321 87 373 52M321 155Q363 95 426 97"
+              fill="none" stroke="#41755a" stroke-width="2.4"/>
+<use xlink:href="#leaf" color="#265d4d" transform="translate(312 141) rotate(-54) scale(1.09)"/>
+<use xlink:href="#leaf" color="#568968" transform="translate(319 121) rotate(60) scale(1.04)"/>
+<use xlink:href="#leaf" color="#39765d" transform="translate(326 106) rotate(-31) scale(1.05)"/>
+<use xlink:href="#leaf" color="#6a996c" transform="translate(339 86) rotate(73) scale(0.85)"/>
+<use xlink:href="#leaf" color="#d98d47" transform="translate(351 72) rotate(-18) scale(0.78)"/>
+<use xlink:href="#leaf" color="#37735a" transform="translate(344 129) rotate(100) scale(1.08)"/>
+<use xlink:href="#leaf" color="#558363" transform="translate(373 110) rotate(22) scale(0.7)"/>
+<use xlink:href="#leaf" color="#265d4d" transform="translate(395 101) rotate(119) scale(0.98)"/>
+<use xlink:href="#leaf" color="#87a875" transform="translate(410 98) rotate(55) scale(0.9)"/>
+<g transform="translate(382 46)">
+<use xlink:href="#petal" transform="rotate(0)"/>
+<use xlink:href="#petal" transform="rotate(45)"/>
+<use xlink:href="#petal" transform="rotate(90)"/>
+<use xlink:href="#petal" transform="rotate(135)"/>
+<use xlink:href="#petal" transform="rotate(180)"/>
+<use xlink:href="#petal" transform="rotate(225)"/>
+<use xlink:href="#petal" transform="rotate(270)"/>
+<use xlink:href="#petal" transform="rotate(315)"/>
+<circle r="8" fill="#995032"/><circle r="4" fill="#f7cf74"/></g>
+<text x="26" y="37" font-family="Georgia,serif" font-size="24" fill="#83412e">Longest streak</text>
+        <text x="24" y="91" font-family="Georgia,serif" font-size="48" fill="#83412e">16 days</text>
+        <text x="26" y="124" font-family="Arial,sans-serif" font-size="17" fill="#425f54">24 Nov – 9 Dec 2026</text>
+        </g>
+</svg>
