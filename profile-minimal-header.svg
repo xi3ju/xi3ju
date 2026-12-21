@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img">
+<title>Viju B — Data Science, Machine Learning and Applied AI</title>
+<style>
+.name{fill:#24292f}.sub{fill:#0969da}.wave{animation:drift 9s ease-in-out infinite alternate;transform-origin:center}
+@keyframes drift{from{transform:translateX(-18px)}to{transform:translateX(18px)}}
+@media(prefers-color-scheme:dark){.name{fill:#e6edf3}.sub{fill:#79c0ff}}
+@media(prefers-reduced-motion:reduce){.wave{animation:none}}
+</style>
+<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9ac7f5"/><stop offset="1" stop-color="#4587c7"/></linearGradient></defs>
+<text class="name" x="450" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="48" font-weight="650">Viju B</text>
+<text class="sub" x="450" y="111" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19">Data Science · Machine Learning · Applied AI</text>
+<path class="wave" d="M-40 147 Q180 179 420 147 T940 147 V190 H-40Z" fill="url(#blue)" opacity=".18"/>
+<path class="wave" d="M-40 170 Q180 137 420 170 T940 170 V190 H-40Z" fill="url(#blue)" opacity=".36"/>
+</svg>

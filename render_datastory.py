@@ -82,33 +82,33 @@ PROJECT_REPOS = [
 # (name, title, description, status, links) — links are (label, url) pairs.
 WORK_ROWS = [
     ("HireSense", "AI Resume Analyzer",
-     "Skill match, ATS score, salary estimate, resume builder. Runs in the browser.",
-     "🟢 Live", [("Live site", "https://xi3ju.github.io/hiresense/"),
+     "Browser-based resume analysis; skill and ATS scores are heuristics.",
+     "Demo", [("Live site", "https://xi3ju.github.io/hiresense/"),
                   ("Repo", "https://github.com/xi3ju/hiresense")]),
     ("MeetScribe", "AI Meeting Assistant",
-     "Transcript, summary, action items, Q&A. Runs in the browser.",
-     "🟢 Live", [("Live site", "https://xi3ju.github.io/meetscribe/"),
+     "Meeting transcript workflows, summaries, action items and Q&A.",
+     "Demo", [("Live site", "https://xi3ju.github.io/meetscribe/"),
                   ("Repo", "https://github.com/xi3ju/meetscribe")]),
     ("SecureNet-AI", "Network Intrusion Detection",
-     "CNN-LSTM, 97.41% test accuracy on CIC-IDS2017.",
-     "📦 Repo", [("Repo", "https://github.com/xi3ju/SecureNet-AI")]),
+     "CNN-LSTM network-flow classification on CIC-IDS2017; evaluation in the notebook.",
+     "Repository", [("Repo", "https://github.com/xi3ju/SecureNet-AI")]),
     ("fraud-detector", "Credit Card Fraud Detection",
-     "Real Kaggle data, 284,807 rows, 492 fraud. Random forest, F1 0.87.",
-     "📦 Repo", [("Repo", "https://github.com/xi3ju/fraud-detector")]),
+     "Imbalanced classification with precision, recall and F1 comparison.",
+     "Repository", [("Repo", "https://github.com/xi3ju/fraud-detector")]),
     ("Cognifyz-ML-Internship", "ML Internship Tasks",
-     "Restaurant rating prediction (R² 0.63), cuisine classification, location analysis.",
-     "📦 Repo", [("Repo", "https://github.com/xi3ju/Cognifyz-ML-Internship")]),
+     "Restaurant rating regression, cuisine classification and location analysis.",
+     "Repository", [("Repo", "https://github.com/xi3ju/Cognifyz-ML-Internship")]),
     ("WinSlim", "Windows Debloat & Tweaks",
      "Windows 10/11 debloat & tweaks in PowerShell.",
-     "📦 Repo", [("Repo", "https://github.com/xi3ju/winslim")]),
+     "Repository", [("Repo", "https://github.com/xi3ju/winslim")]),
     ("tidy", "File Organizer CLI (Rust)",
      "Sorts a folder's files by extension. Dry-run mode, never overwrites.",
-     "📦 Repo", [("Repo", "https://github.com/xi3ju/tidy")]),
+     "Repository", [("Repo", "https://github.com/xi3ju/tidy")]),
     ("voice-assistant", "Free Local Voice Assistant",
-     "Faster-Whisper listens, Ollama thinks, Piper speaks. No accounts, no keys.",
-     "📦 Repo", [("Repo", "https://github.com/xi3ju/voice-assistant")]),
+     "Local speech recognition, Ollama inference and Piper voice synthesis.",
+     "Repository", [("Repo", "https://github.com/xi3ju/voice-assistant")]),
 ]
-WORK_STATUS_NOTE = "🟢 Live = live GitHub Pages site · 📦 Repo = repo only, no live site."
+WORK_STATUS_NOTE = "Demo = published GitHub Pages link; Repository = source and documentation."
 
 
 def work_table_md():
@@ -650,59 +650,34 @@ def lang_items(languages_pct):
 
 
 def graph_svg(days, username=USERNAME):
-    """Line chart of daily contribution LEVELS (0-4) over the last 12
-    months — Nikitha's contribution-graph layout, Analogous colours.
-    Levels only: the public grid gives no counts, so no counts are
-    plotted or invented."""
+    """Isometric calendar based on recorded contribution levels, not counts."""
     ordered = sorted(days)[-365:]
-    n = len(ordered)
-    values = [days[d] for d in ordered]
-    W, H = 880, 280
-    left, right, top, bottom = 44, 16, 52, 30
-    plot_w = W - left - right
-    plot_h = H - top - bottom
-    max_level = 4
-
-    def x(i):
-        return left + (i * plot_w / (n - 1) if n > 1 else 0)
-
-    def y(v):
-        return top + plot_h - (v / max_level) * plot_h
-
-    parts = []
-    parts.append('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
-                 'viewBox="0 0 %d %d" role="img">' % (W, H, W, H))
-    parts.append('<title>%s\'s Contribution Graph</title>' % esc(username))
-    parts.append('<desc>Daily contribution level (0-4) from %s to %s; '
-                 'levels only, no counts.</desc>' % (esc(ordered[0]), esc(ordered[-1])))
-    parts.append('<rect x="1" y="1" width="%d" height="%d" rx="12" fill="#0A0A12" '
-                 'stroke="#1E2A44" stroke-width="2"/>' % (W - 2, H - 2))
-    parts.append('<text x="%d" y="24" font-family="Inter, system-ui, sans-serif" font-size="16" '
-                 'font-weight="bold" fill="#EAF0FF">%s\'s Contribution Graph</text>'
-                 % (left, esc(username)))
-    parts.append('<text x="%d" y="42" font-family="sans-serif" font-size="11" '
-                 'fill="#9AB0D0">Daily contribution level (0-4) · %s – %s</text>'
-                 % (left, fmt_day_year(ordered[0]), fmt_day_year(ordered[-1])))
-    for v in range(max_level + 1):
-        parts.append('<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="#1E2A44" stroke-width="1"/>'
-                     % (left, y(v), W - right, y(v)))
-        parts.append('<text x="%d" y="%.1f" font-family="sans-serif" font-size="11" '
-                     'fill="#9AB0D0" text-anchor="end" dominant-baseline="middle">%d</text>'
-                     % (left - 8, y(v), v))
-    for i, d in enumerate(ordered):
-        dt = date.fromisoformat(d)
-        if dt.day == 1:
-            parts.append('<text x="%.1f" y="%d" font-family="sans-serif" font-size="11" '
-                         'fill="#9AB0D0" text-anchor="middle">%s</text>'
-                         % (x(i), H - 10, MONTHS_SHORT[dt.month - 1]))
-    pts = " ".join("%.1f,%.1f" % (x(i), y(v)) for i, v in enumerate(values))
-    area = ("%.1f,%.1f " % (x(0), y(0)) + pts +
-            " %.1f,%.1f" % (x(n - 1), y(0)))
-    parts.append('<polygon points="%s" fill="#60A5FA" fill-opacity="0.22"/>' % area)
-    parts.append('<polyline points="%s" fill="none" stroke="#60A5FA" '
-                 'stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>' % pts)
-    parts.append('<circle cx="%.1f" cy="%.1f" r="4" fill="#60A5FA"/>'
-                 % (x(n - 1), y(values[-1])))
+    if not ordered:
+        raise ValueError("No contribution levels available")
+    first = date.fromisoformat(ordered[0])
+    offset = (first.weekday() + 1) % 7
+    W, H = 880, 204
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="880" height="204" viewBox="0 0 880 204" role="img">',
+             '<title>%s contribution calendar</title>' % esc(username),
+             '<desc>Daily activity levels 0–4, %s to %s. Column height represents level, not count.</desc>' % (ordered[0], ordered[-1]),
+             '<style>.label{fill:#57606a}@media(prefers-color-scheme:dark){.label{fill:#9ca7b5}}</style>',
+             '<text class="label" x="16" y="22" font-family="system-ui,sans-serif" font-size="14" font-weight="600">3D contribution calendar</text>']
+    palette = ["#dbe3ed", "#b6d6fa", "#83b4eb", "#4e91d3", "#2263ad"]
+    for i, day in enumerate(ordered):
+        pos = (date.fromisoformat(day) - first).days + offset
+        week, weekday = divmod(pos, 7)
+        x, y = 66 + week * 14 - weekday * 7, 76 + weekday * 15
+        level = max(0, min(4, int(days[day])))
+        h = 2 + level * 9
+        top = y - h
+        parts.append('<g><title>%s: level %d</title>' % (day, level))
+        parts.append('<polygon points="%d,%d %d,%d %d,%d %d,%d" fill="#7e9ab8" opacity=".8"/>' % (x,top+4,x+7,top,x+7,y,x,y+4))
+        parts.append('<polygon points="%d,%d %d,%d %d,%d %d,%d" fill="#386b9e" opacity=".75"/>' % (x+7,top+8,x+13,top+4,x+13,y+4,x+7,y+8))
+        parts.append('<polygon points="%d,%d %d,%d %d,%d %d,%d" fill="%s"/>' % (x,top+4,x+7,top,x+13,top+4,x+7,top+8,palette[level]))
+        parts.append('</g>')
+        if weekday == 0 and date.fromisoformat(day).day <= 7:
+            parts.append('<text class="label" x="%d" y="197" font-family="system-ui,sans-serif" font-size="10">%s</text>' % (x, MONTHS_SHORT[date.fromisoformat(day).month-1]))
+    parts.append('<text class="label" x="16" y="180" font-family="system-ui,sans-serif" font-size="11">Activity level: 0–4 (not counts)</text>')
     parts.append('</svg>')
     return "\n".join(parts) + "\n"
 
@@ -962,32 +937,14 @@ def replace_between(text, start_marker, end_marker, new_block):
 
 def update_readme(data, gol_info):
     text = README.read_text(encoding="utf-8")
-    # Language split: stacked bar SVG (Nikitha layout,
-    # Analogous tints) directly under the graph + status block.
-    intro = ("Verified live from the GitHub API, %s — bytes across all %d original "
-             "public repos (forks excluded)."
-             % (data["fetched_at"][:10],
-                len([r for r in data["repos"] if not r.get("fork")])))
-    lang_block = (intro + "\n\n<p align=\"center\">\n  <img src=\"languages-bar.svg\" "
-                  "alt=\"Language split bar\" width=\"100%\" />\n</p>")
-    text = replace_between(text, "<!-- DATASTORY-LANG-START -->",
-                           "<!-- DATASTORY-LANG-END -->", lang_block)
-    # Contribution graph + status block (Sairaj layout, Analogous colours).
+    lang = " · ".join("%s %.1f%%" % (k, v) for k, v in sorted(data["languages_pct"].items(), key=lambda kv: -kv[1]) if v >= 1)
+    lang_block = "Repository language mix (bytes, not proficiency): %s. Snapshot: %s." % (lang, data["fetched_at"][:10])
+    text = replace_between(text, "<!-- DATASTORY-LANG-START -->", "<!-- DATASTORY-LANG-END -->", lang_block)
     ordered = sorted(data["contrib_days"])[-365:]
-    graph_block = ('## \U0001f4ca GitHub Analytics\n\n'
-                   '<p align="center">\n  <img src="status.svg" '
-                   'alt="Total stars earned, total PRs, current and longest streak" width="100%%" />\n</p>\n\n'
-                   '## Viju\'s Contribution Graph\n\n'
-                   '<p align="center">\n  <img src="contribution-graph.svg" '
-                   'alt="xi3ju\'s contribution graph — daily contribution levels over the last 12 months" width="100%%" />\n</p>\n\n'
-                   'Contribution graph plots daily contribution levels (0–4) from %s to %s — levels only, no counts. '
-                   'GitSkins\' 605 is unverified and is not shown as a number.'
-                   % (ordered[0], ordered[-1]))
-    text = replace_between(text, "<!-- DATASTORY-GRAPH-START -->",
-                           "<!-- DATASTORY-GRAPH-END -->", graph_block)
-    # Selected Work table (replaces the old plain list).
-    text = replace_between(text, "<!-- DATASTORY-WORK-START -->",
-                           "<!-- DATASTORY-WORK-END -->", work_table_md())
+    graph_block = ('<p align="center"><img src="contribution-graph.svg" alt="3D calendar of daily GitHub contribution levels" width="100%%" /></p>\n\n'
+                   'Daily contribution levels (0–4), %s to %s. Height shows activity level, not an exact contribution count. The data snapshot may be cached if live retrieval fails.' % (ordered[0], ordered[-1]))
+    text = replace_between(text, "<!-- DATASTORY-GRAPH-START -->", "<!-- DATASTORY-GRAPH-END -->", graph_block)
+    text = replace_between(text, "<!-- DATASTORY-WORK-START -->", "<!-- DATASTORY-WORK-END -->", work_table_md())
     README.write_text(text, encoding="utf-8")
     return text
 
@@ -1143,8 +1100,12 @@ def main():
     # runs never remove it — validate it is still referenced here.
     # (The old Data Story profile-card check was replaced with this when
     # the profile was rebuilt in Sairaj's style, 8 Dec 2026.)
-    if 'src="banner-sairaj.svg"' not in (ROOT / "README.md").read_text(encoding="utf-8"):
-        problems.append("README.md does not embed banner-sairaj.svg")
+    if 'src="profile-minimal-header.svg"' not in (ROOT / "README.md").read_text(encoding="utf-8"):
+        problems.append("README.md does not embed minimal header")
+    for profile_asset in ("profile-minimal-header.svg", "profile-typing.svg", "profile-minimal-footer.svg"):
+        err = svg_tag_check((ROOT / profile_asset).read_text(encoding="utf-8"))
+        if err:
+            problems.append(profile_asset + ": " + err)
     if 'src="banner-sairaj.svg"' not in (ROOT / "preview.html").read_text(encoding="utf-8"):
         problems.append("preview.html does not embed banner-sairaj.svg")
     svg_err = svg_tag_check((ROOT / "banner-sairaj.svg").read_text(encoding="utf-8"))
@@ -1165,14 +1126,13 @@ def main():
     for name, _title, _desc, _status, _links in WORK_ROWS:
         if name not in readme:
             problems.append("README.md Selected Work table missing row: " + name)
-    if readme.count("🟢 Live") < 2 or readme.count("📦 Repo") < 6:
+    if readme.count("| Demo |") != 2 or readme.count("| Repository |") != 6:
         problems.append("README.md Selected Work table has wrong statuses")
     if '<ul class="worklist"' in readme or "worklist" in readme:
         problems.append("README.md still uses the old Selected Work list")
     if "Chapter" in readme:
         problems.append("README.md still uses the old Chapter layout")
-    for heading in ("About Me", "Connect", "Tech Stack", "GitHub Analytics",
-                    "Viju's Contribution Graph", "Selected Work"):
+    for heading in ("About Me", "Tech Stack", "GitHub activity", "Selected Work"):
         if heading not in readme:
             problems.append("README.md missing Sairaj section: " + heading)
     for bad in ("Just Code", "Backend Developer", "midnight.shady", "Shady"):
