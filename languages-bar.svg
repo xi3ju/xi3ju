@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="186" viewBox="0 0 880 186" role="img">
-<title>Repository languages</title><desc>Jupyter Notebook 40.8%, Python 23.1%, HTML 15.8%, PowerShell 12.9%, JavaScript 3.9%, TypeScript 3.2%, Rust 0.2%, CSS 0.1%, Dockerfile 0.1%</desc>
+<title>Repository languages</title><desc>Jupyter Notebook 40.5%, Python 23.5%, HTML 15.7%, PowerShell 12.8%, JavaScript 3.8%, TypeScript 3.1%, Rust 0.2%, CSS 0.1%, Dockerfile 0.1%</desc>
 <defs>
 <linearGradient id="paper" x2="1" y2=".35">
 <stop stop-color="#faf7ec"/><stop offset="1" stop-color="#edf1e2"/>
@@ -16,22 +16,22 @@
 <text x="856" y="33" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#425f54">Share of code by bytes</text>
 <clipPath id="bar"><rect x="24" y="56" width="832" height="15" rx="7.5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="56" width="339.12" height="15" fill="#185746"/>
-<rect x="363.12" y="56" width="192.00" height="15" fill="#66936b"/>
-<rect x="555.12" y="56" width="131.32" height="15" fill="#e6ac5f"/>
-<rect x="686.44" y="56" width="107.22" height="15" fill="#b75e3d"/>
-<rect x="793.66" y="56" width="32.42" height="15" fill="#447c88"/>
-<rect x="826.08" y="56" width="26.60" height="15" fill="#86b5aa"/>
-<rect x="852.68" y="56" width="1.66" height="15" fill="#925b49"/>
-<rect x="854.34" y="56" width="0.83" height="15" fill="#a59c54"/>
+<rect x="24.00" y="56" width="337.64" height="15" fill="#185746"/>
+<rect x="361.64" y="56" width="195.91" height="15" fill="#66936b"/>
+<rect x="557.55" y="56" width="130.89" height="15" fill="#e6ac5f"/>
+<rect x="688.43" y="56" width="106.71" height="15" fill="#b75e3d"/>
+<rect x="795.14" y="56" width="31.68" height="15" fill="#447c88"/>
+<rect x="826.82" y="56" width="25.84" height="15" fill="#86b5aa"/>
+<rect x="852.67" y="56" width="1.67" height="15" fill="#925b49"/>
+<rect x="854.33" y="56" width="0.83" height="15" fill="#a59c54"/>
 <rect x="855.17" y="56" width="0.83" height="15" fill="#59696c"/>
 </g><g font-family="Arial,sans-serif" font-size="16" fill="#153f35">
-<circle cx="30" cy="99" r="5.5" fill="#185746"/><text x="45" y="104">Jupyter Notebook</text><text x="276" y="104" text-anchor="end" fill="#425f54">40.8%</text>
-<circle cx="320" cy="99" r="5.5" fill="#66936b"/><text x="335" y="104">Python</text><text x="566" y="104" text-anchor="end" fill="#425f54">23.1%</text>
-<circle cx="610" cy="99" r="5.5" fill="#e6ac5f"/><text x="625" y="104">HTML</text><text x="856" y="104" text-anchor="end" fill="#425f54">15.8%</text>
-<circle cx="30" cy="129" r="5.5" fill="#b75e3d"/><text x="45" y="134">PowerShell</text><text x="276" y="134" text-anchor="end" fill="#425f54">12.9%</text>
-<circle cx="320" cy="129" r="5.5" fill="#447c88"/><text x="335" y="134">JavaScript</text><text x="566" y="134" text-anchor="end" fill="#425f54">3.9%</text>
-<circle cx="610" cy="129" r="5.5" fill="#86b5aa"/><text x="625" y="134">TypeScript</text><text x="856" y="134" text-anchor="end" fill="#425f54">3.2%</text>
+<circle cx="30" cy="99" r="5.5" fill="#185746"/><text x="45" y="104">Jupyter Notebook</text><text x="276" y="104" text-anchor="end" fill="#425f54">40.5%</text>
+<circle cx="320" cy="99" r="5.5" fill="#66936b"/><text x="335" y="104">Python</text><text x="566" y="104" text-anchor="end" fill="#425f54">23.5%</text>
+<circle cx="610" cy="99" r="5.5" fill="#e6ac5f"/><text x="625" y="104">HTML</text><text x="856" y="104" text-anchor="end" fill="#425f54">15.7%</text>
+<circle cx="30" cy="129" r="5.5" fill="#b75e3d"/><text x="45" y="134">PowerShell</text><text x="276" y="134" text-anchor="end" fill="#425f54">12.8%</text>
+<circle cx="320" cy="129" r="5.5" fill="#447c88"/><text x="335" y="134">JavaScript</text><text x="566" y="134" text-anchor="end" fill="#425f54">3.8%</text>
+<circle cx="610" cy="129" r="5.5" fill="#86b5aa"/><text x="625" y="134">TypeScript</text><text x="856" y="134" text-anchor="end" fill="#425f54">3.1%</text>
 <circle cx="30" cy="159" r="5.5" fill="#925b49"/><text x="45" y="164">Rust</text><text x="276" y="164" text-anchor="end" fill="#425f54">0.2%</text>
 <circle cx="320" cy="159" r="5.5" fill="#a59c54"/><text x="335" y="164">CSS</text><text x="566" y="164" text-anchor="end" fill="#425f54">0.1%</text>
 <circle cx="610" cy="159" r="5.5" fill="#59696c"/><text x="625" y="164">Dockerfile</text><text x="856" y="164" text-anchor="end" fill="#425f54">0.1%</text>

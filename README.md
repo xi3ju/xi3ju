@@ -108,7 +108,7 @@ A PowerShell interface for reviewing and changing Windows settings.
 <!-- DATASTORY-GRAPH-END -->
 
 <!-- DATASTORY-LANG-START -->
-<p><img src="languages-bar.svg" alt="Repository languages by bytes — Jupyter Notebook 40.8%, Python 23.1%, HTML 15.8%, PowerShell 12.9%, JavaScript 3.9%, TypeScript 3.2%, Rust 0.2%, CSS 0.1%, Dockerfile 0.1%" width="100%" /></p>
+<p><img src="languages-bar.svg" alt="Repository languages by bytes — Jupyter Notebook 40.5%, Python 23.5%, HTML 15.7%, PowerShell 12.8%, JavaScript 3.8%, TypeScript 3.1%, Rust 0.2%, CSS 0.1%, Dockerfile 0.1%" width="100%" /></p>
 
 <sub>Snapshot from 21 Dec 2026. If GitHub is unavailable, the charts use saved data.</sub>
 <!-- DATASTORY-LANG-END -->
