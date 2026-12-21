@@ -1,1844 +1,402 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="204" viewBox="0 0 880 204" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img">
 <title>xi3ju contribution calendar</title>
-<desc>Daily activity levels 0–4, 2025-12-22 to 2026-12-21. Column height represents level, not count.</desc>
-<style>.label{fill:#57606a}@media(prefers-color-scheme:dark){.label{fill:#9ca7b5}}</style>
-<text class="label" x="16" y="22" font-family="system-ui,sans-serif" font-size="14" font-weight="600">3D contribution calendar</text>
-<g><title>2025-12-22: level 0</title>
-<polygon points="59,93 66,89 66,91 59,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="66,97 72,93 72,95 66,99" fill="#386b9e" opacity=".75"/>
-<polygon points="59,93 66,89 72,93 66,97" fill="#dbe3ed"/>
-</g>
-<g><title>2025-12-23: level 0</title>
-<polygon points="52,108 59,104 59,106 52,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="59,112 65,108 65,110 59,114" fill="#386b9e" opacity=".75"/>
-<polygon points="52,108 59,104 65,108 59,112" fill="#dbe3ed"/>
-</g>
-<g><title>2025-12-24: level 0</title>
-<polygon points="45,123 52,119 52,121 45,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="52,127 58,123 58,125 52,129" fill="#386b9e" opacity=".75"/>
-<polygon points="45,123 52,119 58,123 52,127" fill="#dbe3ed"/>
-</g>
-<g><title>2025-12-25: level 0</title>
-<polygon points="38,138 45,134 45,136 38,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="45,142 51,138 51,140 45,144" fill="#386b9e" opacity=".75"/>
-<polygon points="38,138 45,134 51,138 45,142" fill="#dbe3ed"/>
-</g>
-<g><title>2025-12-26: level 0</title>
-<polygon points="31,153 38,149 38,151 31,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="38,157 44,153 44,155 38,159" fill="#386b9e" opacity=".75"/>
-<polygon points="31,153 38,149 44,153 38,157" fill="#dbe3ed"/>
-</g>
-<g><title>2025-12-27: level 0</title>
-<polygon points="24,168 31,164 31,166 24,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="31,172 37,168 37,170 31,174" fill="#386b9e" opacity=".75"/>
-<polygon points="24,168 31,164 37,168 31,172" fill="#dbe3ed"/>
-</g>
-<g><title>2025-12-28: level 0</title>
-<polygon points="80,78 87,74 87,76 80,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="87,82 93,78 93,80 87,84" fill="#386b9e" opacity=".75"/>
-<polygon points="80,78 87,74 93,78 87,82" fill="#dbe3ed"/>
-</g>
-<g><title>2025-12-29: level 0</title>
-<polygon points="73,93 80,89 80,91 73,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="80,97 86,93 86,95 80,99" fill="#386b9e" opacity=".75"/>
-<polygon points="73,93 80,89 86,93 80,97" fill="#dbe3ed"/>
-</g>
-<g><title>2025-12-30: level 0</title>
-<polygon points="66,108 73,104 73,106 66,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="73,112 79,108 79,110 73,114" fill="#386b9e" opacity=".75"/>
-<polygon points="66,108 73,104 79,108 73,112" fill="#dbe3ed"/>
-</g>
-<g><title>2025-12-31: level 0</title>
-<polygon points="59,123 66,119 66,121 59,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="66,127 72,123 72,125 66,129" fill="#386b9e" opacity=".75"/>
-<polygon points="59,123 66,119 72,123 66,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-01: level 0</title>
-<polygon points="52,138 59,134 59,136 52,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="59,142 65,138 65,140 59,144" fill="#386b9e" opacity=".75"/>
-<polygon points="52,138 59,134 65,138 59,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-02: level 0</title>
-<polygon points="45,153 52,149 52,151 45,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="52,157 58,153 58,155 52,159" fill="#386b9e" opacity=".75"/>
-<polygon points="45,153 52,149 58,153 52,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-03: level 0</title>
-<polygon points="38,168 45,164 45,166 38,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="45,172 51,168 51,170 45,174" fill="#386b9e" opacity=".75"/>
-<polygon points="38,168 45,164 51,168 45,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-04: level 0</title>
-<polygon points="94,78 101,74 101,76 94,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="101,82 107,78 107,80 101,84" fill="#386b9e" opacity=".75"/>
-<polygon points="94,78 101,74 107,78 101,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="94" y="197" font-family="system-ui,sans-serif" font-size="10">Jan</text>
-<g><title>2026-01-05: level 0</title>
-<polygon points="87,93 94,89 94,91 87,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="94,97 100,93 100,95 94,99" fill="#386b9e" opacity=".75"/>
-<polygon points="87,93 94,89 100,93 94,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-06: level 0</title>
-<polygon points="80,108 87,104 87,106 80,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="87,112 93,108 93,110 87,114" fill="#386b9e" opacity=".75"/>
-<polygon points="80,108 87,104 93,108 87,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-07: level 0</title>
-<polygon points="73,123 80,119 80,121 73,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="80,127 86,123 86,125 80,129" fill="#386b9e" opacity=".75"/>
-<polygon points="73,123 80,119 86,123 80,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-08: level 0</title>
-<polygon points="66,138 73,134 73,136 66,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="73,142 79,138 79,140 73,144" fill="#386b9e" opacity=".75"/>
-<polygon points="66,138 73,134 79,138 73,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-09: level 0</title>
-<polygon points="59,153 66,149 66,151 59,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="66,157 72,153 72,155 66,159" fill="#386b9e" opacity=".75"/>
-<polygon points="59,153 66,149 72,153 66,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-10: level 0</title>
-<polygon points="52,168 59,164 59,166 52,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="59,172 65,168 65,170 59,174" fill="#386b9e" opacity=".75"/>
-<polygon points="52,168 59,164 65,168 59,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-11: level 0</title>
-<polygon points="108,78 115,74 115,76 108,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="115,82 121,78 121,80 115,84" fill="#386b9e" opacity=".75"/>
-<polygon points="108,78 115,74 121,78 115,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-12: level 0</title>
-<polygon points="101,93 108,89 108,91 101,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="108,97 114,93 114,95 108,99" fill="#386b9e" opacity=".75"/>
-<polygon points="101,93 108,89 114,93 108,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-13: level 0</title>
-<polygon points="94,108 101,104 101,106 94,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="101,112 107,108 107,110 101,114" fill="#386b9e" opacity=".75"/>
-<polygon points="94,108 101,104 107,108 101,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-14: level 0</title>
-<polygon points="87,123 94,119 94,121 87,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="94,127 100,123 100,125 94,129" fill="#386b9e" opacity=".75"/>
-<polygon points="87,123 94,119 100,123 94,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-15: level 0</title>
-<polygon points="80,138 87,134 87,136 80,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="87,142 93,138 93,140 87,144" fill="#386b9e" opacity=".75"/>
-<polygon points="80,138 87,134 93,138 87,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-16: level 0</title>
-<polygon points="73,153 80,149 80,151 73,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="80,157 86,153 86,155 80,159" fill="#386b9e" opacity=".75"/>
-<polygon points="73,153 80,149 86,153 80,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-17: level 0</title>
-<polygon points="66,168 73,164 73,166 66,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="73,172 79,168 79,170 73,174" fill="#386b9e" opacity=".75"/>
-<polygon points="66,168 73,164 79,168 73,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-18: level 0</title>
-<polygon points="122,78 129,74 129,76 122,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="129,82 135,78 135,80 129,84" fill="#386b9e" opacity=".75"/>
-<polygon points="122,78 129,74 135,78 129,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-19: level 0</title>
-<polygon points="115,93 122,89 122,91 115,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="122,97 128,93 128,95 122,99" fill="#386b9e" opacity=".75"/>
-<polygon points="115,93 122,89 128,93 122,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-20: level 0</title>
-<polygon points="108,108 115,104 115,106 108,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="115,112 121,108 121,110 115,114" fill="#386b9e" opacity=".75"/>
-<polygon points="108,108 115,104 121,108 115,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-21: level 0</title>
-<polygon points="101,123 108,119 108,121 101,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="108,127 114,123 114,125 108,129" fill="#386b9e" opacity=".75"/>
-<polygon points="101,123 108,119 114,123 108,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-22: level 0</title>
-<polygon points="94,138 101,134 101,136 94,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="101,142 107,138 107,140 101,144" fill="#386b9e" opacity=".75"/>
-<polygon points="94,138 101,134 107,138 101,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-23: level 0</title>
-<polygon points="87,153 94,149 94,151 87,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="94,157 100,153 100,155 94,159" fill="#386b9e" opacity=".75"/>
-<polygon points="87,153 94,149 100,153 94,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-24: level 0</title>
-<polygon points="80,168 87,164 87,166 80,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="87,172 93,168 93,170 87,174" fill="#386b9e" opacity=".75"/>
-<polygon points="80,168 87,164 93,168 87,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-25: level 0</title>
-<polygon points="136,78 143,74 143,76 136,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="143,82 149,78 149,80 143,84" fill="#386b9e" opacity=".75"/>
-<polygon points="136,78 143,74 149,78 143,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-26: level 0</title>
-<polygon points="129,93 136,89 136,91 129,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="136,97 142,93 142,95 136,99" fill="#386b9e" opacity=".75"/>
-<polygon points="129,93 136,89 142,93 136,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-27: level 0</title>
-<polygon points="122,108 129,104 129,106 122,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="129,112 135,108 135,110 129,114" fill="#386b9e" opacity=".75"/>
-<polygon points="122,108 129,104 135,108 129,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-28: level 0</title>
-<polygon points="115,123 122,119 122,121 115,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="122,127 128,123 128,125 122,129" fill="#386b9e" opacity=".75"/>
-<polygon points="115,123 122,119 128,123 122,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-29: level 0</title>
-<polygon points="108,138 115,134 115,136 108,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="115,142 121,138 121,140 115,144" fill="#386b9e" opacity=".75"/>
-<polygon points="108,138 115,134 121,138 115,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-30: level 0</title>
-<polygon points="101,153 108,149 108,151 101,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="108,157 114,153 114,155 108,159" fill="#386b9e" opacity=".75"/>
-<polygon points="101,153 108,149 114,153 108,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-01-31: level 0</title>
-<polygon points="94,168 101,164 101,166 94,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="101,172 107,168 107,170 101,174" fill="#386b9e" opacity=".75"/>
-<polygon points="94,168 101,164 107,168 101,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-01: level 0</title>
-<polygon points="150,78 157,74 157,76 150,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="157,82 163,78 163,80 157,84" fill="#386b9e" opacity=".75"/>
-<polygon points="150,78 157,74 163,78 157,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="150" y="197" font-family="system-ui,sans-serif" font-size="10">Feb</text>
-<g><title>2026-02-02: level 0</title>
-<polygon points="143,93 150,89 150,91 143,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="150,97 156,93 156,95 150,99" fill="#386b9e" opacity=".75"/>
-<polygon points="143,93 150,89 156,93 150,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-03: level 0</title>
-<polygon points="136,108 143,104 143,106 136,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="143,112 149,108 149,110 143,114" fill="#386b9e" opacity=".75"/>
-<polygon points="136,108 143,104 149,108 143,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-04: level 0</title>
-<polygon points="129,123 136,119 136,121 129,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="136,127 142,123 142,125 136,129" fill="#386b9e" opacity=".75"/>
-<polygon points="129,123 136,119 142,123 136,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-05: level 0</title>
-<polygon points="122,138 129,134 129,136 122,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="129,142 135,138 135,140 129,144" fill="#386b9e" opacity=".75"/>
-<polygon points="122,138 129,134 135,138 129,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-06: level 0</title>
-<polygon points="115,153 122,149 122,151 115,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="122,157 128,153 128,155 122,159" fill="#386b9e" opacity=".75"/>
-<polygon points="115,153 122,149 128,153 122,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-07: level 0</title>
-<polygon points="108,168 115,164 115,166 108,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="115,172 121,168 121,170 115,174" fill="#386b9e" opacity=".75"/>
-<polygon points="108,168 115,164 121,168 115,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-08: level 0</title>
-<polygon points="164,78 171,74 171,76 164,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="171,82 177,78 177,80 171,84" fill="#386b9e" opacity=".75"/>
-<polygon points="164,78 171,74 177,78 171,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-09: level 0</title>
-<polygon points="157,93 164,89 164,91 157,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="164,97 170,93 170,95 164,99" fill="#386b9e" opacity=".75"/>
-<polygon points="157,93 164,89 170,93 164,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-10: level 0</title>
-<polygon points="150,108 157,104 157,106 150,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="157,112 163,108 163,110 157,114" fill="#386b9e" opacity=".75"/>
-<polygon points="150,108 157,104 163,108 157,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-11: level 0</title>
-<polygon points="143,123 150,119 150,121 143,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="150,127 156,123 156,125 150,129" fill="#386b9e" opacity=".75"/>
-<polygon points="143,123 150,119 156,123 150,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-12: level 0</title>
-<polygon points="136,138 143,134 143,136 136,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="143,142 149,138 149,140 143,144" fill="#386b9e" opacity=".75"/>
-<polygon points="136,138 143,134 149,138 143,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-13: level 0</title>
-<polygon points="129,153 136,149 136,151 129,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="136,157 142,153 142,155 136,159" fill="#386b9e" opacity=".75"/>
-<polygon points="129,153 136,149 142,153 136,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-14: level 0</title>
-<polygon points="122,168 129,164 129,166 122,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="129,172 135,168 135,170 129,174" fill="#386b9e" opacity=".75"/>
-<polygon points="122,168 129,164 135,168 129,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-15: level 0</title>
-<polygon points="178,78 185,74 185,76 178,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="185,82 191,78 191,80 185,84" fill="#386b9e" opacity=".75"/>
-<polygon points="178,78 185,74 191,78 185,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-16: level 0</title>
-<polygon points="171,93 178,89 178,91 171,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="178,97 184,93 184,95 178,99" fill="#386b9e" opacity=".75"/>
-<polygon points="171,93 178,89 184,93 178,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-17: level 0</title>
-<polygon points="164,108 171,104 171,106 164,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="171,112 177,108 177,110 171,114" fill="#386b9e" opacity=".75"/>
-<polygon points="164,108 171,104 177,108 171,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-18: level 0</title>
-<polygon points="157,123 164,119 164,121 157,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="164,127 170,123 170,125 164,129" fill="#386b9e" opacity=".75"/>
-<polygon points="157,123 164,119 170,123 164,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-19: level 0</title>
-<polygon points="150,138 157,134 157,136 150,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="157,142 163,138 163,140 157,144" fill="#386b9e" opacity=".75"/>
-<polygon points="150,138 157,134 163,138 157,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-20: level 0</title>
-<polygon points="143,153 150,149 150,151 143,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="150,157 156,153 156,155 150,159" fill="#386b9e" opacity=".75"/>
-<polygon points="143,153 150,149 156,153 150,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-21: level 0</title>
-<polygon points="136,168 143,164 143,166 136,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="143,172 149,168 149,170 143,174" fill="#386b9e" opacity=".75"/>
-<polygon points="136,168 143,164 149,168 143,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-22: level 0</title>
-<polygon points="192,78 199,74 199,76 192,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="199,82 205,78 205,80 199,84" fill="#386b9e" opacity=".75"/>
-<polygon points="192,78 199,74 205,78 199,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-23: level 0</title>
-<polygon points="185,93 192,89 192,91 185,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="192,97 198,93 198,95 192,99" fill="#386b9e" opacity=".75"/>
-<polygon points="185,93 192,89 198,93 192,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-24: level 0</title>
-<polygon points="178,108 185,104 185,106 178,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="185,112 191,108 191,110 185,114" fill="#386b9e" opacity=".75"/>
-<polygon points="178,108 185,104 191,108 185,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-25: level 0</title>
-<polygon points="171,123 178,119 178,121 171,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="178,127 184,123 184,125 178,129" fill="#386b9e" opacity=".75"/>
-<polygon points="171,123 178,119 184,123 178,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-26: level 0</title>
-<polygon points="164,138 171,134 171,136 164,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="171,142 177,138 177,140 171,144" fill="#386b9e" opacity=".75"/>
-<polygon points="164,138 171,134 177,138 171,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-02-27: level 1</title>
-<polygon points="157,144 164,140 164,151 157,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="164,148 170,144 170,155 164,159" fill="#386b9e" opacity=".75"/>
-<polygon points="157,144 164,140 170,144 164,148" fill="#b6d6fa"/>
-</g>
-<g><title>2026-02-28: level 0</title>
-<polygon points="150,168 157,164 157,166 150,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="157,172 163,168 163,170 157,174" fill="#386b9e" opacity=".75"/>
-<polygon points="150,168 157,164 163,168 157,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-01: level 0</title>
-<polygon points="206,78 213,74 213,76 206,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="213,82 219,78 219,80 213,84" fill="#386b9e" opacity=".75"/>
-<polygon points="206,78 213,74 219,78 213,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="206" y="197" font-family="system-ui,sans-serif" font-size="10">Mar</text>
-<g><title>2026-03-02: level 0</title>
-<polygon points="199,93 206,89 206,91 199,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="206,97 212,93 212,95 206,99" fill="#386b9e" opacity=".75"/>
-<polygon points="199,93 206,89 212,93 206,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-03: level 0</title>
-<polygon points="192,108 199,104 199,106 192,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="199,112 205,108 205,110 199,114" fill="#386b9e" opacity=".75"/>
-<polygon points="192,108 199,104 205,108 199,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-04: level 0</title>
-<polygon points="185,123 192,119 192,121 185,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="192,127 198,123 198,125 192,129" fill="#386b9e" opacity=".75"/>
-<polygon points="185,123 192,119 198,123 192,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-05: level 0</title>
-<polygon points="178,138 185,134 185,136 178,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="185,142 191,138 191,140 185,144" fill="#386b9e" opacity=".75"/>
-<polygon points="178,138 185,134 191,138 185,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-06: level 0</title>
-<polygon points="171,153 178,149 178,151 171,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="178,157 184,153 184,155 178,159" fill="#386b9e" opacity=".75"/>
-<polygon points="171,153 178,149 184,153 178,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-07: level 0</title>
-<polygon points="164,168 171,164 171,166 164,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="171,172 177,168 177,170 171,174" fill="#386b9e" opacity=".75"/>
-<polygon points="164,168 171,164 177,168 171,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-08: level 0</title>
-<polygon points="220,78 227,74 227,76 220,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="227,82 233,78 233,80 227,84" fill="#386b9e" opacity=".75"/>
-<polygon points="220,78 227,74 233,78 227,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-09: level 0</title>
-<polygon points="213,93 220,89 220,91 213,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="220,97 226,93 226,95 220,99" fill="#386b9e" opacity=".75"/>
-<polygon points="213,93 220,89 226,93 220,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-10: level 0</title>
-<polygon points="206,108 213,104 213,106 206,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="213,112 219,108 219,110 213,114" fill="#386b9e" opacity=".75"/>
-<polygon points="206,108 213,104 219,108 213,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-11: level 0</title>
-<polygon points="199,123 206,119 206,121 199,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="206,127 212,123 212,125 206,129" fill="#386b9e" opacity=".75"/>
-<polygon points="199,123 206,119 212,123 206,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-12: level 0</title>
-<polygon points="192,138 199,134 199,136 192,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="199,142 205,138 205,140 199,144" fill="#386b9e" opacity=".75"/>
-<polygon points="192,138 199,134 205,138 199,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-13: level 0</title>
-<polygon points="185,153 192,149 192,151 185,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="192,157 198,153 198,155 192,159" fill="#386b9e" opacity=".75"/>
-<polygon points="185,153 192,149 198,153 192,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-14: level 0</title>
-<polygon points="178,168 185,164 185,166 178,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="185,172 191,168 191,170 185,174" fill="#386b9e" opacity=".75"/>
-<polygon points="178,168 185,164 191,168 185,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-15: level 0</title>
-<polygon points="234,78 241,74 241,76 234,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="241,82 247,78 247,80 241,84" fill="#386b9e" opacity=".75"/>
-<polygon points="234,78 241,74 247,78 241,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-16: level 0</title>
-<polygon points="227,93 234,89 234,91 227,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="234,97 240,93 240,95 234,99" fill="#386b9e" opacity=".75"/>
-<polygon points="227,93 234,89 240,93 234,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-17: level 0</title>
-<polygon points="220,108 227,104 227,106 220,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="227,112 233,108 233,110 227,114" fill="#386b9e" opacity=".75"/>
-<polygon points="220,108 227,104 233,108 227,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-18: level 0</title>
-<polygon points="213,123 220,119 220,121 213,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="220,127 226,123 226,125 220,129" fill="#386b9e" opacity=".75"/>
-<polygon points="213,123 220,119 226,123 220,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-19: level 0</title>
-<polygon points="206,138 213,134 213,136 206,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="213,142 219,138 219,140 213,144" fill="#386b9e" opacity=".75"/>
-<polygon points="206,138 213,134 219,138 213,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-20: level 0</title>
-<polygon points="199,153 206,149 206,151 199,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="206,157 212,153 212,155 206,159" fill="#386b9e" opacity=".75"/>
-<polygon points="199,153 206,149 212,153 206,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-21: level 0</title>
-<polygon points="192,168 199,164 199,166 192,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="199,172 205,168 205,170 199,174" fill="#386b9e" opacity=".75"/>
-<polygon points="192,168 199,164 205,168 199,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-22: level 0</title>
-<polygon points="248,78 255,74 255,76 248,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="255,82 261,78 261,80 255,84" fill="#386b9e" opacity=".75"/>
-<polygon points="248,78 255,74 261,78 255,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-23: level 0</title>
-<polygon points="241,93 248,89 248,91 241,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="248,97 254,93 254,95 248,99" fill="#386b9e" opacity=".75"/>
-<polygon points="241,93 248,89 254,93 248,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-24: level 0</title>
-<polygon points="234,108 241,104 241,106 234,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="241,112 247,108 247,110 241,114" fill="#386b9e" opacity=".75"/>
-<polygon points="234,108 241,104 247,108 241,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-25: level 0</title>
-<polygon points="227,123 234,119 234,121 227,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="234,127 240,123 240,125 234,129" fill="#386b9e" opacity=".75"/>
-<polygon points="227,123 234,119 240,123 234,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-26: level 0</title>
-<polygon points="220,138 227,134 227,136 220,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="227,142 233,138 233,140 227,144" fill="#386b9e" opacity=".75"/>
-<polygon points="220,138 227,134 233,138 227,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-27: level 0</title>
-<polygon points="213,153 220,149 220,151 213,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="220,157 226,153 226,155 220,159" fill="#386b9e" opacity=".75"/>
-<polygon points="213,153 220,149 226,153 220,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-28: level 0</title>
-<polygon points="206,168 213,164 213,166 206,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="213,172 219,168 219,170 213,174" fill="#386b9e" opacity=".75"/>
-<polygon points="206,168 213,164 219,168 213,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-29: level 0</title>
-<polygon points="262,78 269,74 269,76 262,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="269,82 275,78 275,80 269,84" fill="#386b9e" opacity=".75"/>
-<polygon points="262,78 269,74 275,78 269,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-30: level 0</title>
-<polygon points="255,93 262,89 262,91 255,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="262,97 268,93 268,95 262,99" fill="#386b9e" opacity=".75"/>
-<polygon points="255,93 262,89 268,93 262,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-03-31: level 0</title>
-<polygon points="248,108 255,104 255,106 248,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="255,112 261,108 261,110 255,114" fill="#386b9e" opacity=".75"/>
-<polygon points="248,108 255,104 261,108 255,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-01: level 0</title>
-<polygon points="241,123 248,119 248,121 241,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="248,127 254,123 254,125 248,129" fill="#386b9e" opacity=".75"/>
-<polygon points="241,123 248,119 254,123 248,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-02: level 0</title>
-<polygon points="234,138 241,134 241,136 234,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="241,142 247,138 247,140 241,144" fill="#386b9e" opacity=".75"/>
-<polygon points="234,138 241,134 247,138 241,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-03: level 0</title>
-<polygon points="227,153 234,149 234,151 227,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="234,157 240,153 240,155 234,159" fill="#386b9e" opacity=".75"/>
-<polygon points="227,153 234,149 240,153 234,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-04: level 0</title>
-<polygon points="220,168 227,164 227,166 220,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="227,172 233,168 233,170 227,174" fill="#386b9e" opacity=".75"/>
-<polygon points="220,168 227,164 233,168 227,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-05: level 0</title>
-<polygon points="276,78 283,74 283,76 276,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="283,82 289,78 289,80 283,84" fill="#386b9e" opacity=".75"/>
-<polygon points="276,78 283,74 289,78 283,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="276" y="197" font-family="system-ui,sans-serif" font-size="10">Apr</text>
-<g><title>2026-04-06: level 0</title>
-<polygon points="269,93 276,89 276,91 269,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="276,97 282,93 282,95 276,99" fill="#386b9e" opacity=".75"/>
-<polygon points="269,93 276,89 282,93 276,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-07: level 0</title>
-<polygon points="262,108 269,104 269,106 262,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="269,112 275,108 275,110 269,114" fill="#386b9e" opacity=".75"/>
-<polygon points="262,108 269,104 275,108 269,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-08: level 0</title>
-<polygon points="255,123 262,119 262,121 255,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="262,127 268,123 268,125 262,129" fill="#386b9e" opacity=".75"/>
-<polygon points="255,123 262,119 268,123 262,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-09: level 0</title>
-<polygon points="248,138 255,134 255,136 248,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="255,142 261,138 261,140 255,144" fill="#386b9e" opacity=".75"/>
-<polygon points="248,138 255,134 261,138 255,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-10: level 0</title>
-<polygon points="241,153 248,149 248,151 241,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="248,157 254,153 254,155 248,159" fill="#386b9e" opacity=".75"/>
-<polygon points="241,153 248,149 254,153 248,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-11: level 0</title>
-<polygon points="234,168 241,164 241,166 234,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="241,172 247,168 247,170 241,174" fill="#386b9e" opacity=".75"/>
-<polygon points="234,168 241,164 247,168 241,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-12: level 0</title>
-<polygon points="290,78 297,74 297,76 290,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="297,82 303,78 303,80 297,84" fill="#386b9e" opacity=".75"/>
-<polygon points="290,78 297,74 303,78 297,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-13: level 0</title>
-<polygon points="283,93 290,89 290,91 283,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="290,97 296,93 296,95 290,99" fill="#386b9e" opacity=".75"/>
-<polygon points="283,93 290,89 296,93 290,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-14: level 0</title>
-<polygon points="276,108 283,104 283,106 276,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="283,112 289,108 289,110 283,114" fill="#386b9e" opacity=".75"/>
-<polygon points="276,108 283,104 289,108 283,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-15: level 0</title>
-<polygon points="269,123 276,119 276,121 269,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="276,127 282,123 282,125 276,129" fill="#386b9e" opacity=".75"/>
-<polygon points="269,123 276,119 282,123 276,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-16: level 0</title>
-<polygon points="262,138 269,134 269,136 262,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="269,142 275,138 275,140 269,144" fill="#386b9e" opacity=".75"/>
-<polygon points="262,138 269,134 275,138 269,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-17: level 0</title>
-<polygon points="255,153 262,149 262,151 255,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="262,157 268,153 268,155 262,159" fill="#386b9e" opacity=".75"/>
-<polygon points="255,153 262,149 268,153 262,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-18: level 0</title>
-<polygon points="248,168 255,164 255,166 248,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="255,172 261,168 261,170 255,174" fill="#386b9e" opacity=".75"/>
-<polygon points="248,168 255,164 261,168 255,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-19: level 0</title>
-<polygon points="304,78 311,74 311,76 304,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="311,82 317,78 317,80 311,84" fill="#386b9e" opacity=".75"/>
-<polygon points="304,78 311,74 317,78 311,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-20: level 0</title>
-<polygon points="297,93 304,89 304,91 297,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="304,97 310,93 310,95 304,99" fill="#386b9e" opacity=".75"/>
-<polygon points="297,93 304,89 310,93 304,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-21: level 0</title>
-<polygon points="290,108 297,104 297,106 290,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="297,112 303,108 303,110 297,114" fill="#386b9e" opacity=".75"/>
-<polygon points="290,108 297,104 303,108 297,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-22: level 0</title>
-<polygon points="283,123 290,119 290,121 283,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="290,127 296,123 296,125 290,129" fill="#386b9e" opacity=".75"/>
-<polygon points="283,123 290,119 296,123 290,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-23: level 0</title>
-<polygon points="276,138 283,134 283,136 276,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="283,142 289,138 289,140 283,144" fill="#386b9e" opacity=".75"/>
-<polygon points="276,138 283,134 289,138 283,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-24: level 0</title>
-<polygon points="269,153 276,149 276,151 269,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="276,157 282,153 282,155 276,159" fill="#386b9e" opacity=".75"/>
-<polygon points="269,153 276,149 282,153 276,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-25: level 0</title>
-<polygon points="262,168 269,164 269,166 262,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="269,172 275,168 275,170 269,174" fill="#386b9e" opacity=".75"/>
-<polygon points="262,168 269,164 275,168 269,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-26: level 0</title>
-<polygon points="318,78 325,74 325,76 318,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="325,82 331,78 331,80 325,84" fill="#386b9e" opacity=".75"/>
-<polygon points="318,78 325,74 331,78 325,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-27: level 0</title>
-<polygon points="311,93 318,89 318,91 311,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="318,97 324,93 324,95 318,99" fill="#386b9e" opacity=".75"/>
-<polygon points="311,93 318,89 324,93 318,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-28: level 0</title>
-<polygon points="304,108 311,104 311,106 304,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="311,112 317,108 317,110 311,114" fill="#386b9e" opacity=".75"/>
-<polygon points="304,108 311,104 317,108 311,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-29: level 0</title>
-<polygon points="297,123 304,119 304,121 297,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="304,127 310,123 310,125 304,129" fill="#386b9e" opacity=".75"/>
-<polygon points="297,123 304,119 310,123 304,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-04-30: level 0</title>
-<polygon points="290,138 297,134 297,136 290,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="297,142 303,138 303,140 297,144" fill="#386b9e" opacity=".75"/>
-<polygon points="290,138 297,134 303,138 297,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-01: level 0</title>
-<polygon points="283,153 290,149 290,151 283,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="290,157 296,153 296,155 290,159" fill="#386b9e" opacity=".75"/>
-<polygon points="283,153 290,149 296,153 290,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-02: level 0</title>
-<polygon points="276,168 283,164 283,166 276,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="283,172 289,168 289,170 283,174" fill="#386b9e" opacity=".75"/>
-<polygon points="276,168 283,164 289,168 283,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-03: level 0</title>
-<polygon points="332,78 339,74 339,76 332,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="339,82 345,78 345,80 339,84" fill="#386b9e" opacity=".75"/>
-<polygon points="332,78 339,74 345,78 339,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="332" y="197" font-family="system-ui,sans-serif" font-size="10">May</text>
-<g><title>2026-05-04: level 0</title>
-<polygon points="325,93 332,89 332,91 325,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="332,97 338,93 338,95 332,99" fill="#386b9e" opacity=".75"/>
-<polygon points="325,93 332,89 338,93 332,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-05: level 0</title>
-<polygon points="318,108 325,104 325,106 318,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="325,112 331,108 331,110 325,114" fill="#386b9e" opacity=".75"/>
-<polygon points="318,108 325,104 331,108 325,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-06: level 0</title>
-<polygon points="311,123 318,119 318,121 311,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="318,127 324,123 324,125 318,129" fill="#386b9e" opacity=".75"/>
-<polygon points="311,123 318,119 324,123 318,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-07: level 0</title>
-<polygon points="304,138 311,134 311,136 304,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="311,142 317,138 317,140 311,144" fill="#386b9e" opacity=".75"/>
-<polygon points="304,138 311,134 317,138 311,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-08: level 0</title>
-<polygon points="297,153 304,149 304,151 297,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="304,157 310,153 310,155 304,159" fill="#386b9e" opacity=".75"/>
-<polygon points="297,153 304,149 310,153 304,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-09: level 0</title>
-<polygon points="290,168 297,164 297,166 290,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="297,172 303,168 303,170 297,174" fill="#386b9e" opacity=".75"/>
-<polygon points="290,168 297,164 303,168 297,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-10: level 0</title>
-<polygon points="346,78 353,74 353,76 346,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="353,82 359,78 359,80 353,84" fill="#386b9e" opacity=".75"/>
-<polygon points="346,78 353,74 359,78 353,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-11: level 0</title>
-<polygon points="339,93 346,89 346,91 339,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="346,97 352,93 352,95 346,99" fill="#386b9e" opacity=".75"/>
-<polygon points="339,93 346,89 352,93 346,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-12: level 0</title>
-<polygon points="332,108 339,104 339,106 332,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="339,112 345,108 345,110 339,114" fill="#386b9e" opacity=".75"/>
-<polygon points="332,108 339,104 345,108 339,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-13: level 0</title>
-<polygon points="325,123 332,119 332,121 325,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="332,127 338,123 338,125 332,129" fill="#386b9e" opacity=".75"/>
-<polygon points="325,123 332,119 338,123 332,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-14: level 0</title>
-<polygon points="318,138 325,134 325,136 318,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="325,142 331,138 331,140 325,144" fill="#386b9e" opacity=".75"/>
-<polygon points="318,138 325,134 331,138 325,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-15: level 0</title>
-<polygon points="311,153 318,149 318,151 311,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="318,157 324,153 324,155 318,159" fill="#386b9e" opacity=".75"/>
-<polygon points="311,153 318,149 324,153 318,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-16: level 0</title>
-<polygon points="304,168 311,164 311,166 304,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="311,172 317,168 317,170 311,174" fill="#386b9e" opacity=".75"/>
-<polygon points="304,168 311,164 317,168 311,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-17: level 0</title>
-<polygon points="360,78 367,74 367,76 360,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="367,82 373,78 373,80 367,84" fill="#386b9e" opacity=".75"/>
-<polygon points="360,78 367,74 373,78 367,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-18: level 0</title>
-<polygon points="353,93 360,89 360,91 353,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="360,97 366,93 366,95 360,99" fill="#386b9e" opacity=".75"/>
-<polygon points="353,93 360,89 366,93 360,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-19: level 0</title>
-<polygon points="346,108 353,104 353,106 346,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="353,112 359,108 359,110 353,114" fill="#386b9e" opacity=".75"/>
-<polygon points="346,108 353,104 359,108 353,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-20: level 0</title>
-<polygon points="339,123 346,119 346,121 339,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="346,127 352,123 352,125 346,129" fill="#386b9e" opacity=".75"/>
-<polygon points="339,123 346,119 352,123 346,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-21: level 0</title>
-<polygon points="332,138 339,134 339,136 332,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="339,142 345,138 345,140 339,144" fill="#386b9e" opacity=".75"/>
-<polygon points="332,138 339,134 345,138 339,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-22: level 0</title>
-<polygon points="325,153 332,149 332,151 325,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="332,157 338,153 338,155 332,159" fill="#386b9e" opacity=".75"/>
-<polygon points="325,153 332,149 338,153 332,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-23: level 0</title>
-<polygon points="318,168 325,164 325,166 318,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="325,172 331,168 331,170 325,174" fill="#386b9e" opacity=".75"/>
-<polygon points="318,168 325,164 331,168 325,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-24: level 0</title>
-<polygon points="374,78 381,74 381,76 374,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="381,82 387,78 387,80 381,84" fill="#386b9e" opacity=".75"/>
-<polygon points="374,78 381,74 387,78 381,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-25: level 0</title>
-<polygon points="367,93 374,89 374,91 367,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="374,97 380,93 380,95 374,99" fill="#386b9e" opacity=".75"/>
-<polygon points="367,93 374,89 380,93 374,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-26: level 0</title>
-<polygon points="360,108 367,104 367,106 360,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="367,112 373,108 373,110 367,114" fill="#386b9e" opacity=".75"/>
-<polygon points="360,108 367,104 373,108 367,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-27: level 0</title>
-<polygon points="353,123 360,119 360,121 353,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="360,127 366,123 366,125 360,129" fill="#386b9e" opacity=".75"/>
-<polygon points="353,123 360,119 366,123 360,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-28: level 0</title>
-<polygon points="346,138 353,134 353,136 346,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="353,142 359,138 359,140 353,144" fill="#386b9e" opacity=".75"/>
-<polygon points="346,138 353,134 359,138 353,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-29: level 0</title>
-<polygon points="339,153 346,149 346,151 339,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="346,157 352,153 352,155 346,159" fill="#386b9e" opacity=".75"/>
-<polygon points="339,153 346,149 352,153 346,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-30: level 0</title>
-<polygon points="332,168 339,164 339,166 332,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="339,172 345,168 345,170 339,174" fill="#386b9e" opacity=".75"/>
-<polygon points="332,168 339,164 345,168 339,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-05-31: level 0</title>
-<polygon points="388,78 395,74 395,76 388,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="395,82 401,78 401,80 395,84" fill="#386b9e" opacity=".75"/>
-<polygon points="388,78 395,74 401,78 395,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-01: level 0</title>
-<polygon points="381,93 388,89 388,91 381,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="388,97 394,93 394,95 388,99" fill="#386b9e" opacity=".75"/>
-<polygon points="381,93 388,89 394,93 388,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-02: level 0</title>
-<polygon points="374,108 381,104 381,106 374,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="381,112 387,108 387,110 381,114" fill="#386b9e" opacity=".75"/>
-<polygon points="374,108 381,104 387,108 381,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-03: level 0</title>
-<polygon points="367,123 374,119 374,121 367,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="374,127 380,123 380,125 374,129" fill="#386b9e" opacity=".75"/>
-<polygon points="367,123 374,119 380,123 374,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-04: level 0</title>
-<polygon points="360,138 367,134 367,136 360,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="367,142 373,138 373,140 367,144" fill="#386b9e" opacity=".75"/>
-<polygon points="360,138 367,134 373,138 367,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-05: level 0</title>
-<polygon points="353,153 360,149 360,151 353,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="360,157 366,153 366,155 360,159" fill="#386b9e" opacity=".75"/>
-<polygon points="353,153 360,149 366,153 360,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-06: level 0</title>
-<polygon points="346,168 353,164 353,166 346,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="353,172 359,168 359,170 353,174" fill="#386b9e" opacity=".75"/>
-<polygon points="346,168 353,164 359,168 353,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-07: level 0</title>
-<polygon points="402,78 409,74 409,76 402,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="409,82 415,78 415,80 409,84" fill="#386b9e" opacity=".75"/>
-<polygon points="402,78 409,74 415,78 409,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="402" y="197" font-family="system-ui,sans-serif" font-size="10">Jun</text>
-<g><title>2026-06-08: level 0</title>
-<polygon points="395,93 402,89 402,91 395,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="402,97 408,93 408,95 402,99" fill="#386b9e" opacity=".75"/>
-<polygon points="395,93 402,89 408,93 402,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-09: level 0</title>
-<polygon points="388,108 395,104 395,106 388,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="395,112 401,108 401,110 395,114" fill="#386b9e" opacity=".75"/>
-<polygon points="388,108 395,104 401,108 395,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-10: level 0</title>
-<polygon points="381,123 388,119 388,121 381,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="388,127 394,123 394,125 388,129" fill="#386b9e" opacity=".75"/>
-<polygon points="381,123 388,119 394,123 388,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-11: level 0</title>
-<polygon points="374,138 381,134 381,136 374,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="381,142 387,138 387,140 381,144" fill="#386b9e" opacity=".75"/>
-<polygon points="374,138 381,134 387,138 381,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-12: level 0</title>
-<polygon points="367,153 374,149 374,151 367,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="374,157 380,153 380,155 374,159" fill="#386b9e" opacity=".75"/>
-<polygon points="367,153 374,149 380,153 374,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-13: level 0</title>
-<polygon points="360,168 367,164 367,166 360,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="367,172 373,168 373,170 367,174" fill="#386b9e" opacity=".75"/>
-<polygon points="360,168 367,164 373,168 367,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-14: level 0</title>
-<polygon points="416,78 423,74 423,76 416,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="423,82 429,78 429,80 423,84" fill="#386b9e" opacity=".75"/>
-<polygon points="416,78 423,74 429,78 423,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-15: level 0</title>
-<polygon points="409,93 416,89 416,91 409,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="416,97 422,93 422,95 416,99" fill="#386b9e" opacity=".75"/>
-<polygon points="409,93 416,89 422,93 416,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-16: level 0</title>
-<polygon points="402,108 409,104 409,106 402,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="409,112 415,108 415,110 409,114" fill="#386b9e" opacity=".75"/>
-<polygon points="402,108 409,104 415,108 409,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-17: level 0</title>
-<polygon points="395,123 402,119 402,121 395,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="402,127 408,123 408,125 402,129" fill="#386b9e" opacity=".75"/>
-<polygon points="395,123 402,119 408,123 402,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-18: level 0</title>
-<polygon points="388,138 395,134 395,136 388,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="395,142 401,138 401,140 395,144" fill="#386b9e" opacity=".75"/>
-<polygon points="388,138 395,134 401,138 395,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-19: level 0</title>
-<polygon points="381,153 388,149 388,151 381,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="388,157 394,153 394,155 388,159" fill="#386b9e" opacity=".75"/>
-<polygon points="381,153 388,149 394,153 388,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-20: level 0</title>
-<polygon points="374,168 381,164 381,166 374,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="381,172 387,168 387,170 381,174" fill="#386b9e" opacity=".75"/>
-<polygon points="374,168 381,164 387,168 381,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-21: level 0</title>
-<polygon points="430,78 437,74 437,76 430,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="437,82 443,78 443,80 437,84" fill="#386b9e" opacity=".75"/>
-<polygon points="430,78 437,74 443,78 437,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-22: level 0</title>
-<polygon points="423,93 430,89 430,91 423,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="430,97 436,93 436,95 430,99" fill="#386b9e" opacity=".75"/>
-<polygon points="423,93 430,89 436,93 430,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-23: level 0</title>
-<polygon points="416,108 423,104 423,106 416,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="423,112 429,108 429,110 423,114" fill="#386b9e" opacity=".75"/>
-<polygon points="416,108 423,104 429,108 423,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-24: level 0</title>
-<polygon points="409,123 416,119 416,121 409,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="416,127 422,123 422,125 416,129" fill="#386b9e" opacity=".75"/>
-<polygon points="409,123 416,119 422,123 416,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-25: level 0</title>
-<polygon points="402,138 409,134 409,136 402,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="409,142 415,138 415,140 409,144" fill="#386b9e" opacity=".75"/>
-<polygon points="402,138 409,134 415,138 409,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-26: level 0</title>
-<polygon points="395,153 402,149 402,151 395,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="402,157 408,153 408,155 402,159" fill="#386b9e" opacity=".75"/>
-<polygon points="395,153 402,149 408,153 402,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-27: level 0</title>
-<polygon points="388,168 395,164 395,166 388,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="395,172 401,168 401,170 395,174" fill="#386b9e" opacity=".75"/>
-<polygon points="388,168 395,164 401,168 395,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-28: level 0</title>
-<polygon points="444,78 451,74 451,76 444,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="451,82 457,78 457,80 451,84" fill="#386b9e" opacity=".75"/>
-<polygon points="444,78 451,74 457,78 451,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-29: level 0</title>
-<polygon points="437,93 444,89 444,91 437,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="444,97 450,93 450,95 444,99" fill="#386b9e" opacity=".75"/>
-<polygon points="437,93 444,89 450,93 444,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-06-30: level 0</title>
-<polygon points="430,108 437,104 437,106 430,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="437,112 443,108 443,110 437,114" fill="#386b9e" opacity=".75"/>
-<polygon points="430,108 437,104 443,108 437,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-01: level 0</title>
-<polygon points="423,123 430,119 430,121 423,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="430,127 436,123 436,125 430,129" fill="#386b9e" opacity=".75"/>
-<polygon points="423,123 430,119 436,123 430,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-02: level 0</title>
-<polygon points="416,138 423,134 423,136 416,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="423,142 429,138 429,140 423,144" fill="#386b9e" opacity=".75"/>
-<polygon points="416,138 423,134 429,138 423,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-03: level 0</title>
-<polygon points="409,153 416,149 416,151 409,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="416,157 422,153 422,155 416,159" fill="#386b9e" opacity=".75"/>
-<polygon points="409,153 416,149 422,153 416,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-04: level 0</title>
-<polygon points="402,168 409,164 409,166 402,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="409,172 415,168 415,170 409,174" fill="#386b9e" opacity=".75"/>
-<polygon points="402,168 409,164 415,168 409,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-05: level 0</title>
-<polygon points="458,78 465,74 465,76 458,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="465,82 471,78 471,80 465,84" fill="#386b9e" opacity=".75"/>
-<polygon points="458,78 465,74 471,78 465,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="458" y="197" font-family="system-ui,sans-serif" font-size="10">Jul</text>
-<g><title>2026-07-06: level 0</title>
-<polygon points="451,93 458,89 458,91 451,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="458,97 464,93 464,95 458,99" fill="#386b9e" opacity=".75"/>
-<polygon points="451,93 458,89 464,93 458,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-07: level 0</title>
-<polygon points="444,108 451,104 451,106 444,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="451,112 457,108 457,110 451,114" fill="#386b9e" opacity=".75"/>
-<polygon points="444,108 451,104 457,108 451,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-08: level 0</title>
-<polygon points="437,123 444,119 444,121 437,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="444,127 450,123 450,125 444,129" fill="#386b9e" opacity=".75"/>
-<polygon points="437,123 444,119 450,123 444,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-09: level 0</title>
-<polygon points="430,138 437,134 437,136 430,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="437,142 443,138 443,140 437,144" fill="#386b9e" opacity=".75"/>
-<polygon points="430,138 437,134 443,138 437,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-10: level 0</title>
-<polygon points="423,153 430,149 430,151 423,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="430,157 436,153 436,155 430,159" fill="#386b9e" opacity=".75"/>
-<polygon points="423,153 430,149 436,153 430,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-11: level 0</title>
-<polygon points="416,168 423,164 423,166 416,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="423,172 429,168 429,170 423,174" fill="#386b9e" opacity=".75"/>
-<polygon points="416,168 423,164 429,168 423,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-12: level 0</title>
-<polygon points="472,78 479,74 479,76 472,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="479,82 485,78 485,80 479,84" fill="#386b9e" opacity=".75"/>
-<polygon points="472,78 479,74 485,78 479,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-13: level 0</title>
-<polygon points="465,93 472,89 472,91 465,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="472,97 478,93 478,95 472,99" fill="#386b9e" opacity=".75"/>
-<polygon points="465,93 472,89 478,93 472,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-14: level 0</title>
-<polygon points="458,108 465,104 465,106 458,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="465,112 471,108 471,110 465,114" fill="#386b9e" opacity=".75"/>
-<polygon points="458,108 465,104 471,108 465,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-15: level 0</title>
-<polygon points="451,123 458,119 458,121 451,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="458,127 464,123 464,125 458,129" fill="#386b9e" opacity=".75"/>
-<polygon points="451,123 458,119 464,123 458,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-16: level 0</title>
-<polygon points="444,138 451,134 451,136 444,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="451,142 457,138 457,140 451,144" fill="#386b9e" opacity=".75"/>
-<polygon points="444,138 451,134 457,138 451,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-17: level 0</title>
-<polygon points="437,153 444,149 444,151 437,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="444,157 450,153 450,155 444,159" fill="#386b9e" opacity=".75"/>
-<polygon points="437,153 444,149 450,153 444,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-18: level 0</title>
-<polygon points="430,168 437,164 437,166 430,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="437,172 443,168 443,170 437,174" fill="#386b9e" opacity=".75"/>
-<polygon points="430,168 437,164 443,168 437,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-19: level 0</title>
-<polygon points="486,78 493,74 493,76 486,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="493,82 499,78 499,80 493,84" fill="#386b9e" opacity=".75"/>
-<polygon points="486,78 493,74 499,78 493,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-20: level 0</title>
-<polygon points="479,93 486,89 486,91 479,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="486,97 492,93 492,95 486,99" fill="#386b9e" opacity=".75"/>
-<polygon points="479,93 486,89 492,93 486,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-21: level 0</title>
-<polygon points="472,108 479,104 479,106 472,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="479,112 485,108 485,110 479,114" fill="#386b9e" opacity=".75"/>
-<polygon points="472,108 479,104 485,108 479,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-22: level 0</title>
-<polygon points="465,123 472,119 472,121 465,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="472,127 478,123 478,125 472,129" fill="#386b9e" opacity=".75"/>
-<polygon points="465,123 472,119 478,123 472,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-23: level 0</title>
-<polygon points="458,138 465,134 465,136 458,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="465,142 471,138 471,140 465,144" fill="#386b9e" opacity=".75"/>
-<polygon points="458,138 465,134 471,138 465,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-24: level 0</title>
-<polygon points="451,153 458,149 458,151 451,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="458,157 464,153 464,155 458,159" fill="#386b9e" opacity=".75"/>
-<polygon points="451,153 458,149 464,153 458,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-25: level 0</title>
-<polygon points="444,168 451,164 451,166 444,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="451,172 457,168 457,170 451,174" fill="#386b9e" opacity=".75"/>
-<polygon points="444,168 451,164 457,168 451,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-26: level 0</title>
-<polygon points="500,78 507,74 507,76 500,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="507,82 513,78 513,80 507,84" fill="#386b9e" opacity=".75"/>
-<polygon points="500,78 507,74 513,78 507,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-27: level 0</title>
-<polygon points="493,93 500,89 500,91 493,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="500,97 506,93 506,95 500,99" fill="#386b9e" opacity=".75"/>
-<polygon points="493,93 500,89 506,93 500,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-28: level 0</title>
-<polygon points="486,108 493,104 493,106 486,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="493,112 499,108 499,110 493,114" fill="#386b9e" opacity=".75"/>
-<polygon points="486,108 493,104 499,108 493,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-29: level 0</title>
-<polygon points="479,123 486,119 486,121 479,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="486,127 492,123 492,125 486,129" fill="#386b9e" opacity=".75"/>
-<polygon points="479,123 486,119 492,123 486,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-30: level 0</title>
-<polygon points="472,138 479,134 479,136 472,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="479,142 485,138 485,140 479,144" fill="#386b9e" opacity=".75"/>
-<polygon points="472,138 479,134 485,138 479,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-07-31: level 0</title>
-<polygon points="465,153 472,149 472,151 465,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="472,157 478,153 478,155 472,159" fill="#386b9e" opacity=".75"/>
-<polygon points="465,153 472,149 478,153 472,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-01: level 0</title>
-<polygon points="458,168 465,164 465,166 458,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="465,172 471,168 471,170 465,174" fill="#386b9e" opacity=".75"/>
-<polygon points="458,168 465,164 471,168 465,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-02: level 0</title>
-<polygon points="514,78 521,74 521,76 514,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="521,82 527,78 527,80 521,84" fill="#386b9e" opacity=".75"/>
-<polygon points="514,78 521,74 527,78 521,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="514" y="197" font-family="system-ui,sans-serif" font-size="10">Aug</text>
-<g><title>2026-08-03: level 0</title>
-<polygon points="507,93 514,89 514,91 507,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="514,97 520,93 520,95 514,99" fill="#386b9e" opacity=".75"/>
-<polygon points="507,93 514,89 520,93 514,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-04: level 0</title>
-<polygon points="500,108 507,104 507,106 500,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="507,112 513,108 513,110 507,114" fill="#386b9e" opacity=".75"/>
-<polygon points="500,108 507,104 513,108 507,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-05: level 0</title>
-<polygon points="493,123 500,119 500,121 493,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="500,127 506,123 506,125 500,129" fill="#386b9e" opacity=".75"/>
-<polygon points="493,123 500,119 506,123 500,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-06: level 0</title>
-<polygon points="486,138 493,134 493,136 486,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="493,142 499,138 499,140 493,144" fill="#386b9e" opacity=".75"/>
-<polygon points="486,138 493,134 499,138 493,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-07: level 0</title>
-<polygon points="479,153 486,149 486,151 479,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="486,157 492,153 492,155 486,159" fill="#386b9e" opacity=".75"/>
-<polygon points="479,153 486,149 492,153 486,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-08: level 0</title>
-<polygon points="472,168 479,164 479,166 472,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="479,172 485,168 485,170 479,174" fill="#386b9e" opacity=".75"/>
-<polygon points="472,168 479,164 485,168 479,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-09: level 0</title>
-<polygon points="528,78 535,74 535,76 528,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="535,82 541,78 541,80 535,84" fill="#386b9e" opacity=".75"/>
-<polygon points="528,78 535,74 541,78 535,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-10: level 0</title>
-<polygon points="521,93 528,89 528,91 521,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="528,97 534,93 534,95 528,99" fill="#386b9e" opacity=".75"/>
-<polygon points="521,93 528,89 534,93 528,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-11: level 0</title>
-<polygon points="514,108 521,104 521,106 514,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="521,112 527,108 527,110 521,114" fill="#386b9e" opacity=".75"/>
-<polygon points="514,108 521,104 527,108 521,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-12: level 0</title>
-<polygon points="507,123 514,119 514,121 507,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="514,127 520,123 520,125 514,129" fill="#386b9e" opacity=".75"/>
-<polygon points="507,123 514,119 520,123 514,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-13: level 0</title>
-<polygon points="500,138 507,134 507,136 500,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="507,142 513,138 513,140 507,144" fill="#386b9e" opacity=".75"/>
-<polygon points="500,138 507,134 513,138 507,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-14: level 0</title>
-<polygon points="493,153 500,149 500,151 493,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="500,157 506,153 506,155 500,159" fill="#386b9e" opacity=".75"/>
-<polygon points="493,153 500,149 506,153 500,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-15: level 0</title>
-<polygon points="486,168 493,164 493,166 486,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="493,172 499,168 499,170 493,174" fill="#386b9e" opacity=".75"/>
-<polygon points="486,168 493,164 499,168 493,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-16: level 0</title>
-<polygon points="542,78 549,74 549,76 542,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="549,82 555,78 555,80 549,84" fill="#386b9e" opacity=".75"/>
-<polygon points="542,78 549,74 555,78 549,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-17: level 0</title>
-<polygon points="535,93 542,89 542,91 535,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="542,97 548,93 548,95 542,99" fill="#386b9e" opacity=".75"/>
-<polygon points="535,93 542,89 548,93 542,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-18: level 0</title>
-<polygon points="528,108 535,104 535,106 528,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="535,112 541,108 541,110 535,114" fill="#386b9e" opacity=".75"/>
-<polygon points="528,108 535,104 541,108 535,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-19: level 0</title>
-<polygon points="521,123 528,119 528,121 521,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="528,127 534,123 534,125 528,129" fill="#386b9e" opacity=".75"/>
-<polygon points="521,123 528,119 534,123 528,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-20: level 0</title>
-<polygon points="514,138 521,134 521,136 514,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="521,142 527,138 527,140 521,144" fill="#386b9e" opacity=".75"/>
-<polygon points="514,138 521,134 527,138 521,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-21: level 0</title>
-<polygon points="507,153 514,149 514,151 507,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="514,157 520,153 520,155 514,159" fill="#386b9e" opacity=".75"/>
-<polygon points="507,153 514,149 520,153 514,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-22: level 0</title>
-<polygon points="500,168 507,164 507,166 500,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="507,172 513,168 513,170 507,174" fill="#386b9e" opacity=".75"/>
-<polygon points="500,168 507,164 513,168 507,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-23: level 0</title>
-<polygon points="556,78 563,74 563,76 556,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="563,82 569,78 569,80 563,84" fill="#386b9e" opacity=".75"/>
-<polygon points="556,78 563,74 569,78 563,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-24: level 0</title>
-<polygon points="549,93 556,89 556,91 549,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="556,97 562,93 562,95 556,99" fill="#386b9e" opacity=".75"/>
-<polygon points="549,93 556,89 562,93 556,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-25: level 0</title>
-<polygon points="542,108 549,104 549,106 542,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="549,112 555,108 555,110 549,114" fill="#386b9e" opacity=".75"/>
-<polygon points="542,108 549,104 555,108 549,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-26: level 0</title>
-<polygon points="535,123 542,119 542,121 535,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="542,127 548,123 548,125 542,129" fill="#386b9e" opacity=".75"/>
-<polygon points="535,123 542,119 548,123 542,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-27: level 0</title>
-<polygon points="528,138 535,134 535,136 528,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="535,142 541,138 541,140 535,144" fill="#386b9e" opacity=".75"/>
-<polygon points="528,138 535,134 541,138 535,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-28: level 0</title>
-<polygon points="521,153 528,149 528,151 521,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="528,157 534,153 534,155 528,159" fill="#386b9e" opacity=".75"/>
-<polygon points="521,153 528,149 534,153 528,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-29: level 0</title>
-<polygon points="514,168 521,164 521,166 514,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="521,172 527,168 527,170 521,174" fill="#386b9e" opacity=".75"/>
-<polygon points="514,168 521,164 527,168 521,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-30: level 0</title>
-<polygon points="570,78 577,74 577,76 570,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="577,82 583,78 583,80 577,84" fill="#386b9e" opacity=".75"/>
-<polygon points="570,78 577,74 583,78 577,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-08-31: level 0</title>
-<polygon points="563,93 570,89 570,91 563,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="570,97 576,93 576,95 570,99" fill="#386b9e" opacity=".75"/>
-<polygon points="563,93 570,89 576,93 570,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-01: level 0</title>
-<polygon points="556,108 563,104 563,106 556,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="563,112 569,108 569,110 563,114" fill="#386b9e" opacity=".75"/>
-<polygon points="556,108 563,104 569,108 563,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-02: level 1</title>
-<polygon points="549,114 556,110 556,121 549,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="556,118 562,114 562,125 556,129" fill="#386b9e" opacity=".75"/>
-<polygon points="549,114 556,110 562,114 556,118" fill="#b6d6fa"/>
-</g>
-<g><title>2026-09-03: level 0</title>
-<polygon points="542,138 549,134 549,136 542,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="549,142 555,138 555,140 549,144" fill="#386b9e" opacity=".75"/>
-<polygon points="542,138 549,134 555,138 549,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-04: level 0</title>
-<polygon points="535,153 542,149 542,151 535,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="542,157 548,153 548,155 542,159" fill="#386b9e" opacity=".75"/>
-<polygon points="535,153 542,149 548,153 542,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-05: level 0</title>
-<polygon points="528,168 535,164 535,166 528,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="535,172 541,168 541,170 535,174" fill="#386b9e" opacity=".75"/>
-<polygon points="528,168 535,164 541,168 535,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-06: level 0</title>
-<polygon points="584,78 591,74 591,76 584,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="591,82 597,78 597,80 591,84" fill="#386b9e" opacity=".75"/>
-<polygon points="584,78 591,74 597,78 591,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="584" y="197" font-family="system-ui,sans-serif" font-size="10">Sep</text>
-<g><title>2026-09-07: level 0</title>
-<polygon points="577,93 584,89 584,91 577,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="584,97 590,93 590,95 584,99" fill="#386b9e" opacity=".75"/>
-<polygon points="577,93 584,89 590,93 584,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-08: level 0</title>
-<polygon points="570,108 577,104 577,106 570,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="577,112 583,108 583,110 577,114" fill="#386b9e" opacity=".75"/>
-<polygon points="570,108 577,104 583,108 577,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-09: level 0</title>
-<polygon points="563,123 570,119 570,121 563,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="570,127 576,123 576,125 570,129" fill="#386b9e" opacity=".75"/>
-<polygon points="563,123 570,119 576,123 570,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-10: level 0</title>
-<polygon points="556,138 563,134 563,136 556,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="563,142 569,138 569,140 563,144" fill="#386b9e" opacity=".75"/>
-<polygon points="556,138 563,134 569,138 563,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-11: level 0</title>
-<polygon points="549,153 556,149 556,151 549,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="556,157 562,153 562,155 556,159" fill="#386b9e" opacity=".75"/>
-<polygon points="549,153 556,149 562,153 556,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-12: level 0</title>
-<polygon points="542,168 549,164 549,166 542,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="549,172 555,168 555,170 549,174" fill="#386b9e" opacity=".75"/>
-<polygon points="542,168 549,164 555,168 549,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-13: level 0</title>
-<polygon points="598,78 605,74 605,76 598,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="605,82 611,78 611,80 605,84" fill="#386b9e" opacity=".75"/>
-<polygon points="598,78 605,74 611,78 605,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-14: level 0</title>
-<polygon points="591,93 598,89 598,91 591,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="598,97 604,93 604,95 598,99" fill="#386b9e" opacity=".75"/>
-<polygon points="591,93 598,89 604,93 598,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-15: level 0</title>
-<polygon points="584,108 591,104 591,106 584,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="591,112 597,108 597,110 591,114" fill="#386b9e" opacity=".75"/>
-<polygon points="584,108 591,104 597,108 591,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-16: level 0</title>
-<polygon points="577,123 584,119 584,121 577,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="584,127 590,123 590,125 584,129" fill="#386b9e" opacity=".75"/>
-<polygon points="577,123 584,119 590,123 584,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-17: level 0</title>
-<polygon points="570,138 577,134 577,136 570,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="577,142 583,138 583,140 577,144" fill="#386b9e" opacity=".75"/>
-<polygon points="570,138 577,134 583,138 577,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-18: level 0</title>
-<polygon points="563,153 570,149 570,151 563,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="570,157 576,153 576,155 570,159" fill="#386b9e" opacity=".75"/>
-<polygon points="563,153 570,149 576,153 570,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-19: level 0</title>
-<polygon points="556,168 563,164 563,166 556,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="563,172 569,168 569,170 563,174" fill="#386b9e" opacity=".75"/>
-<polygon points="556,168 563,164 569,168 563,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-20: level 0</title>
-<polygon points="612,78 619,74 619,76 612,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="619,82 625,78 625,80 619,84" fill="#386b9e" opacity=".75"/>
-<polygon points="612,78 619,74 625,78 619,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-21: level 0</title>
-<polygon points="605,93 612,89 612,91 605,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="612,97 618,93 618,95 612,99" fill="#386b9e" opacity=".75"/>
-<polygon points="605,93 612,89 618,93 612,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-22: level 0</title>
-<polygon points="598,108 605,104 605,106 598,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="605,112 611,108 611,110 605,114" fill="#386b9e" opacity=".75"/>
-<polygon points="598,108 605,104 611,108 605,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-23: level 0</title>
-<polygon points="591,123 598,119 598,121 591,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="598,127 604,123 604,125 598,129" fill="#386b9e" opacity=".75"/>
-<polygon points="591,123 598,119 604,123 598,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-24: level 0</title>
-<polygon points="584,138 591,134 591,136 584,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="591,142 597,138 597,140 591,144" fill="#386b9e" opacity=".75"/>
-<polygon points="584,138 591,134 597,138 591,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-25: level 0</title>
-<polygon points="577,153 584,149 584,151 577,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="584,157 590,153 590,155 584,159" fill="#386b9e" opacity=".75"/>
-<polygon points="577,153 584,149 590,153 584,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-26: level 0</title>
-<polygon points="570,168 577,164 577,166 570,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="577,172 583,168 583,170 577,174" fill="#386b9e" opacity=".75"/>
-<polygon points="570,168 577,164 583,168 577,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-27: level 0</title>
-<polygon points="626,78 633,74 633,76 626,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="633,82 639,78 639,80 633,84" fill="#386b9e" opacity=".75"/>
-<polygon points="626,78 633,74 639,78 633,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-28: level 0</title>
-<polygon points="619,93 626,89 626,91 619,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="626,97 632,93 632,95 626,99" fill="#386b9e" opacity=".75"/>
-<polygon points="619,93 626,89 632,93 626,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-29: level 0</title>
-<polygon points="612,108 619,104 619,106 612,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="619,112 625,108 625,110 619,114" fill="#386b9e" opacity=".75"/>
-<polygon points="612,108 619,104 625,108 619,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-09-30: level 0</title>
-<polygon points="605,123 612,119 612,121 605,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="612,127 618,123 618,125 612,129" fill="#386b9e" opacity=".75"/>
-<polygon points="605,123 612,119 618,123 612,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-01: level 0</title>
-<polygon points="598,138 605,134 605,136 598,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="605,142 611,138 611,140 605,144" fill="#386b9e" opacity=".75"/>
-<polygon points="598,138 605,134 611,138 605,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-02: level 0</title>
-<polygon points="591,153 598,149 598,151 591,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="598,157 604,153 604,155 598,159" fill="#386b9e" opacity=".75"/>
-<polygon points="591,153 598,149 604,153 598,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-03: level 0</title>
-<polygon points="584,168 591,164 591,166 584,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="591,172 597,168 597,170 591,174" fill="#386b9e" opacity=".75"/>
-<polygon points="584,168 591,164 597,168 591,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-04: level 0</title>
-<polygon points="640,78 647,74 647,76 640,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="647,82 653,78 653,80 647,84" fill="#386b9e" opacity=".75"/>
-<polygon points="640,78 647,74 653,78 647,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="640" y="197" font-family="system-ui,sans-serif" font-size="10">Oct</text>
-<g><title>2026-10-05: level 0</title>
-<polygon points="633,93 640,89 640,91 633,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="640,97 646,93 646,95 640,99" fill="#386b9e" opacity=".75"/>
-<polygon points="633,93 640,89 646,93 640,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-06: level 0</title>
-<polygon points="626,108 633,104 633,106 626,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="633,112 639,108 639,110 633,114" fill="#386b9e" opacity=".75"/>
-<polygon points="626,108 633,104 639,108 633,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-07: level 0</title>
-<polygon points="619,123 626,119 626,121 619,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="626,127 632,123 632,125 626,129" fill="#386b9e" opacity=".75"/>
-<polygon points="619,123 626,119 632,123 626,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-08: level 0</title>
-<polygon points="612,138 619,134 619,136 612,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="619,142 625,138 625,140 619,144" fill="#386b9e" opacity=".75"/>
-<polygon points="612,138 619,134 625,138 619,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-09: level 1</title>
-<polygon points="605,144 612,140 612,151 605,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="612,148 618,144 618,155 612,159" fill="#386b9e" opacity=".75"/>
-<polygon points="605,144 612,140 618,144 612,148" fill="#b6d6fa"/>
-</g>
-<g><title>2026-10-10: level 1</title>
-<polygon points="598,159 605,155 605,166 598,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="605,163 611,159 611,170 605,174" fill="#386b9e" opacity=".75"/>
-<polygon points="598,159 605,155 611,159 605,163" fill="#b6d6fa"/>
-</g>
-<g><title>2026-10-11: level 0</title>
-<polygon points="654,78 661,74 661,76 654,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="661,82 667,78 667,80 661,84" fill="#386b9e" opacity=".75"/>
-<polygon points="654,78 661,74 667,78 661,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-12: level 0</title>
-<polygon points="647,93 654,89 654,91 647,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="654,97 660,93 660,95 654,99" fill="#386b9e" opacity=".75"/>
-<polygon points="647,93 654,89 660,93 654,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-13: level 0</title>
-<polygon points="640,108 647,104 647,106 640,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="647,112 653,108 653,110 647,114" fill="#386b9e" opacity=".75"/>
-<polygon points="640,108 647,104 653,108 647,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-14: level 0</title>
-<polygon points="633,123 640,119 640,121 633,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="640,127 646,123 646,125 640,129" fill="#386b9e" opacity=".75"/>
-<polygon points="633,123 640,119 646,123 640,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-15: level 0</title>
-<polygon points="626,138 633,134 633,136 626,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="633,142 639,138 639,140 633,144" fill="#386b9e" opacity=".75"/>
-<polygon points="626,138 633,134 639,138 633,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-16: level 0</title>
-<polygon points="619,153 626,149 626,151 619,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="626,157 632,153 632,155 626,159" fill="#386b9e" opacity=".75"/>
-<polygon points="619,153 626,149 632,153 626,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-17: level 0</title>
-<polygon points="612,168 619,164 619,166 612,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="619,172 625,168 625,170 619,174" fill="#386b9e" opacity=".75"/>
-<polygon points="612,168 619,164 625,168 619,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-18: level 0</title>
-<polygon points="668,78 675,74 675,76 668,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="675,82 681,78 681,80 675,84" fill="#386b9e" opacity=".75"/>
-<polygon points="668,78 675,74 681,78 675,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-19: level 0</title>
-<polygon points="661,93 668,89 668,91 661,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="668,97 674,93 674,95 668,99" fill="#386b9e" opacity=".75"/>
-<polygon points="661,93 668,89 674,93 668,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-20: level 0</title>
-<polygon points="654,108 661,104 661,106 654,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="661,112 667,108 667,110 661,114" fill="#386b9e" opacity=".75"/>
-<polygon points="654,108 661,104 667,108 661,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-21: level 0</title>
-<polygon points="647,123 654,119 654,121 647,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="654,127 660,123 660,125 654,129" fill="#386b9e" opacity=".75"/>
-<polygon points="647,123 654,119 660,123 654,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-22: level 0</title>
-<polygon points="640,138 647,134 647,136 640,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="647,142 653,138 653,140 647,144" fill="#386b9e" opacity=".75"/>
-<polygon points="640,138 647,134 653,138 647,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-23: level 0</title>
-<polygon points="633,153 640,149 640,151 633,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="640,157 646,153 646,155 640,159" fill="#386b9e" opacity=".75"/>
-<polygon points="633,153 640,149 646,153 640,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-24: level 0</title>
-<polygon points="626,168 633,164 633,166 626,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="633,172 639,168 639,170 633,174" fill="#386b9e" opacity=".75"/>
-<polygon points="626,168 633,164 639,168 633,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-25: level 0</title>
-<polygon points="682,78 689,74 689,76 682,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="689,82 695,78 695,80 689,84" fill="#386b9e" opacity=".75"/>
-<polygon points="682,78 689,74 695,78 689,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-26: level 0</title>
-<polygon points="675,93 682,89 682,91 675,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="682,97 688,93 688,95 682,99" fill="#386b9e" opacity=".75"/>
-<polygon points="675,93 682,89 688,93 682,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-27: level 0</title>
-<polygon points="668,108 675,104 675,106 668,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="675,112 681,108 681,110 675,114" fill="#386b9e" opacity=".75"/>
-<polygon points="668,108 675,104 681,108 675,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-28: level 0</title>
-<polygon points="661,123 668,119 668,121 661,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="668,127 674,123 674,125 668,129" fill="#386b9e" opacity=".75"/>
-<polygon points="661,123 668,119 674,123 668,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-29: level 0</title>
-<polygon points="654,138 661,134 661,136 654,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="661,142 667,138 667,140 661,144" fill="#386b9e" opacity=".75"/>
-<polygon points="654,138 661,134 667,138 661,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-30: level 0</title>
-<polygon points="647,153 654,149 654,151 647,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="654,157 660,153 660,155 654,159" fill="#386b9e" opacity=".75"/>
-<polygon points="647,153 654,149 660,153 654,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-10-31: level 0</title>
-<polygon points="640,168 647,164 647,166 640,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="647,172 653,168 653,170 647,174" fill="#386b9e" opacity=".75"/>
-<polygon points="640,168 647,164 653,168 647,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-01: level 0</title>
-<polygon points="696,78 703,74 703,76 696,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="703,82 709,78 709,80 703,84" fill="#386b9e" opacity=".75"/>
-<polygon points="696,78 703,74 709,78 703,82" fill="#dbe3ed"/>
-</g>
-<text class="label" x="696" y="197" font-family="system-ui,sans-serif" font-size="10">Nov</text>
-<g><title>2026-11-02: level 0</title>
-<polygon points="689,93 696,89 696,91 689,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="696,97 702,93 702,95 696,99" fill="#386b9e" opacity=".75"/>
-<polygon points="689,93 696,89 702,93 696,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-03: level 0</title>
-<polygon points="682,108 689,104 689,106 682,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="689,112 695,108 695,110 689,114" fill="#386b9e" opacity=".75"/>
-<polygon points="682,108 689,104 695,108 689,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-04: level 0</title>
-<polygon points="675,123 682,119 682,121 675,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="682,127 688,123 688,125 682,129" fill="#386b9e" opacity=".75"/>
-<polygon points="675,123 682,119 688,123 682,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-05: level 0</title>
-<polygon points="668,138 675,134 675,136 668,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="675,142 681,138 681,140 675,144" fill="#386b9e" opacity=".75"/>
-<polygon points="668,138 675,134 681,138 675,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-06: level 0</title>
-<polygon points="661,153 668,149 668,151 661,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="668,157 674,153 674,155 668,159" fill="#386b9e" opacity=".75"/>
-<polygon points="661,153 668,149 674,153 668,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-07: level 0</title>
-<polygon points="654,168 661,164 661,166 654,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="661,172 667,168 667,170 661,174" fill="#386b9e" opacity=".75"/>
-<polygon points="654,168 661,164 667,168 661,172" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-08: level 0</title>
-<polygon points="710,78 717,74 717,76 710,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="717,82 723,78 723,80 717,84" fill="#386b9e" opacity=".75"/>
-<polygon points="710,78 717,74 723,78 717,82" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-09: level 0</title>
-<polygon points="703,93 710,89 710,91 703,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="710,97 716,93 716,95 710,99" fill="#386b9e" opacity=".75"/>
-<polygon points="703,93 710,89 716,93 710,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-10: level 0</title>
-<polygon points="696,108 703,104 703,106 696,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="703,112 709,108 709,110 703,114" fill="#386b9e" opacity=".75"/>
-<polygon points="696,108 703,104 709,108 703,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-11: level 0</title>
-<polygon points="689,123 696,119 696,121 689,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="696,127 702,123 702,125 696,129" fill="#386b9e" opacity=".75"/>
-<polygon points="689,123 696,119 702,123 696,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-12: level 0</title>
-<polygon points="682,138 689,134 689,136 682,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="689,142 695,138 695,140 689,144" fill="#386b9e" opacity=".75"/>
-<polygon points="682,138 689,134 695,138 689,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-13: level 0</title>
-<polygon points="675,153 682,149 682,151 675,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="682,157 688,153 688,155 682,159" fill="#386b9e" opacity=".75"/>
-<polygon points="675,153 682,149 688,153 682,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-14: level 1</title>
-<polygon points="668,159 675,155 675,166 668,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="675,163 681,159 681,170 675,174" fill="#386b9e" opacity=".75"/>
-<polygon points="668,159 675,155 681,159 675,163" fill="#b6d6fa"/>
-</g>
-<g><title>2026-11-15: level 1</title>
-<polygon points="724,69 731,65 731,76 724,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="731,73 737,69 737,80 731,84" fill="#386b9e" opacity=".75"/>
-<polygon points="724,69 731,65 737,69 731,73" fill="#b6d6fa"/>
-</g>
-<g><title>2026-11-16: level 0</title>
-<polygon points="717,93 724,89 724,91 717,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="724,97 730,93 730,95 724,99" fill="#386b9e" opacity=".75"/>
-<polygon points="717,93 724,89 730,93 724,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-17: level 0</title>
-<polygon points="710,108 717,104 717,106 710,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="717,112 723,108 723,110 717,114" fill="#386b9e" opacity=".75"/>
-<polygon points="710,108 717,104 723,108 717,112" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-18: level 0</title>
-<polygon points="703,123 710,119 710,121 703,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="710,127 716,123 716,125 710,129" fill="#386b9e" opacity=".75"/>
-<polygon points="703,123 710,119 716,123 710,127" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-19: level 0</title>
-<polygon points="696,138 703,134 703,136 696,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="703,142 709,138 709,140 703,144" fill="#386b9e" opacity=".75"/>
-<polygon points="696,138 703,134 709,138 703,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-20: level 0</title>
-<polygon points="689,153 696,149 696,151 689,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="696,157 702,153 702,155 696,159" fill="#386b9e" opacity=".75"/>
-<polygon points="689,153 696,149 702,153 696,157" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-21: level 1</title>
-<polygon points="682,159 689,155 689,166 682,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="689,163 695,159 695,170 689,174" fill="#386b9e" opacity=".75"/>
-<polygon points="682,159 689,155 695,159 689,163" fill="#b6d6fa"/>
-</g>
-<g><title>2026-11-22: level 1</title>
-<polygon points="738,69 745,65 745,76 738,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="745,73 751,69 751,80 745,84" fill="#386b9e" opacity=".75"/>
-<polygon points="738,69 745,65 751,69 745,73" fill="#b6d6fa"/>
-</g>
-<g><title>2026-11-23: level 0</title>
-<polygon points="731,93 738,89 738,91 731,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="738,97 744,93 744,95 738,99" fill="#386b9e" opacity=".75"/>
-<polygon points="731,93 738,89 744,93 738,97" fill="#dbe3ed"/>
-</g>
-<g><title>2026-11-24: level 4</title>
-<polygon points="724,72 731,68 731,106 724,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="731,76 737,72 737,110 731,114" fill="#386b9e" opacity=".75"/>
-<polygon points="724,72 731,68 737,72 731,76" fill="#2263ad"/>
-</g>
-<g><title>2026-11-25: level 1</title>
-<polygon points="717,114 724,110 724,121 717,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="724,118 730,114 730,125 724,129" fill="#386b9e" opacity=".75"/>
-<polygon points="717,114 724,110 730,114 724,118" fill="#b6d6fa"/>
-</g>
-<g><title>2026-11-26: level 2</title>
-<polygon points="710,120 717,116 717,136 710,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="717,124 723,120 723,140 717,144" fill="#386b9e" opacity=".75"/>
-<polygon points="710,120 717,116 723,120 717,124" fill="#83b4eb"/>
-</g>
-<g><title>2026-11-27: level 3</title>
-<polygon points="703,126 710,122 710,151 703,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="710,130 716,126 716,155 710,159" fill="#386b9e" opacity=".75"/>
-<polygon points="703,126 710,122 716,126 710,130" fill="#4e91d3"/>
-</g>
-<g><title>2026-11-28: level 2</title>
-<polygon points="696,150 703,146 703,166 696,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="703,154 709,150 709,170 703,174" fill="#386b9e" opacity=".75"/>
-<polygon points="696,150 703,146 709,150 703,154" fill="#83b4eb"/>
-</g>
-<g><title>2026-11-29: level 2</title>
-<polygon points="752,60 759,56 759,76 752,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="759,64 765,60 765,80 759,84" fill="#386b9e" opacity=".75"/>
-<polygon points="752,60 759,56 765,60 759,64" fill="#83b4eb"/>
-</g>
-<g><title>2026-11-30: level 2</title>
-<polygon points="745,75 752,71 752,91 745,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="752,79 758,75 758,95 752,99" fill="#386b9e" opacity=".75"/>
-<polygon points="745,75 752,71 758,75 752,79" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-01: level 2</title>
-<polygon points="738,90 745,86 745,106 738,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="745,94 751,90 751,110 745,114" fill="#386b9e" opacity=".75"/>
-<polygon points="738,90 745,86 751,90 745,94" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-02: level 3</title>
-<polygon points="731,96 738,92 738,121 731,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="738,100 744,96 744,125 738,129" fill="#386b9e" opacity=".75"/>
-<polygon points="731,96 738,92 744,96 738,100" fill="#4e91d3"/>
-</g>
-<g><title>2026-12-03: level 4</title>
-<polygon points="724,102 731,98 731,136 724,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="731,106 737,102 737,140 731,144" fill="#386b9e" opacity=".75"/>
-<polygon points="724,102 731,98 737,102 731,106" fill="#2263ad"/>
-</g>
-<g><title>2026-12-04: level 2</title>
-<polygon points="717,135 724,131 724,151 717,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="724,139 730,135 730,155 724,159" fill="#386b9e" opacity=".75"/>
-<polygon points="717,135 724,131 730,135 724,139" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-05: level 3</title>
-<polygon points="710,141 717,137 717,166 710,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="717,145 723,141 723,170 717,174" fill="#386b9e" opacity=".75"/>
-<polygon points="710,141 717,137 723,141 717,145" fill="#4e91d3"/>
-</g>
-<g><title>2026-12-06: level 3</title>
-<polygon points="766,51 773,47 773,76 766,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="773,55 779,51 779,80 773,84" fill="#386b9e" opacity=".75"/>
-<polygon points="766,51 773,47 779,51 773,55" fill="#4e91d3"/>
-</g>
-<text class="label" x="766" y="197" font-family="system-ui,sans-serif" font-size="10">Dec</text>
-<g><title>2026-12-07: level 4</title>
-<polygon points="759,57 766,53 766,91 759,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="766,61 772,57 772,95 766,99" fill="#386b9e" opacity=".75"/>
-<polygon points="759,57 766,53 772,57 766,61" fill="#2263ad"/>
-</g>
-<g><title>2026-12-08: level 3</title>
-<polygon points="752,81 759,77 759,106 752,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="759,85 765,81 765,110 759,114" fill="#386b9e" opacity=".75"/>
-<polygon points="752,81 759,77 765,81 759,85" fill="#4e91d3"/>
-</g>
-<g><title>2026-12-09: level 2</title>
-<polygon points="745,105 752,101 752,121 745,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="752,109 758,105 758,125 752,129" fill="#386b9e" opacity=".75"/>
-<polygon points="745,105 752,101 758,105 752,109" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-10: level 0</title>
-<polygon points="738,138 745,134 745,136 738,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="745,142 751,138 751,140 745,144" fill="#386b9e" opacity=".75"/>
-<polygon points="738,138 745,134 751,138 745,142" fill="#dbe3ed"/>
-</g>
-<g><title>2026-12-11: level 2</title>
-<polygon points="731,135 738,131 738,151 731,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="738,139 744,135 744,155 738,159" fill="#386b9e" opacity=".75"/>
-<polygon points="731,135 738,131 744,135 738,139" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-12: level 1</title>
-<polygon points="724,159 731,155 731,166 724,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="731,163 737,159 737,170 731,174" fill="#386b9e" opacity=".75"/>
-<polygon points="724,159 731,155 737,159 731,163" fill="#b6d6fa"/>
-</g>
-<g><title>2026-12-13: level 2</title>
-<polygon points="780,60 787,56 787,76 780,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="787,64 793,60 793,80 787,84" fill="#386b9e" opacity=".75"/>
-<polygon points="780,60 787,56 793,60 787,64" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-14: level 2</title>
-<polygon points="773,75 780,71 780,91 773,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="780,79 786,75 786,95 780,99" fill="#386b9e" opacity=".75"/>
-<polygon points="773,75 780,71 786,75 780,79" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-15: level 1</title>
-<polygon points="766,99 773,95 773,106 766,110" fill="#7e9ab8" opacity=".8"/>
-<polygon points="773,103 779,99 779,110 773,114" fill="#386b9e" opacity=".75"/>
-<polygon points="766,99 773,95 779,99 773,103" fill="#b6d6fa"/>
-</g>
-<g><title>2026-12-16: level 2</title>
-<polygon points="759,105 766,101 766,121 759,125" fill="#7e9ab8" opacity=".8"/>
-<polygon points="766,109 772,105 772,125 766,129" fill="#386b9e" opacity=".75"/>
-<polygon points="759,105 766,101 772,105 766,109" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-17: level 2</title>
-<polygon points="752,120 759,116 759,136 752,140" fill="#7e9ab8" opacity=".8"/>
-<polygon points="759,124 765,120 765,140 759,144" fill="#386b9e" opacity=".75"/>
-<polygon points="752,120 759,116 765,120 759,124" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-18: level 2</title>
-<polygon points="745,135 752,131 752,151 745,155" fill="#7e9ab8" opacity=".8"/>
-<polygon points="752,139 758,135 758,155 752,159" fill="#386b9e" opacity=".75"/>
-<polygon points="745,135 752,131 758,135 752,139" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-19: level 2</title>
-<polygon points="738,150 745,146 745,166 738,170" fill="#7e9ab8" opacity=".8"/>
-<polygon points="745,154 751,150 751,170 745,174" fill="#386b9e" opacity=".75"/>
-<polygon points="738,150 745,146 751,150 745,154" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-20: level 2</title>
-<polygon points="794,60 801,56 801,76 794,80" fill="#7e9ab8" opacity=".8"/>
-<polygon points="801,64 807,60 807,80 801,84" fill="#386b9e" opacity=".75"/>
-<polygon points="794,60 801,56 807,60 801,64" fill="#83b4eb"/>
-</g>
-<g><title>2026-12-21: level 1</title>
-<polygon points="787,84 794,80 794,91 787,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="794,88 800,84 800,95 794,99" fill="#386b9e" opacity=".75"/>
-<polygon points="787,84 794,80 800,84 794,88" fill="#b6d6fa"/>
-</g>
-<text class="label" x="864" y="22" text-anchor="end" font-family="system-ui,sans-serif" font-size="11">Activity level: 0–4 (not counts)</text>
-</svg>
+<desc>Column height shows the daily GitHub activity level from 0 to 4, 22 Dec 2025 – 21 Dec 2026.</desc>
+<defs>
+<linearGradient id="paper" x2="1" y2=".35">
+<stop stop-color="#faf7ec"/><stop offset="1" stop-color="#edf1e2"/>
+</linearGradient>
+</defs>
+<rect width="880" height="248" rx="16" fill="url(#paper)"/>
+<g transform="translate(24 13)">
+<path d="M3 25Q7 14 19 4" fill="none" stroke="#36795e" stroke-width="1.5"/>
+<path d="M6 20Q-1 16 1 7Q9 11 6 20M13 11Q14 2 24 1Q22 9 13 11" fill="#286653"/>
+<path d="M8 17Q14 10 23 15Q16 21 8 17" fill="#7c9f70"/>
+<path d="M10 13Q5 7 10 1Q15 6 10 13" fill="#d98d47"/>
+</g>
+<text x="58" y="35" font-family="Georgia,serif" font-size="24" fill="#153f35">Contribution calendar</text>
+<text x="856" y="33" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#425f54">22 Dec 2025 – 21 Dec 2026</text>
+<g font-family="Arial,sans-serif" font-size="14" fill="#425f54">
+<text x="26" y="66">Daily level</text>
+<rect x="108" y="54" width="13" height="13" rx="3" fill="#dce5d4"/><text x="125" y="66">0</text>
+<rect x="146" y="54" width="13" height="13" rx="3" fill="#aac998"/><text x="163" y="66">1</text>
+<rect x="184" y="54" width="13" height="13" rx="3" fill="#6fa77a"/><text x="201" y="66">2</text>
+<rect x="222" y="54" width="13" height="13" rx="3" fill="#36795e"/><text x="239" y="66">3</text>
+<rect x="260" y="54" width="13" height="13" rx="3" fill="#134d42"/><text x="277" y="66">4</text>
+<g><title>2025-12-28: level 0</title><path fill="#c1d1bb" d="M104 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M111 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M104 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-04: level 0</title><path fill="#c1d1bb" d="M118 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M125 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M118 113l7 -4 6 4 -6 4Z"/></g>
+<text x="96" y="232" text-anchor="middle">Jan</text>
+<g><title>2026-01-11: level 0</title><path fill="#c1d1bb" d="M132 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M139 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M132 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-18: level 0</title><path fill="#c1d1bb" d="M146 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M153 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M146 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-25: level 0</title><path fill="#c1d1bb" d="M160 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M167 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M160 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-01: level 0</title><path fill="#c1d1bb" d="M174 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M181 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M174 113l7 -4 6 4 -6 4Z"/></g>
+<text x="152" y="232" text-anchor="middle">Feb</text>
+<g><title>2026-02-08: level 0</title><path fill="#c1d1bb" d="M188 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M195 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M188 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-15: level 0</title><path fill="#c1d1bb" d="M202 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M209 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M202 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-22: level 0</title><path fill="#c1d1bb" d="M216 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M223 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M216 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-01: level 0</title><path fill="#c1d1bb" d="M230 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M237 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M230 113l7 -4 6 4 -6 4Z"/></g>
+<text x="208" y="232" text-anchor="middle">Mar</text>
+<g><title>2026-03-08: level 0</title><path fill="#c1d1bb" d="M244 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M251 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M244 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-15: level 0</title><path fill="#c1d1bb" d="M258 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M265 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M258 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-22: level 0</title><path fill="#c1d1bb" d="M272 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M279 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M272 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-29: level 0</title><path fill="#c1d1bb" d="M286 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M293 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M286 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-05: level 0</title><path fill="#c1d1bb" d="M300 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M307 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M300 113l7 -4 6 4 -6 4Z"/></g>
+<text x="278" y="232" text-anchor="middle">Apr</text>
+<g><title>2026-04-12: level 0</title><path fill="#c1d1bb" d="M314 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M321 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M314 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-19: level 0</title><path fill="#c1d1bb" d="M328 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M335 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M328 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-26: level 0</title><path fill="#c1d1bb" d="M342 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M349 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M342 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-03: level 0</title><path fill="#c1d1bb" d="M356 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M363 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M356 113l7 -4 6 4 -6 4Z"/></g>
+<text x="334" y="232" text-anchor="middle">May</text>
+<g><title>2026-05-10: level 0</title><path fill="#c1d1bb" d="M370 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M377 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M370 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-17: level 0</title><path fill="#c1d1bb" d="M384 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M391 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M384 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-24: level 0</title><path fill="#c1d1bb" d="M398 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M405 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M398 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-31: level 0</title><path fill="#c1d1bb" d="M412 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M419 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M412 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-07: level 0</title><path fill="#c1d1bb" d="M426 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M433 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M426 113l7 -4 6 4 -6 4Z"/></g>
+<text x="404" y="232" text-anchor="middle">Jun</text>
+<g><title>2026-06-14: level 0</title><path fill="#c1d1bb" d="M440 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M447 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M440 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-21: level 0</title><path fill="#c1d1bb" d="M454 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M461 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M454 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-28: level 0</title><path fill="#c1d1bb" d="M468 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M475 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M468 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-05: level 0</title><path fill="#c1d1bb" d="M482 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M489 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M482 113l7 -4 6 4 -6 4Z"/></g>
+<text x="460" y="232" text-anchor="middle">Jul</text>
+<g><title>2026-07-12: level 0</title><path fill="#c1d1bb" d="M496 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M503 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M496 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-19: level 0</title><path fill="#c1d1bb" d="M510 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M517 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M510 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-26: level 0</title><path fill="#c1d1bb" d="M524 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M531 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M524 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-02: level 0</title><path fill="#c1d1bb" d="M538 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M545 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M538 113l7 -4 6 4 -6 4Z"/></g>
+<text x="516" y="232" text-anchor="middle">Aug</text>
+<g><title>2026-08-09: level 0</title><path fill="#c1d1bb" d="M552 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M559 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M552 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-16: level 0</title><path fill="#c1d1bb" d="M566 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M573 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M566 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-23: level 0</title><path fill="#c1d1bb" d="M580 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M587 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M580 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-30: level 0</title><path fill="#c1d1bb" d="M594 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M601 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M594 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-06: level 0</title><path fill="#c1d1bb" d="M608 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M615 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M608 113l7 -4 6 4 -6 4Z"/></g>
+<text x="586" y="232" text-anchor="middle">Sep</text>
+<g><title>2026-09-13: level 0</title><path fill="#c1d1bb" d="M622 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M629 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M622 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-20: level 0</title><path fill="#c1d1bb" d="M636 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M643 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M636 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-27: level 0</title><path fill="#c1d1bb" d="M650 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M657 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M650 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-04: level 0</title><path fill="#c1d1bb" d="M664 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M671 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M664 113l7 -4 6 4 -6 4Z"/></g>
+<text x="642" y="232" text-anchor="middle">Oct</text>
+<g><title>2026-10-11: level 0</title><path fill="#c1d1bb" d="M678 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M685 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M678 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-18: level 0</title><path fill="#c1d1bb" d="M692 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M699 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M692 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-25: level 0</title><path fill="#c1d1bb" d="M706 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M713 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M706 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-01: level 0</title><path fill="#c1d1bb" d="M720 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M727 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M720 113l7 -4 6 4 -6 4Z"/></g>
+<text x="698" y="232" text-anchor="middle">Nov</text>
+<g><title>2026-11-08: level 0</title><path fill="#c1d1bb" d="M734 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M741 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M734 113l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-15: level 1</title><path fill="#80a679" d="M748 104l7 4V119l-7 -4Z"/><path fill="#618963" d="M755 108l6 -4V115l-6 4Z"/><path fill="#aac998" d="M748 104l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-22: level 1</title><path fill="#80a679" d="M762 104l7 4V119l-7 -4Z"/><path fill="#618963" d="M769 108l6 -4V115l-6 4Z"/><path fill="#aac998" d="M762 104l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-29: level 2</title><path fill="#528e67" d="M776 95l7 4V119l-7 -4Z"/><path fill="#3f7556" d="M783 99l6 -4V115l-6 4Z"/><path fill="#6fa77a" d="M776 95l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-06: level 3</title><path fill="#23614a" d="M790 86l7 4V119l-7 -4Z"/><path fill="#184e41" d="M797 90l6 -4V115l-6 4Z"/><path fill="#36795e" d="M790 86l7 -4 6 4 -6 4Z"/></g>
+<text x="768" y="232" text-anchor="middle">Dec</text>
+<g><title>2026-12-13: level 2</title><path fill="#528e67" d="M804 95l7 4V119l-7 -4Z"/><path fill="#3f7556" d="M811 99l6 -4V115l-6 4Z"/><path fill="#6fa77a" d="M804 95l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-20: level 2</title><path fill="#528e67" d="M818 95l7 4V119l-7 -4Z"/><path fill="#3f7556" d="M825 99l6 -4V115l-6 4Z"/><path fill="#6fa77a" d="M818 95l7 -4 6 4 -6 4Z"/></g>
+<g><title>2025-12-22: level 0</title><path fill="#c1d1bb" d="M83 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M90 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M83 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2025-12-29: level 0</title><path fill="#c1d1bb" d="M97 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M104 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M97 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-05: level 0</title><path fill="#c1d1bb" d="M111 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M118 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M111 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-12: level 0</title><path fill="#c1d1bb" d="M125 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M132 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M125 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-19: level 0</title><path fill="#c1d1bb" d="M139 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M146 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M139 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-26: level 0</title><path fill="#c1d1bb" d="M153 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M160 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M153 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-02: level 0</title><path fill="#c1d1bb" d="M167 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M174 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M167 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-09: level 0</title><path fill="#c1d1bb" d="M181 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M188 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M181 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-16: level 0</title><path fill="#c1d1bb" d="M195 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M202 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M195 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-23: level 0</title><path fill="#c1d1bb" d="M209 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M216 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M209 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-02: level 0</title><path fill="#c1d1bb" d="M223 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M230 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M223 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-09: level 0</title><path fill="#c1d1bb" d="M237 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M244 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M237 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-16: level 0</title><path fill="#c1d1bb" d="M251 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M258 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M251 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-23: level 0</title><path fill="#c1d1bb" d="M265 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M272 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M265 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-30: level 0</title><path fill="#c1d1bb" d="M279 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M286 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M279 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-06: level 0</title><path fill="#c1d1bb" d="M293 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M300 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M293 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-13: level 0</title><path fill="#c1d1bb" d="M307 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M314 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M307 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-20: level 0</title><path fill="#c1d1bb" d="M321 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M328 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M321 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-27: level 0</title><path fill="#c1d1bb" d="M335 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M342 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M335 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-04: level 0</title><path fill="#c1d1bb" d="M349 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M356 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M349 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-11: level 0</title><path fill="#c1d1bb" d="M363 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M370 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M363 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-18: level 0</title><path fill="#c1d1bb" d="M377 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M384 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M377 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-25: level 0</title><path fill="#c1d1bb" d="M391 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M398 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M391 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-01: level 0</title><path fill="#c1d1bb" d="M405 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M412 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M405 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-08: level 0</title><path fill="#c1d1bb" d="M419 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M426 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M419 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-15: level 0</title><path fill="#c1d1bb" d="M433 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M440 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M433 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-22: level 0</title><path fill="#c1d1bb" d="M447 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M454 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M447 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-29: level 0</title><path fill="#c1d1bb" d="M461 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M468 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M461 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-06: level 0</title><path fill="#c1d1bb" d="M475 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M482 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M475 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-13: level 0</title><path fill="#c1d1bb" d="M489 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M496 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M489 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-20: level 0</title><path fill="#c1d1bb" d="M503 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M510 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M503 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-27: level 0</title><path fill="#c1d1bb" d="M517 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M524 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M517 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-03: level 0</title><path fill="#c1d1bb" d="M531 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M538 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M531 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-10: level 0</title><path fill="#c1d1bb" d="M545 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M552 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M545 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-17: level 0</title><path fill="#c1d1bb" d="M559 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M566 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M559 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-24: level 0</title><path fill="#c1d1bb" d="M573 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M580 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M573 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-31: level 0</title><path fill="#c1d1bb" d="M587 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M594 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M587 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-07: level 0</title><path fill="#c1d1bb" d="M601 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M608 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M601 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-14: level 0</title><path fill="#c1d1bb" d="M615 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M622 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M615 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-21: level 0</title><path fill="#c1d1bb" d="M629 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M636 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M629 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-28: level 0</title><path fill="#c1d1bb" d="M643 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M650 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M643 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-05: level 0</title><path fill="#c1d1bb" d="M657 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M664 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M657 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-12: level 0</title><path fill="#c1d1bb" d="M671 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M678 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M671 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-19: level 0</title><path fill="#c1d1bb" d="M685 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M692 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M685 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-26: level 0</title><path fill="#c1d1bb" d="M699 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M706 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M699 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-02: level 0</title><path fill="#c1d1bb" d="M713 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M720 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M713 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-09: level 0</title><path fill="#c1d1bb" d="M727 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M734 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M727 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-16: level 0</title><path fill="#c1d1bb" d="M741 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M748 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M741 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-23: level 0</title><path fill="#c1d1bb" d="M755 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M762 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M755 128l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-30: level 2</title><path fill="#528e67" d="M769 110l7 4V134l-7 -4Z"/><path fill="#3f7556" d="M776 114l6 -4V130l-6 4Z"/><path fill="#6fa77a" d="M769 110l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-07: level 4</title><path fill="#0e3e32" d="M783 92l7 4V134l-7 -4Z"/><path fill="#0c332b" d="M790 96l6 -4V130l-6 4Z"/><path fill="#134d42" d="M783 92l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-14: level 2</title><path fill="#528e67" d="M797 110l7 4V134l-7 -4Z"/><path fill="#3f7556" d="M804 114l6 -4V130l-6 4Z"/><path fill="#6fa77a" d="M797 110l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-21: level 1</title><path fill="#80a679" d="M811 119l7 4V134l-7 -4Z"/><path fill="#618963" d="M818 123l6 -4V130l-6 4Z"/><path fill="#aac998" d="M811 119l7 -4 6 4 -6 4Z"/></g>
+<g><title>2025-12-23: level 0</title><path fill="#c1d1bb" d="M76 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M83 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M76 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2025-12-30: level 0</title><path fill="#c1d1bb" d="M90 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M97 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M90 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-06: level 0</title><path fill="#c1d1bb" d="M104 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M111 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M104 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-13: level 0</title><path fill="#c1d1bb" d="M118 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M125 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M118 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-20: level 0</title><path fill="#c1d1bb" d="M132 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M139 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M132 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-27: level 0</title><path fill="#c1d1bb" d="M146 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M153 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M146 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-03: level 0</title><path fill="#c1d1bb" d="M160 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M167 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M160 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-10: level 0</title><path fill="#c1d1bb" d="M174 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M181 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M174 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-17: level 0</title><path fill="#c1d1bb" d="M188 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M195 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M188 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-24: level 0</title><path fill="#c1d1bb" d="M202 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M209 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M202 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-03: level 0</title><path fill="#c1d1bb" d="M216 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M223 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M216 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-10: level 0</title><path fill="#c1d1bb" d="M230 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M237 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M230 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-17: level 0</title><path fill="#c1d1bb" d="M244 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M251 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M244 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-24: level 0</title><path fill="#c1d1bb" d="M258 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M265 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M258 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-31: level 0</title><path fill="#c1d1bb" d="M272 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M279 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M272 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-07: level 0</title><path fill="#c1d1bb" d="M286 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M293 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M286 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-14: level 0</title><path fill="#c1d1bb" d="M300 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M307 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M300 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-21: level 0</title><path fill="#c1d1bb" d="M314 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M321 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M314 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-28: level 0</title><path fill="#c1d1bb" d="M328 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M335 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M328 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-05: level 0</title><path fill="#c1d1bb" d="M342 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M349 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M342 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-12: level 0</title><path fill="#c1d1bb" d="M356 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M363 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M356 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-19: level 0</title><path fill="#c1d1bb" d="M370 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M377 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M370 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-26: level 0</title><path fill="#c1d1bb" d="M384 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M391 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M384 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-02: level 0</title><path fill="#c1d1bb" d="M398 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M405 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M398 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-09: level 0</title><path fill="#c1d1bb" d="M412 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M419 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M412 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-16: level 0</title><path fill="#c1d1bb" d="M426 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M433 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M426 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-23: level 0</title><path fill="#c1d1bb" d="M440 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M447 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M440 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-30: level 0</title><path fill="#c1d1bb" d="M454 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M461 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M454 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-07: level 0</title><path fill="#c1d1bb" d="M468 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M475 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M468 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-14: level 0</title><path fill="#c1d1bb" d="M482 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M489 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M482 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-21: level 0</title><path fill="#c1d1bb" d="M496 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M503 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M496 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-28: level 0</title><path fill="#c1d1bb" d="M510 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M517 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M510 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-04: level 0</title><path fill="#c1d1bb" d="M524 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M531 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M524 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-11: level 0</title><path fill="#c1d1bb" d="M538 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M545 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M538 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-18: level 0</title><path fill="#c1d1bb" d="M552 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M559 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M552 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-25: level 0</title><path fill="#c1d1bb" d="M566 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M573 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M566 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-01: level 0</title><path fill="#c1d1bb" d="M580 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M587 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M580 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-08: level 0</title><path fill="#c1d1bb" d="M594 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M601 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M594 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-15: level 0</title><path fill="#c1d1bb" d="M608 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M615 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M608 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-22: level 0</title><path fill="#c1d1bb" d="M622 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M629 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M622 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-29: level 0</title><path fill="#c1d1bb" d="M636 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M643 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M636 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-06: level 0</title><path fill="#c1d1bb" d="M650 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M657 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M650 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-13: level 0</title><path fill="#c1d1bb" d="M664 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M671 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M664 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-20: level 0</title><path fill="#c1d1bb" d="M678 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M685 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M678 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-27: level 0</title><path fill="#c1d1bb" d="M692 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M699 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M692 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-03: level 0</title><path fill="#c1d1bb" d="M706 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M713 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M706 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-10: level 0</title><path fill="#c1d1bb" d="M720 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M727 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M720 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-17: level 0</title><path fill="#c1d1bb" d="M734 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M741 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M734 143l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-24: level 4</title><path fill="#0e3e32" d="M748 107l7 4V149l-7 -4Z"/><path fill="#0c332b" d="M755 111l6 -4V145l-6 4Z"/><path fill="#134d42" d="M748 107l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-01: level 2</title><path fill="#528e67" d="M762 125l7 4V149l-7 -4Z"/><path fill="#3f7556" d="M769 129l6 -4V145l-6 4Z"/><path fill="#6fa77a" d="M762 125l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-08: level 3</title><path fill="#23614a" d="M776 116l7 4V149l-7 -4Z"/><path fill="#184e41" d="M783 120l6 -4V145l-6 4Z"/><path fill="#36795e" d="M776 116l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-15: level 1</title><path fill="#80a679" d="M790 134l7 4V149l-7 -4Z"/><path fill="#618963" d="M797 138l6 -4V145l-6 4Z"/><path fill="#aac998" d="M790 134l7 -4 6 4 -6 4Z"/></g>
+<g><title>2025-12-24: level 0</title><path fill="#c1d1bb" d="M69 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M76 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M69 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2025-12-31: level 0</title><path fill="#c1d1bb" d="M83 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M90 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M83 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-07: level 0</title><path fill="#c1d1bb" d="M97 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M104 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M97 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-14: level 0</title><path fill="#c1d1bb" d="M111 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M118 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M111 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-21: level 0</title><path fill="#c1d1bb" d="M125 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M132 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M125 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-28: level 0</title><path fill="#c1d1bb" d="M139 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M146 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M139 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-04: level 0</title><path fill="#c1d1bb" d="M153 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M160 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M153 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-11: level 0</title><path fill="#c1d1bb" d="M167 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M174 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M167 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-18: level 0</title><path fill="#c1d1bb" d="M181 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M188 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M181 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-25: level 0</title><path fill="#c1d1bb" d="M195 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M202 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M195 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-04: level 0</title><path fill="#c1d1bb" d="M209 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M216 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M209 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-11: level 0</title><path fill="#c1d1bb" d="M223 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M230 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M223 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-18: level 0</title><path fill="#c1d1bb" d="M237 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M244 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M237 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-25: level 0</title><path fill="#c1d1bb" d="M251 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M258 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M251 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-01: level 0</title><path fill="#c1d1bb" d="M265 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M272 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M265 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-08: level 0</title><path fill="#c1d1bb" d="M279 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M286 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M279 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-15: level 0</title><path fill="#c1d1bb" d="M293 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M300 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M293 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-22: level 0</title><path fill="#c1d1bb" d="M307 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M314 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M307 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-29: level 0</title><path fill="#c1d1bb" d="M321 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M328 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M321 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-06: level 0</title><path fill="#c1d1bb" d="M335 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M342 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M335 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-13: level 0</title><path fill="#c1d1bb" d="M349 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M356 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M349 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-20: level 0</title><path fill="#c1d1bb" d="M363 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M370 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M363 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-27: level 0</title><path fill="#c1d1bb" d="M377 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M384 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M377 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-03: level 0</title><path fill="#c1d1bb" d="M391 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M398 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M391 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-10: level 0</title><path fill="#c1d1bb" d="M405 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M412 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M405 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-17: level 0</title><path fill="#c1d1bb" d="M419 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M426 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M419 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-24: level 0</title><path fill="#c1d1bb" d="M433 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M440 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M433 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-01: level 0</title><path fill="#c1d1bb" d="M447 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M454 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M447 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-08: level 0</title><path fill="#c1d1bb" d="M461 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M468 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M461 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-15: level 0</title><path fill="#c1d1bb" d="M475 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M482 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M475 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-22: level 0</title><path fill="#c1d1bb" d="M489 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M496 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M489 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-29: level 0</title><path fill="#c1d1bb" d="M503 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M510 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M503 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-05: level 0</title><path fill="#c1d1bb" d="M517 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M524 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M517 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-12: level 0</title><path fill="#c1d1bb" d="M531 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M538 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M531 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-19: level 0</title><path fill="#c1d1bb" d="M545 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M552 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M545 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-26: level 0</title><path fill="#c1d1bb" d="M559 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M566 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M559 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-02: level 1</title><path fill="#80a679" d="M573 149l7 4V164l-7 -4Z"/><path fill="#618963" d="M580 153l6 -4V160l-6 4Z"/><path fill="#aac998" d="M573 149l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-09: level 0</title><path fill="#c1d1bb" d="M587 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M594 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M587 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-16: level 0</title><path fill="#c1d1bb" d="M601 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M608 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M601 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-23: level 0</title><path fill="#c1d1bb" d="M615 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M622 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M615 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-30: level 0</title><path fill="#c1d1bb" d="M629 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M636 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M629 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-07: level 0</title><path fill="#c1d1bb" d="M643 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M650 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M643 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-14: level 0</title><path fill="#c1d1bb" d="M657 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M664 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M657 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-21: level 0</title><path fill="#c1d1bb" d="M671 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M678 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M671 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-28: level 0</title><path fill="#c1d1bb" d="M685 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M692 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M685 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-04: level 0</title><path fill="#c1d1bb" d="M699 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M706 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M699 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-11: level 0</title><path fill="#c1d1bb" d="M713 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M720 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M713 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-18: level 0</title><path fill="#c1d1bb" d="M727 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M734 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M727 158l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-25: level 1</title><path fill="#80a679" d="M741 149l7 4V164l-7 -4Z"/><path fill="#618963" d="M748 153l6 -4V160l-6 4Z"/><path fill="#aac998" d="M741 149l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-02: level 3</title><path fill="#23614a" d="M755 131l7 4V164l-7 -4Z"/><path fill="#184e41" d="M762 135l6 -4V160l-6 4Z"/><path fill="#36795e" d="M755 131l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-09: level 2</title><path fill="#528e67" d="M769 140l7 4V164l-7 -4Z"/><path fill="#3f7556" d="M776 144l6 -4V160l-6 4Z"/><path fill="#6fa77a" d="M769 140l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-16: level 2</title><path fill="#528e67" d="M783 140l7 4V164l-7 -4Z"/><path fill="#3f7556" d="M790 144l6 -4V160l-6 4Z"/><path fill="#6fa77a" d="M783 140l7 -4 6 4 -6 4Z"/></g>
+<g><title>2025-12-25: level 0</title><path fill="#c1d1bb" d="M62 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M69 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M62 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-01: level 0</title><path fill="#c1d1bb" d="M76 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M83 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M76 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-08: level 0</title><path fill="#c1d1bb" d="M90 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M97 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M90 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-15: level 0</title><path fill="#c1d1bb" d="M104 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M111 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M104 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-22: level 0</title><path fill="#c1d1bb" d="M118 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M125 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M118 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-29: level 0</title><path fill="#c1d1bb" d="M132 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M139 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M132 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-05: level 0</title><path fill="#c1d1bb" d="M146 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M153 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M146 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-12: level 0</title><path fill="#c1d1bb" d="M160 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M167 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M160 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-19: level 0</title><path fill="#c1d1bb" d="M174 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M181 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M174 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-26: level 0</title><path fill="#c1d1bb" d="M188 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M195 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M188 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-05: level 0</title><path fill="#c1d1bb" d="M202 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M209 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M202 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-12: level 0</title><path fill="#c1d1bb" d="M216 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M223 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M216 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-19: level 0</title><path fill="#c1d1bb" d="M230 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M237 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M230 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-26: level 0</title><path fill="#c1d1bb" d="M244 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M251 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M244 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-02: level 0</title><path fill="#c1d1bb" d="M258 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M265 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M258 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-09: level 0</title><path fill="#c1d1bb" d="M272 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M279 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M272 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-16: level 0</title><path fill="#c1d1bb" d="M286 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M293 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M286 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-23: level 0</title><path fill="#c1d1bb" d="M300 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M307 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M300 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-30: level 0</title><path fill="#c1d1bb" d="M314 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M321 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M314 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-07: level 0</title><path fill="#c1d1bb" d="M328 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M335 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M328 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-14: level 0</title><path fill="#c1d1bb" d="M342 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M349 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M342 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-21: level 0</title><path fill="#c1d1bb" d="M356 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M363 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M356 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-28: level 0</title><path fill="#c1d1bb" d="M370 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M377 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M370 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-04: level 0</title><path fill="#c1d1bb" d="M384 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M391 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M384 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-11: level 0</title><path fill="#c1d1bb" d="M398 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M405 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M398 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-18: level 0</title><path fill="#c1d1bb" d="M412 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M419 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M412 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-25: level 0</title><path fill="#c1d1bb" d="M426 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M433 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M426 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-02: level 0</title><path fill="#c1d1bb" d="M440 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M447 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M440 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-09: level 0</title><path fill="#c1d1bb" d="M454 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M461 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M454 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-16: level 0</title><path fill="#c1d1bb" d="M468 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M475 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M468 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-23: level 0</title><path fill="#c1d1bb" d="M482 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M489 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M482 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-30: level 0</title><path fill="#c1d1bb" d="M496 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M503 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M496 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-06: level 0</title><path fill="#c1d1bb" d="M510 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M517 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M510 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-13: level 0</title><path fill="#c1d1bb" d="M524 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M531 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M524 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-20: level 0</title><path fill="#c1d1bb" d="M538 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M545 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M538 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-27: level 0</title><path fill="#c1d1bb" d="M552 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M559 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M552 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-03: level 0</title><path fill="#c1d1bb" d="M566 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M573 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M566 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-10: level 0</title><path fill="#c1d1bb" d="M580 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M587 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M580 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-17: level 0</title><path fill="#c1d1bb" d="M594 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M601 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M594 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-24: level 0</title><path fill="#c1d1bb" d="M608 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M615 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M608 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-01: level 0</title><path fill="#c1d1bb" d="M622 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M629 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M622 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-08: level 0</title><path fill="#c1d1bb" d="M636 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M643 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M636 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-15: level 0</title><path fill="#c1d1bb" d="M650 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M657 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M650 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-22: level 0</title><path fill="#c1d1bb" d="M664 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M671 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M664 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-29: level 0</title><path fill="#c1d1bb" d="M678 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M685 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M678 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-05: level 0</title><path fill="#c1d1bb" d="M692 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M699 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M692 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-12: level 0</title><path fill="#c1d1bb" d="M706 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M713 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M706 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-19: level 0</title><path fill="#c1d1bb" d="M720 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M727 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M720 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-26: level 2</title><path fill="#528e67" d="M734 155l7 4V179l-7 -4Z"/><path fill="#3f7556" d="M741 159l6 -4V175l-6 4Z"/><path fill="#6fa77a" d="M734 155l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-03: level 4</title><path fill="#0e3e32" d="M748 137l7 4V179l-7 -4Z"/><path fill="#0c332b" d="M755 141l6 -4V175l-6 4Z"/><path fill="#134d42" d="M748 137l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-10: level 0</title><path fill="#c1d1bb" d="M762 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M769 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M762 173l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-17: level 2</title><path fill="#528e67" d="M776 155l7 4V179l-7 -4Z"/><path fill="#3f7556" d="M783 159l6 -4V175l-6 4Z"/><path fill="#6fa77a" d="M776 155l7 -4 6 4 -6 4Z"/></g>
+<g><title>2025-12-26: level 0</title><path fill="#c1d1bb" d="M55 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M62 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M55 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-02: level 0</title><path fill="#c1d1bb" d="M69 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M76 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M69 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-09: level 0</title><path fill="#c1d1bb" d="M83 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M90 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M83 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-16: level 0</title><path fill="#c1d1bb" d="M97 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M104 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M97 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-23: level 0</title><path fill="#c1d1bb" d="M111 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M118 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M111 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-30: level 0</title><path fill="#c1d1bb" d="M125 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M132 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M125 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-06: level 0</title><path fill="#c1d1bb" d="M139 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M146 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M139 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-13: level 0</title><path fill="#c1d1bb" d="M153 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M160 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M153 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-20: level 0</title><path fill="#c1d1bb" d="M167 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M174 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M167 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-27: level 1</title><path fill="#80a679" d="M181 179l7 4V194l-7 -4Z"/><path fill="#618963" d="M188 183l6 -4V190l-6 4Z"/><path fill="#aac998" d="M181 179l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-06: level 0</title><path fill="#c1d1bb" d="M195 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M202 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M195 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-13: level 0</title><path fill="#c1d1bb" d="M209 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M216 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M209 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-20: level 0</title><path fill="#c1d1bb" d="M223 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M230 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M223 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-27: level 0</title><path fill="#c1d1bb" d="M237 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M244 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M237 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-03: level 0</title><path fill="#c1d1bb" d="M251 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M258 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M251 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-10: level 0</title><path fill="#c1d1bb" d="M265 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M272 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M265 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-17: level 0</title><path fill="#c1d1bb" d="M279 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M286 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M279 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-24: level 0</title><path fill="#c1d1bb" d="M293 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M300 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M293 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-01: level 0</title><path fill="#c1d1bb" d="M307 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M314 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M307 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-08: level 0</title><path fill="#c1d1bb" d="M321 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M328 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M321 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-15: level 0</title><path fill="#c1d1bb" d="M335 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M342 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M335 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-22: level 0</title><path fill="#c1d1bb" d="M349 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M356 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M349 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-29: level 0</title><path fill="#c1d1bb" d="M363 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M370 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M363 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-05: level 0</title><path fill="#c1d1bb" d="M377 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M384 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M377 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-12: level 0</title><path fill="#c1d1bb" d="M391 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M398 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M391 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-19: level 0</title><path fill="#c1d1bb" d="M405 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M412 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M405 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-26: level 0</title><path fill="#c1d1bb" d="M419 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M426 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M419 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-03: level 0</title><path fill="#c1d1bb" d="M433 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M440 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M433 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-10: level 0</title><path fill="#c1d1bb" d="M447 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M454 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M447 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-17: level 0</title><path fill="#c1d1bb" d="M461 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M468 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M461 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-24: level 0</title><path fill="#c1d1bb" d="M475 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M482 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M475 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-31: level 0</title><path fill="#c1d1bb" d="M489 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M496 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M489 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-07: level 0</title><path fill="#c1d1bb" d="M503 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M510 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M503 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-14: level 0</title><path fill="#c1d1bb" d="M517 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M524 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M517 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-21: level 0</title><path fill="#c1d1bb" d="M531 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M538 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M531 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-28: level 0</title><path fill="#c1d1bb" d="M545 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M552 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M545 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-04: level 0</title><path fill="#c1d1bb" d="M559 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M566 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M559 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-11: level 0</title><path fill="#c1d1bb" d="M573 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M580 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M573 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-18: level 0</title><path fill="#c1d1bb" d="M587 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M594 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M587 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-25: level 0</title><path fill="#c1d1bb" d="M601 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M608 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M601 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-02: level 0</title><path fill="#c1d1bb" d="M615 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M622 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M615 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-09: level 1</title><path fill="#80a679" d="M629 179l7 4V194l-7 -4Z"/><path fill="#618963" d="M636 183l6 -4V190l-6 4Z"/><path fill="#aac998" d="M629 179l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-16: level 0</title><path fill="#c1d1bb" d="M643 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M650 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M643 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-23: level 0</title><path fill="#c1d1bb" d="M657 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M664 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M657 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-30: level 0</title><path fill="#c1d1bb" d="M671 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M678 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M671 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-06: level 0</title><path fill="#c1d1bb" d="M685 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M692 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M685 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-13: level 0</title><path fill="#c1d1bb" d="M699 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M706 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M699 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-20: level 0</title><path fill="#c1d1bb" d="M713 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M720 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M713 188l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-27: level 3</title><path fill="#23614a" d="M727 161l7 4V194l-7 -4Z"/><path fill="#184e41" d="M734 165l6 -4V190l-6 4Z"/><path fill="#36795e" d="M727 161l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-04: level 2</title><path fill="#528e67" d="M741 170l7 4V194l-7 -4Z"/><path fill="#3f7556" d="M748 174l6 -4V190l-6 4Z"/><path fill="#6fa77a" d="M741 170l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-11: level 2</title><path fill="#528e67" d="M755 170l7 4V194l-7 -4Z"/><path fill="#3f7556" d="M762 174l6 -4V190l-6 4Z"/><path fill="#6fa77a" d="M755 170l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-18: level 2</title><path fill="#528e67" d="M769 170l7 4V194l-7 -4Z"/><path fill="#3f7556" d="M776 174l6 -4V190l-6 4Z"/><path fill="#6fa77a" d="M769 170l7 -4 6 4 -6 4Z"/></g>
+<g><title>2025-12-27: level 0</title><path fill="#c1d1bb" d="M48 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M55 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M48 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-03: level 0</title><path fill="#c1d1bb" d="M62 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M69 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M62 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-10: level 0</title><path fill="#c1d1bb" d="M76 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M83 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M76 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-17: level 0</title><path fill="#c1d1bb" d="M90 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M97 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M90 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-24: level 0</title><path fill="#c1d1bb" d="M104 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M111 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M104 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-01-31: level 0</title><path fill="#c1d1bb" d="M118 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M125 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M118 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-07: level 0</title><path fill="#c1d1bb" d="M132 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M139 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M132 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-14: level 0</title><path fill="#c1d1bb" d="M146 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M153 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M146 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-21: level 0</title><path fill="#c1d1bb" d="M160 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M167 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M160 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-02-28: level 0</title><path fill="#c1d1bb" d="M174 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M181 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M174 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-07: level 0</title><path fill="#c1d1bb" d="M188 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M195 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M188 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-14: level 0</title><path fill="#c1d1bb" d="M202 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M209 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M202 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-21: level 0</title><path fill="#c1d1bb" d="M216 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M223 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M216 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-03-28: level 0</title><path fill="#c1d1bb" d="M230 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M237 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M230 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-04: level 0</title><path fill="#c1d1bb" d="M244 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M251 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M244 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-11: level 0</title><path fill="#c1d1bb" d="M258 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M265 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M258 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-18: level 0</title><path fill="#c1d1bb" d="M272 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M279 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M272 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-04-25: level 0</title><path fill="#c1d1bb" d="M286 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M293 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M286 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-02: level 0</title><path fill="#c1d1bb" d="M300 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M307 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M300 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-09: level 0</title><path fill="#c1d1bb" d="M314 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M321 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M314 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-16: level 0</title><path fill="#c1d1bb" d="M328 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M335 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M328 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-23: level 0</title><path fill="#c1d1bb" d="M342 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M349 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M342 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-05-30: level 0</title><path fill="#c1d1bb" d="M356 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M363 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M356 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-06: level 0</title><path fill="#c1d1bb" d="M370 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M377 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M370 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-13: level 0</title><path fill="#c1d1bb" d="M384 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M391 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M384 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-20: level 0</title><path fill="#c1d1bb" d="M398 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M405 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M398 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-06-27: level 0</title><path fill="#c1d1bb" d="M412 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M419 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M412 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-04: level 0</title><path fill="#c1d1bb" d="M426 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M433 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M426 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-11: level 0</title><path fill="#c1d1bb" d="M440 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M447 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M440 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-18: level 0</title><path fill="#c1d1bb" d="M454 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M461 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M454 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-07-25: level 0</title><path fill="#c1d1bb" d="M468 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M475 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M468 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-01: level 0</title><path fill="#c1d1bb" d="M482 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M489 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M482 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-08: level 0</title><path fill="#c1d1bb" d="M496 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M503 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M496 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-15: level 0</title><path fill="#c1d1bb" d="M510 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M517 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M510 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-22: level 0</title><path fill="#c1d1bb" d="M524 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M531 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M524 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-08-29: level 0</title><path fill="#c1d1bb" d="M538 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M545 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M538 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-05: level 0</title><path fill="#c1d1bb" d="M552 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M559 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M552 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-12: level 0</title><path fill="#c1d1bb" d="M566 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M573 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M566 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-19: level 0</title><path fill="#c1d1bb" d="M580 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M587 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M580 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-09-26: level 0</title><path fill="#c1d1bb" d="M594 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M601 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M594 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-03: level 0</title><path fill="#c1d1bb" d="M608 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M615 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M608 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-10: level 1</title><path fill="#80a679" d="M622 194l7 4V209l-7 -4Z"/><path fill="#618963" d="M629 198l6 -4V205l-6 4Z"/><path fill="#aac998" d="M622 194l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-17: level 0</title><path fill="#c1d1bb" d="M636 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M643 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M636 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-24: level 0</title><path fill="#c1d1bb" d="M650 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M657 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M650 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-10-31: level 0</title><path fill="#c1d1bb" d="M664 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M671 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M664 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-07: level 0</title><path fill="#c1d1bb" d="M678 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M685 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M678 203l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-14: level 1</title><path fill="#80a679" d="M692 194l7 4V209l-7 -4Z"/><path fill="#618963" d="M699 198l6 -4V205l-6 4Z"/><path fill="#aac998" d="M692 194l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-21: level 1</title><path fill="#80a679" d="M706 194l7 4V209l-7 -4Z"/><path fill="#618963" d="M713 198l6 -4V205l-6 4Z"/><path fill="#aac998" d="M706 194l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-11-28: level 2</title><path fill="#528e67" d="M720 185l7 4V209l-7 -4Z"/><path fill="#3f7556" d="M727 189l6 -4V205l-6 4Z"/><path fill="#6fa77a" d="M720 185l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-05: level 3</title><path fill="#23614a" d="M734 176l7 4V209l-7 -4Z"/><path fill="#184e41" d="M741 180l6 -4V205l-6 4Z"/><path fill="#36795e" d="M734 176l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-12: level 1</title><path fill="#80a679" d="M748 194l7 4V209l-7 -4Z"/><path fill="#618963" d="M755 198l6 -4V205l-6 4Z"/><path fill="#aac998" d="M748 194l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-19: level 2</title><path fill="#528e67" d="M762 185l7 4V209l-7 -4Z"/><path fill="#3f7556" d="M769 189l6 -4V205l-6 4Z"/><path fill="#6fa77a" d="M762 185l7 -4 6 4 -6 4Z"/></g>
+</g></svg>

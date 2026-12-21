@@ -4,7 +4,11 @@ I study computer science and engineering at Sathyabama Institute of Science and 
 
 **Open to roles in Chennai** · Data Analyst, Junior Data Scientist, ML Intern
 
-[Email](mailto:vijuaswin03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/viju-b-4499823b4) · [Discord](https://discord.com/users/796356535357931530)
+<p>
+  <a href="mailto:vijuaswin03@gmail.com"><img src="assets/garden/email.svg" alt="Email" width="101" /></a> &nbsp;
+  <a href="https://www.linkedin.com/in/viju-b-4499823b4"><img src="assets/garden/linkedin.svg" alt="LinkedIn" width="121" /></a> &nbsp;
+  <a href="https://discord.com/users/796356535357931530"><img src="assets/garden/discord.svg" alt="Discord" width="113" /></a>
+</p>
 
 ## Selected projects
 
@@ -68,30 +72,44 @@ A PowerShell interface for reviewing and changing Windows settings.
 
 ## Technical skills
 
-**Data & ML** · Python, pandas, NumPy, scikit-learn, TensorFlow/Keras, Jupyter, Matplotlib<br>
-**Web & databases** · FastAPI, Flask, Next.js, JavaScript, TypeScript, PostgreSQL, SQLite<br>
-**Local AI** · Ollama, faster-whisper, Piper<br>
-**Development** · Git, GitHub Actions, Docker, PowerShell, Rust
+<table>
+  <tr>
+    <td width="212"><img src="assets/garden/data.svg" alt="Data &amp; ML" width="182" /></td>
+    <td>Python, pandas, NumPy, scikit-learn, TensorFlow/Keras, Jupyter, Matplotlib</td>
+  </tr>
+  <tr>
+    <td width="212"><img src="assets/garden/web.svg" alt="Web &amp; databases" width="182" /></td>
+    <td>FastAPI, Flask, Next.js, JavaScript, TypeScript, PostgreSQL, SQLite</td>
+  </tr>
+  <tr>
+    <td width="212"><img src="assets/garden/local.svg" alt="Local AI" width="182" /></td>
+    <td>Ollama, faster-whisper, Piper</td>
+  </tr>
+  <tr>
+    <td width="212"><img src="assets/garden/dev.svg" alt="Development" width="182" /></td>
+    <td>Git, GitHub Actions, Docker, PowerShell, Rust</td>
+  </tr>
+</table>
 
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake.svg">
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake-dark.svg?v=garden">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake.svg?v=garden">
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake.svg?v=garden" width="100%">
 </picture>
 
 <!-- DATASTORY-GRAPH-START -->
-<p align="center"><img src="contribution-graph.svg" alt="3D calendar of daily GitHub contribution levels" width="100%" /></p>
-
-Daily contribution levels (0–4), 2025-12-22 to 2026-12-21. Height shows activity level, not an exact contribution count. The data snapshot may be cached if live retrieval fails.
+<p><img src="contribution-graph.svg" width="100%" alt="3D calendar of daily GitHub contribution levels from 0 to 4, 2025-12-22 to 2026-12-21" /></p>
 <!-- DATASTORY-GRAPH-END -->
 
 <!-- DATASTORY-LANG-START -->
-Repository language mix (bytes, not proficiency): Jupyter Notebook 40.8% · Python 23.1% · HTML 15.8% · PowerShell 12.9% · JavaScript 3.9% · TypeScript 3.2%. Snapshot: 2026-12-21.
+<p><img src="languages-bar.svg" alt="Repository languages by bytes — Jupyter Notebook 40.8%, Python 23.1%, HTML 15.8%, PowerShell 12.9%, JavaScript 3.9%, TypeScript 3.2%, Rust 0.2%, CSS 0.1%, Dockerfile 0.1%" width="100%" /></p>
+
+<sub>Snapshot from 21 Dec 2026. If GitHub is unavailable, the charts use saved data.</sub>
 <!-- DATASTORY-LANG-END -->
 
 [View contribution activity](https://github.com/xi3ju) · [Profile automation](https://github.com/xi3ju/xi3ju/actions)
 
-<p align="center"><img src="profile-minimal-footer.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/garden/footer.svg" alt="" width="100%" /></p>
 

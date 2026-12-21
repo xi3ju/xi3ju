@@ -53,6 +53,8 @@ from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+from botanical import INK, LABEL, LEVELS, panel
+
 ROOT = Path(__file__).resolve().parent
 README = ROOT / "README.md"
 PREVIEW = ROOT / "preview.html"
@@ -659,9 +661,7 @@ def gol_svg(board, seed_dates, generation):
 
 
 # ------------------------------------------------------------------ Nikitha-style graph + status (Analogous)
-# Shared blue / blue-violet tints for the language split — used by the stacked bar
-# SVG, the status/preview HTML, and the preview language bars, so every
-# language always renders in the same Analogous shade.
+# Language colors for the standalone HTML preview.
 ANALOGOUS_LANG_COLORS = {
     "Jupyter Notebook": "#3B82F6", "Python": "#60A5FA",
     "HTML": "#6D5BD0", "PowerShell": "#5B4BC0",
@@ -693,35 +693,44 @@ def lang_items(languages_pct):
 
 
 def graph_svg(days, username=USERNAME):
-    """Isometric calendar based on recorded contribution levels, not counts."""
+    """Draw the latest 365 daily levels with taller columns for more activity."""
     ordered = sorted(days)[-365:]
     if not ordered:
         raise ValueError("No contribution levels available")
     first = date.fromisoformat(ordered[0])
     offset = (first.weekday() + 1) % 7
-    W, H = 880, 204
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="880" height="204" viewBox="0 0 880 204" role="img">',
-             '<title>%s contribution calendar</title>' % esc(username),
-             '<desc>Daily activity levels 0–4, %s to %s. Column height represents level, not count.</desc>' % (ordered[0], ordered[-1]),
-             '<style>.label{fill:#57606a}@media(prefers-color-scheme:dark){.label{fill:#9ca7b5}}</style>',
-             '<text class="label" x="16" y="22" font-family="system-ui,sans-serif" font-size="14" font-weight="600">3D contribution calendar</text>']
-    palette = ["#dbe3ed", "#b6d6fa", "#83b4eb", "#4e91d3", "#2263ad"]
-    for i, day in enumerate(ordered):
-        pos = (date.fromisoformat(day) - first).days + offset
-        week, weekday = divmod(pos, 7)
-        x, y = 66 + week * 14 - weekday * 7, 76 + weekday * 15
+    interval = f"{fmt_day_year(ordered[0])} – {fmt_day_year(ordered[-1])}"
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img">',
+        f'<title>{esc(username)} contribution calendar</title>',
+        f'<desc>Column height shows the daily GitHub activity level from 0 to 4, {interval}.</desc>',
+        panel(880, 248, "Contribution calendar", interval),
+        f'<g font-family="Arial,sans-serif" font-size="14" fill="{LABEL}">',
+        '<text x="26" y="66">Daily level</text>',
+    ]
+    for i, color in enumerate(LEVELS):
+        x = 108 + 38 * i
+        parts.append(f'<rect x="{x}" y="54" width="13" height="13" rx="3" fill="{color}"/>'
+                     f'<text x="{x + 17}" y="66">{i}</text>')
+    left = ("#c1d1bb", "#80a679", "#528e67", "#23614a", "#0e3e32")
+    right = ("#afc2aa", "#618963", "#3f7556", "#184e41", "#0c332b")
+    # Draw the back row first so the visible faces overlap in depth order.
+    cells = []
+    for day in ordered:
+        d = date.fromisoformat(day)
+        week, row = divmod((d - first).days + offset, 7)
+        cells.append((row, week, d, day))
+    for row, week, d, day in sorted(cells):
+        x, y = 90 + week * 14 - row * 7, 111 + row * 15
         level = max(0, min(4, int(days[day])))
-        h = 2 + level * 9
-        top = y - h
-        parts.append('<g><title>%s: level %d</title>' % (day, level))
-        parts.append('<polygon points="%d,%d %d,%d %d,%d %d,%d" fill="#7e9ab8" opacity=".8"/>' % (x,top+4,x+7,top,x+7,y,x,y+4))
-        parts.append('<polygon points="%d,%d %d,%d %d,%d %d,%d" fill="#386b9e" opacity=".75"/>' % (x+7,top+8,x+13,top+4,x+13,y+4,x+7,y+8))
-        parts.append('<polygon points="%d,%d %d,%d %d,%d %d,%d" fill="%s"/>' % (x,top+4,x+7,top,x+13,top+4,x+7,top+8,palette[level]))
-        parts.append('</g>')
-        if weekday == 0 and date.fromisoformat(day).day <= 7:
-            parts.append('<text class="label" x="%d" y="197" font-family="system-ui,sans-serif" font-size="10">%s</text>' % (x, MONTHS_SHORT[date.fromisoformat(day).month-1]))
-    parts.append('<text class="label" x="864" y="22" text-anchor="end" font-family="system-ui,sans-serif" font-size="11">Activity level: 0–4 (not counts)</text>')
-    parts.append('</svg>')
+        top = y - 2 - level * 9
+        parts.append(f'<g><title>{day}: level {level}</title>'
+                     f'<path fill="{left[level]}" d="M{x} {top+4}l7 4V{y+8}l-7 -4Z"/>'
+                     f'<path fill="{right[level]}" d="M{x+7} {top+8}l6 -4V{y+4}l-6 4Z"/>'
+                     f'<path fill="{LEVELS[level]}" d="M{x} {top+4}l7 -4 6 4 -6 4Z"/></g>')
+        if row == 0 and d.day <= 7:
+            parts.append(f'<text x="{x-22}" y="232" text-anchor="middle">{MONTHS_SHORT[d.month-1]}</text>')
+    parts.append('</g></svg>')
     return "\n".join(parts) + "\n"
 
 
@@ -776,40 +785,40 @@ def status_svg(data):
     return "\n".join(parts) + "\n"
 
 
+def language_items(languages_pct):
+    """Provide a stable order for equal percentages across live and cached runs."""
+    return sorted(languages_pct.items(), key=lambda item: (-item[1], item[0]))
+
+
 def languages_bar_svg(languages_pct):
-    """Nikitha-style stacked language bar + legend, Analogous tints."""
-    items = lang_items(languages_pct)
-    W, H = 880, 118
-    x0, bw, y, h = 16, 848, 20, 22
-    parts = []
-    parts.append('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
-                 'viewBox="0 0 %d %d" role="img">' % (W, H, W, H))
-    parts.append('<title>Language split</title>')
-    parts.append('<desc>Share of code by language: %s.</desc>'
-                 % esc(", ".join("%s %.1f%%" % (lang, pct) for lang, pct in items)))
-    parts.append('<rect x="1" y="1" width="%d" height="%d" rx="12" fill="#0A0A12" '
-                 'stroke="#1E2A44" stroke-width="2"/>' % (W - 2, H - 2))
-    parts.append('<clipPath id="langbarclip"><rect x="%d" y="%d" width="%d" height="%d" rx="11"/></clipPath>'
-                 % (x0, y, bw, h))
-    parts.append('<g clip-path="url(#langbarclip)">')
-    cur_x = float(x0)
-    for lang, pct in items:
-        w = bw * pct / 100.0
-        parts.append('<rect x="%.1f" y="%d" width="%.1f" height="%d" fill="%s"/>'
-                     % (cur_x, y, w, h, ANALOGOUS_LANG_COLORS.get(lang, "#60A5FA")))
-        cur_x += w
-    parts.append('</g>')
-    legend = items + [("CSS / Dockerfile", None)]
-    for i, (lang, pct) in enumerate(legend):
-        col, row = i % 4, i // 4
-        lx = 16 + col * 212
-        ly = 66 + row * 26
-        color = ANALOGOUS_LANG_COLORS.get(lang, "#1E2A44") if pct is not None else "#1E2A44"
-        label = "%s %.1f%%" % (lang, pct) if pct is not None else "%s <0.3%%" % lang
-        parts.append('<circle cx="%d" cy="%d" r="5" fill="%s"/>' % (lx + 5, ly - 4, color))
-        parts.append('<text x="%d" y="%d" font-family="sans-serif" font-size="13" fill="#EAF0FF">%s</text>'
-                     % (lx + 16, ly, esc(label)))
-    parts.append('</svg>')
+    """A proportional bar and a three-column legend for repository language bytes."""
+    items = language_items(languages_pct)
+    total = sum(pct for _, pct in items)
+    if not total:
+        raise ValueError("Missing repository language data")
+    colors = ("#185746", "#66936b", "#e6ac5f", "#b75e3d", "#447c88",
+              "#86b5aa", "#925b49", "#a59c54", "#59696c")
+    height = 96 + 30 * ((len(items) + 2) // 3)
+    desc = ", ".join(f"{lang} {pct:.1f}%" for lang, pct in items)
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="{height}" viewBox="0 0 880 {height}" role="img">',
+        f'<title>Repository languages</title><desc>{esc(desc)}</desc>',
+        panel(880, height, "Repository languages", "Share of code by bytes"),
+        '<clipPath id="bar"><rect x="24" y="56" width="832" height="15" rx="7.5"/></clipPath>',
+        '<g clip-path="url(#bar)">',
+    ]
+    cursor = 24
+    for i, (_, pct) in enumerate(items):
+        width = 832 * pct / total
+        parts.append(f'<rect x="{cursor:.2f}" y="56" width="{width:.2f}" height="15" fill="{colors[i % len(colors)]}"/>')
+        cursor += width
+    parts.append(f'</g><g font-family="Arial,sans-serif" font-size="16" fill="{INK}">')
+    for i, (lang, pct) in enumerate(items):
+        x, y = 30 + i % 3 * 290, 104 + (i // 3) * 30
+        parts.append(f'<circle cx="{x}" cy="{y-5}" r="5.5" fill="{colors[i % len(colors)]}"/>'
+                     f'<text x="{x+15}" y="{y}">{esc(lang)}</text>'
+                     f'<text x="{x+246}" y="{y}" text-anchor="end" fill="{LABEL}">{pct:.1f}%</text>')
+    parts.append("</g></svg>")
     return "\n".join(parts) + "\n"
 
 
@@ -980,12 +989,14 @@ def replace_between(text, start_marker, end_marker, new_block):
 
 def update_readme(data, gol_info):
     text = README.read_text(encoding="utf-8")
-    lang = " · ".join("%s %.1f%%" % (k, v) for k, v in sorted(data["languages_pct"].items(), key=lambda kv: -kv[1]) if v >= 1)
-    lang_block = "Repository language mix (bytes, not proficiency): %s. Snapshot: %s." % (lang, data["fetched_at"][:10])
+    lang = ", ".join(f"{k} {v:.1f}%" for k, v in language_items(data["languages_pct"]))
+    snapshot = fmt_day_year(data["fetched_at"][:10])
+    lang_block = (f'<p><img src="languages-bar.svg" alt="Repository languages by bytes — {esc(lang)}" width="100%" /></p>\n\n'
+                  f'<sub>Snapshot from {snapshot}. If GitHub is unavailable, the charts use saved data.</sub>')
     text = replace_between(text, "<!-- DATASTORY-LANG-START -->", "<!-- DATASTORY-LANG-END -->", lang_block)
     ordered = sorted(data["contrib_days"])[-365:]
-    graph_block = ('<p align="center"><img src="contribution-graph.svg" alt="3D calendar of daily GitHub contribution levels" width="100%%" /></p>\n\n'
-                   'Daily contribution levels (0–4), %s to %s. Height shows activity level, not an exact contribution count. The data snapshot may be cached if live retrieval fails.' % (ordered[0], ordered[-1]))
+    graph_block = ('<p><img src="contribution-graph.svg" width="100%" '
+                   f'alt="3D calendar of daily GitHub contribution levels from 0 to 4, {ordered[0]} to {ordered[-1]}" /></p>')
     text = replace_between(text, "<!-- DATASTORY-GRAPH-START -->", "<!-- DATASTORY-GRAPH-END -->", graph_block)
     text = replace_between(text, "<!-- DATASTORY-WORK-START -->", "<!-- DATASTORY-WORK-END -->", profile_projects_md())
     README.write_text(text, encoding="utf-8")
@@ -1139,7 +1150,9 @@ def main():
         elif "midnight.shady" in (ROOT / art).read_text(encoding="utf-8", errors="ignore").lower():
             problems.append(art + " copies the reference profile's art")
     # The profile header and the separate HTML preview use different artwork.
-    profile_assets = ["assets/garden/header.svg", "profile-minimal-footer.svg"]
+    garden = ("header", "email", "linkedin", "discord", "data", "web", "local", "dev", "footer")
+    profile_assets = [f"assets/garden/{key}.svg" for key in garden]
+    profile_assets.extend(("contribution-graph.svg", "languages-bar.svg"))
     profile_assets.extend("assets/garden/%s.svg" % key for key in COVERS.values())
     profile_text = README.read_text(encoding="utf-8")
     for profile_asset in profile_assets:
