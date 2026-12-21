@@ -25,8 +25,19 @@ name: Regenerate Data Story profile
 
 on:
   schedule:
-    - cron: "0 0 * * *" # daily at 00:00 UTC
+    - cron: "15 1 * * *" # daily, staggered away from other profile jobs
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "render_datastory.py"
+      - "profile-minimal-*.svg"
+      - "profile-typing.svg"
+      - ".github/workflows/datastory-daily.yml"
+
+concurrency:
+  group: datastory-profile
+  cancel-in-progress: false
 
 permissions:
   contents: write
