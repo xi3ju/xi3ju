@@ -1835,10 +1835,10 @@
 <polygon points="801,64 807,60 807,80 801,84" fill="#386b9e" opacity=".75"/>
 <polygon points="794,60 801,56 807,60 801,64" fill="#83b4eb"/>
 </g>
-<g><title>2026-12-21: level 0</title>
-<polygon points="787,93 794,89 794,91 787,95" fill="#7e9ab8" opacity=".8"/>
-<polygon points="794,97 800,93 800,95 794,99" fill="#386b9e" opacity=".75"/>
-<polygon points="787,93 794,89 800,93 794,97" fill="#dbe3ed"/>
+<g><title>2026-12-21: level 1</title>
+<polygon points="787,84 794,80 794,91 787,95" fill="#7e9ab8" opacity=".8"/>
+<polygon points="794,88 800,84 800,95 794,99" fill="#386b9e" opacity=".75"/>
+<polygon points="787,84 794,80 800,84 794,88" fill="#b6d6fa"/>
 </g>
 <text class="label" x="16" y="180" font-family="system-ui,sans-serif" font-size="11">Activity level: 0–4 (not counts)</text>
 </svg>
