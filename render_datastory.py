@@ -677,7 +677,7 @@ def graph_svg(days, username=USERNAME):
         parts.append('</g>')
         if weekday == 0 and date.fromisoformat(day).day <= 7:
             parts.append('<text class="label" x="%d" y="197" font-family="system-ui,sans-serif" font-size="10">%s</text>' % (x, MONTHS_SHORT[date.fromisoformat(day).month-1]))
-    parts.append('<text class="label" x="16" y="180" font-family="system-ui,sans-serif" font-size="11">Activity level: 0–4 (not counts)</text>')
+    parts.append('<text class="label" x="864" y="22" text-anchor="end" font-family="system-ui,sans-serif" font-size="11">Activity level: 0–4 (not counts)</text>')
     parts.append('</svg>')
     return "\n".join(parts) + "\n"
 
