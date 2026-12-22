@@ -104,13 +104,13 @@ A PowerShell interface for reviewing and changing Windows settings.
 </picture>
 
 <!-- DATASTORY-GRAPH-START -->
-<p><img src="contribution-graph.svg" width="100%" alt="3D calendar of daily GitHub contribution levels from 0 to 4, 2025-12-22 to 2026-12-21" /></p>
+<p><img src="contribution-graph.svg" width="100%" alt="3D calendar of daily GitHub contribution levels from 0 to 4, 2025-12-23 to 2026-12-22" /></p>
 <!-- DATASTORY-GRAPH-END -->
 
 <!-- DATASTORY-LANG-START -->
 <p><img src="languages-bar.svg" alt="Repository languages by bytes — Jupyter Notebook 40.5%, Python 23.5%, HTML 15.7%, PowerShell 12.8%, JavaScript 3.8%, TypeScript 3.1%, Rust 0.2%, CSS 0.1%, Dockerfile 0.1%" width="100%" /></p>
 
-<sub>Snapshot from 21 Dec 2026. If GitHub is unavailable, the charts use saved data.</sub>
+<sub>Snapshot from 22 Dec 2026. If GitHub is unavailable, the charts use saved data.</sub>
 <!-- DATASTORY-LANG-END -->
 
 [View contribution activity](https://github.com/xi3ju) · [Profile automation](https://github.com/xi3ju/xi3ju/actions)
