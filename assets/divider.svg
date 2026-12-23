@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28"><rect width="1200" height="28" fill="#F7F3FC"/><line x1="60" y1="14" x2="540" y2="14" stroke="#E2D5F3" stroke-width="1.5"/><line x1="660" y1="14" x2="1140" y2="14" stroke="#E2D5F3" stroke-width="1.5"/><ellipse cx="600.0" cy="7.7" rx="4.5" ry="7.2" fill="#C9B6E8" opacity="0.95" transform="rotate(0 600.0 7.7)"/><ellipse cx="606.0" cy="12.1" rx="4.5" ry="7.2" fill="#C9B6E8" opacity="0.95" transform="rotate(72 606.0 12.1)"/><ellipse cx="603.7" cy="19.1" rx="4.5" ry="7.2" fill="#C9B6E8" opacity="0.95" transform="rotate(144 603.7 19.1)"/><ellipse cx="596.3" cy="19.1" rx="4.5" ry="7.2" fill="#C9B6E8" opacity="0.95" transform="rotate(216 596.3 19.1)"/><ellipse cx="594.0" cy="12.1" rx="4.5" ry="7.2" fill="#C9B6E8" opacity="0.95" transform="rotate(288 594.0 12.1)"/><circle cx="600" cy="14" r="2.8800000000000003" fill="#5B3E96"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="28" viewBox="0 0 854 28">
+<rect width="854" height="28" fill="#050507"/>
+<line x1="0" y1="14" x2="390" y2="14" stroke="#26262E" stroke-width="1"/>
+<line x1="464" y1="14" x2="854" y2="14" stroke="#26262E" stroke-width="1"/>
+<rect x="421" y="8" width="12" height="12" fill="#C1121F" transform="rotate(45 427 14)"/>
+<circle cx="402" cy="14" r="2" fill="#7C3AED"/><circle cx="452" cy="14" r="2" fill="#7C3AED"/>
+</svg>

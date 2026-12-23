@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="220" viewBox="0 0 854 220">
+<rect width="854" height="220" fill="#0E0E12" stroke="#26262E" stroke-width="1"/>
+<text x="28" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#E8E6E3">xi3ju&#8217;s GitHub Stats</text>
+<text x="28" y="78" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#FF2A3D">&#9733;</text><text x="52" y="78" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#A8A8B3">Total Stars Earned:</text><text x="330" y="78" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#E8E6E3" text-anchor="end">1</text><text x="28" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#FF2A3D">&#8635;</text><text x="52" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#A8A8B3">Total PRs:</text><text x="330" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#E8E6E3" text-anchor="end">83</text><text x="28" y="146" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#FF2A3D">&#9670;</text><text x="52" y="146" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#A8A8B3">Total Contributions:</text><text x="330" y="146" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#E8E6E3" text-anchor="end">924</text><text x="28" y="180" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#FF2A3D">&#9784;</text><text x="52" y="180" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#A8A8B3">Active days (last year):</text><text x="330" y="180" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#E8E6E3" text-anchor="end">36</text>
+<line x1="368" y1="16" x2="368" y2="204" stroke="#26262E" stroke-width="1"/>
+<text x="466" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#E8E6E3" text-anchor="middle">924</text>
+<text x="466" y="122" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#A8A8B3" text-anchor="middle">Total Contributions</text>
+<text x="466" y="144" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#7A7A85" text-anchor="middle">Nov 14 &#8211; Present</text>
+<line x1="564" y1="16" x2="564" y2="204" stroke="#26262E" stroke-width="1"/>
+<circle cx="640" cy="82" r="34" fill="none" stroke="#26262E" stroke-width="4"/>
+<circle cx="640" cy="82" r="34" fill="none" stroke="#C1121F" stroke-width="4" stroke-dasharray="160 54" transform="rotate(-90 640 82)"/>
+<text x="640" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#E8E6E3" text-anchor="middle">12</text>
+<text x="640" y="140" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#A8A8B3" text-anchor="middle">Current Streak</text>
+<text x="640" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#7A7A85" text-anchor="middle">Dec 11 &#8211; Dec 22</text>
+<line x1="716" y1="16" x2="716" y2="204" stroke="#26262E" stroke-width="1"/>
+<text x="785" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#E8E6E3" text-anchor="middle">16</text>
+<text x="785" y="122" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#A8A8B3" text-anchor="middle">Longest Streak</text>
+<text x="785" y="144" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#7A7A85" text-anchor="middle">Nov 24 &#8211; Dec 9</text>
+</svg>
