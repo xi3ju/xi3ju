@@ -1,6 +1,5 @@
 {
   "contrib_days": {
-    "2025-12-24": 0,
     "2025-12-25": 0,
     "2025-12-26": 0,
     "2025-12-27": 0,
@@ -364,17 +363,18 @@
     "2026-12-20": 2,
     "2026-12-21": 3,
     "2026-12-22": 2,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 0
   },
   "created_at": "2026-02-27T14:20:38Z",
-  "fetched_at": "2026-12-23T19:35:26Z",
+  "fetched_at": "2026-12-24T01:26:57Z",
   "followers": 4,
   "following": 6,
   "game_of_life": {
     "final_alive": 35,
     "generation": 0,
     "seed_alive": 35,
-    "seed_end": "2026-12-23",
+    "seed_end": "2026-12-24",
     "seed_rule": "alive where contribution level > 0",
     "seed_start": "2026-09-27",
     "weeks": 13
