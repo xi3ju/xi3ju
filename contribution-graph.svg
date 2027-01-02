@@ -1036,6 +1036,9 @@
 <rect x="815" y="206" width="2" height="2.5" fill="#ffdf84"/>
 <rect x="822" y="215" width="2" height="2.5" fill="#c5c5fb"/>
 <path fill="#bc76ff" d="M813 200l7 -4 6 4 -6 4Z"/></g>
-<g data-day="2027-01-02" data-level="0"><title>2027-01-02: level 0</title><path fill="#24194e" d="M828 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M835 222l6 -4V220l-6 4Z"/>
-<path fill="#392d70" d="M828 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2027-01-02" data-level="2"><title>2027-01-02: level 2</title><path fill="#6637a3" d="M828 200l7 4V224l-7 -4Z"/><path fill="#402472" d="M835 204l6 -4V220l-6 4Z"/>
+<path fill="#bc76ff" d="M828 200l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="830" y="206" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="837" y="215" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M828 200l7 -4 6 4 -6 4Z"/></g>
 </g></svg>
